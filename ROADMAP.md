@@ -19,7 +19,7 @@
 | 001 | PVC Shelter Cot, medium | Raised dog bed, 1" Sch 40, standard tees/elbows | Draft, needs a test build |
 | 002 | Kitty Cot | Small raised bed that fits a cat kennel | Planned |
 | 003 | Modular Cat Tower | PVC posts, wipeable non-porous shelves, comes apart fast for cleaning | Planned |
-| 004 | Play Yard Platform | Low dog bench / lookout for outdoor runs | Planned |
+| 004 | Play Yard Platform | Run sheet for one outdoor run. No pipe lengths, platform height, or weight rating until a run is measured and a test platform is built | Run sheet |
 | 005 | Raised Feeding Stand | Two-bowl stand, hose-down friendly | Planned |
 
 Also: small and large versions of 001 (only B, C and fabric lengths change).

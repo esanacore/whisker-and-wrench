@@ -8,6 +8,7 @@ This project follows semantic versioning.
 
 ### Added
 
+- Plan 004 run sheet at `/plans/004-play-yard/`. A volunteer can record the ground, the gate, the weather, how the run is cleaned, and which dogs will use a play yard platform. It is not a build guide, and it has no cut list, platform height, or weight rating.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.
