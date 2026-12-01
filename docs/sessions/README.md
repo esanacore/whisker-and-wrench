@@ -32,3 +32,4 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-01 | [Play yard run sheet](2026-12-01-play-yard-run-sheet.md) | Plan 004, Play Yard Platform, run sheet, plans/004-play-yard, FR-017, measure.html |
