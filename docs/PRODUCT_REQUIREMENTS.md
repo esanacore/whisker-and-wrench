@@ -91,6 +91,14 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 
 - `FR-011-AC-1`: The print button opens browser printing. The print layout retains the plan title, draft notice and shopping list, and omits build controls and unrelated sections.
 
+**FR-018** `MUST` A volunteer can record the feeding spot a raised stand has to fit, without a cut list, a stand height, or a weight rating.
+
+- `FR-018-AC-1`: `/plans/` links to `/plans/005-feeding-stand/`. The page says it is not a build guide and that it has no cut list, no stand height, and no weight rating.
+- `FR-018-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-018-AC-3`: Print keeps the title, the not-a-build notice, and every blank line, and hides the walkthrough controls. The page gives no pipe length, stand height, or weight. Refresh starts over. The sheet uses no browser storage.
+
+FR-012, FR-013, FR-014, FR-015, FR-016, and FR-017 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
+
 ## Non-Functional Requirements
 
 ### Security

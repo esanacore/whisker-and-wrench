@@ -8,6 +8,7 @@ This project follows semantic versioning.
 
 ### Added
 
+- Plan 005 station sheet at `/plans/005-feeding-stand/`. A volunteer can record the bowls, who eats there, the floor, the water, and how that spot is cleaned. It is not a build guide, and it has no cut list, stand height, or weight rating.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.

@@ -32,3 +32,4 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-08 | [Plan 005 feeding station sheet](2026-12-08-feeding-stand-station-sheet.md) | feeding stand, plan 005, station sheet, FR-018, measure.html, plans/005-feeding-stand |

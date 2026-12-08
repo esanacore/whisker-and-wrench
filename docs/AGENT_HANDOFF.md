@@ -19,21 +19,21 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-11-09, shelter workflow and volunteer resources.
-- **Changes**: Added an intake delay and retry, a fundraising starter, a printable Plan 001 shopping list and a facilitator guide.
-- **Verification**: Declared site suite, requirements traceability, secrets sweep and visual inspection of Chromium's print layout.
-- **Release**: Keep the batch in Unreleased pending merge and verification of the main deployment. Prepare the first tagged site release from the integrated changes.
-- **Open follow-ups**: Cloudflare Email Routing, live link preview check, and maintainer approval before deleting `.constitution-bootstrap/`.
+- **Session**: 2026-12-08, Plan 005 feeding station sheet.
+- **Changes**: Added a printable station sheet at `/plans/005-feeding-stand/` (FR-018). It records one real feeding spot. It is not a build guide and it sets no pipe length, stand height, bowl count, or weight rating.
+- **Verification**: Declared site suite (`bash scripts/test-site.sh`), requirements traceability, and the secrets sweep.
+- **Release**: Left in Unreleased. This is a prep sheet, not a finished plan, and the maintainer merges it.
+- **Open follow-ups**: Do not turn Plan 005 into a guide until a person has filled the sheet at a real spot and a test stand has been built. Leave open pull requests #23, #29, #32, #33, and #34 alone unless a review finds a gap. Cloudflare Email Routing still needs Eric's approval before the contact address changes.
 
 ## Next Steps
 
 **Human action required:** steps 1 and 3.
 
-1. [ ] **HUMAN** — Review and merge the pull request after the required checks pass.
-   - **Why a human:** The maintainer approves publishing the updated preview and shelter resources.
-   - **Done when:** The pull request is merged.
+1. [ ] **HUMAN** — Review and merge this pull request after the required checks pass.
+   - **Why a human:** merging publishes the sheet, and that is the maintainer's decision.
+   - **Done when:** the pull request is merged and CI on the default branch is green.
 2. [ ] **AUTOMATED** — Validate and deploy the site from main.
-3. [ ] **HUMAN** — Run both dispatch paths with a field officer and an intake worker, and ask a shelter volunteer to try the fundraising starter and print the shopping list.
-   - **Why a human:** Practitioners can check the handoff against local processes and confirm the resources work in a real planning session.
-   - **Done when:** The team records missing fields and practical feedback using fictional case examples.
-4. [ ] **AGENT** — Verify the main deployment, prepare the first tagged site release, and use practitioner feedback to specify the next software workflow.
+3. [ ] **HUMAN** — Print the station sheet and fill it in at one real feeding spot. Keep the paper at the shelter.
+   - **Why a human:** only someone at the shelter can measure the bowls, the floor, and the cleaning routine, and the notes can identify that shelter's setup.
+   - **Done when:** the filled sheet is stored at the shelter and has not been posted on a public issue.
+4. [ ] **AGENT** — Leave Plan 005 as a station sheet until that paper exists and a test stand has been built against it. Do not add pipe lengths, a stand height, a bowl count, or a weight rating before then.
