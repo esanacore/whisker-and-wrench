@@ -8,6 +8,7 @@ This project follows semantic versioning.
 
 ### Added
 
+- Donor update sheet at `/shelters/donor-update/`. Shelters print it, copy dollar amounts and counts from their own records, and list the photos to take. The sheet has no sample amounts and saves nothing in the browser.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.

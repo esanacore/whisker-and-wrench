@@ -32,3 +32,4 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-09 | [Donor update sheet](2026-12-09-donor-update-sheet.md) | fundraising, donor update, photos, stats, FR-019, shelters |

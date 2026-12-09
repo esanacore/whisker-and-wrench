@@ -5,7 +5,7 @@ This document provides a high-level overview of how this project is wired and or
 ## System Overview
 
 Today Whisker & Wrench is a static website plus build plans. There is no
-server, database or user data. The dispatch to intake preview in `site/software/` rehearses one admin workflow
+server, database or user data. The donor update sheet at `site/shelters/donor-update/` is a printable checklist. It keeps the current check in memory only and stores no amounts. The dispatch to intake preview in `site/software/` rehearses one admin workflow
 with a fixed fictional case. Named transitions cover an intake delay, retry and confirmed handoff. The preview keeps progress in memory and makes no case requests.
 See `docs/product/app-vision.md` for the broader product research.
 
