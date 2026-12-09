@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-09
 - **Agent:** Cursor Grok 4.7
-- **Branch / PR:** feat/donor-update-sheet
+- **Branch / PR:** feat/donor-update-sheet, pull request 38
 - **Topics:** fundraising, donor update, photos, stats, FR-019, shelters
 - **Related:** none
 
