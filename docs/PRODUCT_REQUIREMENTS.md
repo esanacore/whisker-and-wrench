@@ -91,6 +91,15 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 
 - `FR-011-AC-1`: The print button opens browser printing. The print layout retains the plan title, draft notice and shopping list, and omits build controls and unrelated sections.
 
+**FR-019** `MUST` Shelters can print a donor update sheet for photos and stats.
+
+- `FR-019-AC-1`: The fundraising starter links to `/shelters/donor-update/`.
+- `FR-019-AC-2`: The sheet walks six checks: which update, the money, what is built, photos to take, the caption, and keeping the paper. Next, Back, and Start over work from the keyboard. Refresh returns to the first check. The page does not use browser storage.
+- `FR-019-AC-3`: The sheet shows no sample dollar amount and no sample animal count. Photo guidance says not to include a person's face, a collar tag, microchip paperwork, or a case file.
+- `FR-019-AC-4`: Print shows the title, every check, and the write-in lines, and hides the stepper controls and the site header.
+
+FR-012 through FR-018 are reserved by open pull requests and are not defined on this branch.
+
 ## Non-Functional Requirements
 
 ### Security
