@@ -19,21 +19,27 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-11-09, shelter workflow and volunteer resources.
-- **Changes**: Added an intake delay and retry, a fundraising starter, a printable Plan 001 shopping list and a facilitator guide.
-- **Verification**: Declared site suite, requirements traceability, secrets sweep and visual inspection of Chromium's print layout.
-- **Release**: Keep the batch in Unreleased pending merge and verification of the main deployment. Prepare the first tagged site release from the integrated changes.
-- **Open follow-ups**: Cloudflare Email Routing, live link preview check, and maintainer approval before deleting `.constitution-bootstrap/`.
+- **Session**: 2026-12-10, Plan 001 medium cot size check.
+- **Changes**: Added `/plans/001-shelter-cot/size/`. It asks whether the draft footprint fits a spot. It publishes no small or large cut list.
+- **Verification**: `bash scripts/test-site.sh` passed (8 pages, 30 browser tests). Secrets sweep run with the commit.
+- **Release**: Left in Unreleased. No version tag.
+- **Open follow-ups**: A measured build of Plan 001, then a decision about small and large cuts. Do not invent those lengths.
 
 ## Next Steps
 
 **Human action required:** steps 1 and 3.
 
-1. [ ] **HUMAN** — Review and merge the pull request after the required checks pass.
-   - **Why a human:** The maintainer approves publishing the updated preview and shelter resources.
-   - **Done when:** The pull request is merged.
-2. [ ] **AUTOMATED** — Validate and deploy the site from main.
-3. [ ] **HUMAN** — Run both dispatch paths with a field officer and an intake worker, and ask a shelter volunteer to try the fundraising starter and print the shopping list.
-   - **Why a human:** Practitioners can check the handoff against local processes and confirm the resources work in a real planning session.
-   - **Done when:** The team records missing fields and practical feedback using fictional case examples.
-4. [ ] **AGENT** — Verify the main deployment, prepare the first tagged site release, and use practitioner feedback to specify the next software workflow.
+1. [ ] **HUMAN** — Review and merge this pull request.
+   - **Why a human:** merging is the maintainer's decision.
+   - **Done when:** the pull request is merged and the site workflow on main is green.
+2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
+   - **Done when:** https://whiskerandwrench.com/plans/001-shelter-cot/size/ shows the size check.
+3. [ ] **HUMAN** — Take the size check to one real kennel or run and fill it on paper.
+   - **Why a human:** only a person with a tape and the spot can measure the floor. The page must not grow a cut list from a guess.
+   - **You need:** the published size check, a tape measure, and the Plan 001 guide open so you can copy its draft footprint.
+   - **Procedure:**
+     1. Open the size check and step through all six checks.
+     2. Write the measurements on the printed sheet. Leave B, C, and fabric blank.
+     3. Keep the paper at the shelter. A public note can say only whether the medium draft fit.
+   - **Done when:** one filled sheet exists on paper, and the site still has no small or large pipe lengths.
+4. [ ] **AGENT** — After that sheet and a build-tested medium cot, decide whether a small or large plan is worth measuring. Still publish no guessed lengths. _(blocked by step 3)_

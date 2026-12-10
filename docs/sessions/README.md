@@ -32,3 +32,4 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-10 | [Plan 001 size check](2026-12-10-cot-size-check.md) | Plan 001, size check, small cot, large cot, FR-020, plans/001-shelter-cot, cut list |

@@ -8,6 +8,7 @@ This project follows semantic versioning.
 
 ### Added
 
+- Size check for the medium Plan 001 cot at `/plans/001-shelter-cot/size/`. It asks whether the draft footprint fits a spot. It sets no small or large pipe length, fabric size, or weight rating.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.

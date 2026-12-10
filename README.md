@@ -10,7 +10,7 @@ Tools, plans and software to help animal shelters and animal control. Website: [
 ## Current Capabilities
 
 - **Website** (`site/`): home page, build plans index, 404 page. Plain HTML and CSS, no framework, dark mode, works on phones.
-- **Plan 001: PVC Shelter Cot** (`plans/001-shelter-cot/`): an interactive, LEGO-style build guide for a raised dog cot made only from big-box plumbing parts. Served at `/plans/001-shelter-cot/`. Includes a printable shopping list for volunteers. Draft, not yet build-tested.
+- **Plan 001: PVC Shelter Cot** (`plans/001-shelter-cot/`): an interactive, LEGO-style build guide for a raised dog cot made only from big-box plumbing parts. Served at `/plans/001-shelter-cot/`. Includes a printable shopping list for volunteers. A size check at `/plans/001-shelter-cot/size/` asks whether the medium footprint fits a spot. It is not a small or large plan. Draft, not yet build-tested.
 - **Automated checks**: every push builds the site, validates the HTML, checks internal and external links, and runs the engineering constitution's checks.
 - **Auto-deploy**: pushes to `main` deploy to Cloudflare Pages once the checks pass.
 - **Shelter fundraising starter** (`/shelters/#fundraising-starter`): set a target and draft a donor appeal for raised beds.

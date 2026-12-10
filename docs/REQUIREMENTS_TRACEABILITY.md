@@ -34,6 +34,7 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-009 | MUST | Intake delay and retry | FR-009-AC-1, FR-009-AC-2 | `tests/browser/dispatch-preview.spec.mjs` | Verified |
 | FR-010 | MUST | Shelter fundraising starter | FR-010-AC-1 | `tests/browser/shelter-resources.spec.mjs` | Verified |
 | FR-011 | MUST | Printable Plan 001 shopping list | FR-011-AC-1 | `tests/browser/shelter-resources.spec.mjs` | Verified |
+| FR-020 | MUST | Medium cot size check, no cut list | FR-020-AC-1, FR-020-AC-2, FR-020-AC-3 | `scripts/test-site.sh` smoke checks (FR-020); `tests/browser/size-check.spec.mjs` | Verified |
 
 ## Non-Functional Requirements
 
@@ -50,8 +51,8 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 
 | Metric | Count |
 | --- | --- |
-| Total requirements | 17 |
-| Verified | 17 |
+| Total requirements | 18 |
+| Verified | 18 |
 | In progress | 0 |
 | Not started | 0 |
 | Requirements without a verifying test (gaps) | 0 |

@@ -16,7 +16,7 @@
 
 | # | Plan | Notes | Status |
 |---|------|-------|--------|
-| 001 | PVC Shelter Cot, medium | Raised dog bed, 1" Sch 40, standard tees/elbows | Draft, needs a test build |
+| 001 | PVC Shelter Cot, medium | Raised dog bed, 1" Sch 40, standard tees/elbows. Size check records a spot. Small and large are not published. | Draft, needs a test build |
 | 002 | Kitty Cot | Small raised bed that fits a cat kennel | Planned |
 | 003 | Modular Cat Tower | PVC posts, wipeable non-porous shelves, comes apart fast for cleaning | Planned |
 | 004 | Play Yard Platform | Low dog bench / lookout for outdoor runs | Planned |
@@ -26,7 +26,7 @@ Also: small and large versions of 001 (only B, C and fabric lengths change).
 
 ### Next steps for plans
 
-1. Build Plan 001, measure actual fitting depths, correct cut lengths, photograph it.
+1. Build Plan 001, measure actual fitting depths, correct cut lengths, photograph it. The size check at `/plans/001-shelter-cot/size/` records whether the medium draft fits a spot. It does not set B, C, or fabric lengths. Do not publish a small or large cut list from it.
 2. Load-test it (target weight TBD) and record results in the plan README.
 3. Price the parts list at a real store.
 4. Turn the guide renderer (isometric SVG in guide.html) into a reusable template so new plans are mostly data.

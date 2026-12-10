@@ -73,6 +73,11 @@ elif grep -rlE '<script>|<style>|<style |[[:space:]]style="' dist --include=*.ht
 else
   echo "PASS  NFR-001: no 'unsafe-inline' and no inline script/style on site pages"
 fi
+must_contain dist/plans/001-shelter-cot/index.html 'href="/plans/001-shelter-cot/size/"' FR-020
+must_contain dist/plans/index.html 'href="/plans/001-shelter-cot/size/"' FR-020
+must_contain dist/index.html 'href="/plans/001-shelter-cot/size/"' FR-020
+must_contain dist/plans/001-shelter-cot/size/index.html "Do not scale" FR-020
+must_contain dist/plans/001-shelter-cot/size/index.html 'href="/"' FR-004
 must_contain dist/demo.html "simplified drawings" FR-007
 # Pages serves demo.html at the clean URL /demo too; both need the relaxed CSP.
 if grep -qx "/demo" dist/_headers; then
