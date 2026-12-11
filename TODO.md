@@ -7,6 +7,7 @@ Keep entries specific, actionable, and current.
 ## Features
 
 - [ ] Use the [facilitator guide](docs/product/dispatch-walkthrough.md) with an officer and shelter intake staff. Record missing fields, intake exceptions and which system owns each record before adding persistence.
+- [ ] Ask a shelter adoption counselor to fill `/adopters/paperwork/` from the agreement they already use, and note which blank lines they leave empty.
 
 - [ ] Decide on `www.whiskerandwrench.com` and the extra domains as redirects to the apex.
 - [ ] Ask a shelter to test the fundraising starter with a sample budget and appeal, then refine the prompts.
@@ -17,6 +18,7 @@ Keep entries specific, actionable, and current.
 
 - [x] `demo.html` is a real self-contained demo (simulated 3-step stepper, links to the live guide), served at `/demo.html`.
 - [ ] `.constitution-bootstrap/` holds the bootstrap report and merge templates. Delete once Eric is happy the merges are done.
+- [ ] Pull requests 23 and 29 both declare FR-012. When they merge, keep one owner for that id. This branch uses FR-021 and leaves FR-012 through FR-020 unused.
 - [ ] The first three commits predate the Conventional Commits rule. Leave as is (rewriting pushed history isn't worth it).
 - [x] CSP no longer allows `'unsafe-inline'`. Guide CSS/JS live in `guide.css`/`guide.js`; a smoke check blocks new inline code.
 

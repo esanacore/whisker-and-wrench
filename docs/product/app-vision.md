@@ -18,6 +18,10 @@
 
 The dispatch to intake preview uses a fictional stray-dog report. It shows assignment, the field outcome and the intake handoff. Use the [facilitator guide](dispatch-walkthrough.md) with officers and shelter staff to learn what information must cross that boundary and what happens when intake is delayed.
 
+## Adoption paperwork sheet
+
+`/adopters/paperwork/` is a printable sheet a shelter fills from the agreement it already uses. The lines cover which adoption, which papers go home, what the adopter brings, who signs, and what staff say out loud. It is not a contract. It sets no fee, no deadline, and no required-paper list, and it stores nothing. A shelter adoption counselor should try it against a real agreement before any line becomes a form field.
+
 ## Open questions
 
 - **One app per shelter vs one shared app.** Apple generally rejects near-identical apps built from a template unless each organization submits it under its own developer account. Options:
