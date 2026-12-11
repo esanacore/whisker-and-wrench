@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-11
 - **Agent:** Grok 4.7 (Cursor Automation)
-- **Branch / PR:** `feat/adoption-paperwork-sheet`
+- **Branch / PR:** `feat/adoption-paperwork-sheet`, pull request 42
 - **Topics:** adoption paperwork, adopters, FR-021, site/adopters/paperwork, contract, fee
 - **Related:** docs/product/app-vision.md, FR-021, pull requests 23, 29, 32, 33, 34, 37, 38, branch cursor/project-feature-evaluation-2f05
 
