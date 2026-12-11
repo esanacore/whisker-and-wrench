@@ -19,21 +19,27 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-11-09, shelter workflow and volunteer resources.
-- **Changes**: Added an intake delay and retry, a fundraising starter, a printable Plan 001 shopping list and a facilitator guide.
-- **Verification**: Declared site suite, requirements traceability, secrets sweep and visual inspection of Chromium's print layout.
-- **Release**: Keep the batch in Unreleased pending merge and verification of the main deployment. Prepare the first tagged site release from the integrated changes.
-- **Open follow-ups**: Cloudflare Email Routing, live link preview check, and maintainer approval before deleting `.constitution-bootstrap/`.
+- **Session**: 2026-12-11, adoption paperwork sheet.
+- **Changes**: Added `/adopters/paperwork/`, a six-check printable sheet. It is not a contract and stores nothing.
+- **Verification**: Declared site suite, including the new browser spec, axe, and the 375px check.
+- **Release**: Leave the change under Unreleased. Do not cut a version in this pull request. Pull request 23 already prepares 0.2.0 notes.
+- **Open follow-ups**: A counselor fills the sheet from a real agreement. The size-check branch still has no pull request. Do not rebuild it.
 
 ## Next Steps
 
 **Human action required:** steps 1 and 3.
 
-1. [ ] **HUMAN** — Review and merge the pull request after the required checks pass.
-   - **Why a human:** The maintainer approves publishing the updated preview and shelter resources.
-   - **Done when:** The pull request is merged.
-2. [ ] **AUTOMATED** — Validate and deploy the site from main.
-3. [ ] **HUMAN** — Run both dispatch paths with a field officer and an intake worker, and ask a shelter volunteer to try the fundraising starter and print the shopping list.
-   - **Why a human:** Practitioners can check the handoff against local processes and confirm the resources work in a real planning session.
-   - **Done when:** The team records missing fields and practical feedback using fictional case examples.
-4. [ ] **AGENT** — Verify the main deployment, prepare the first tagged site release, and use practitioner feedback to specify the next software workflow.
+1. [ ] **HUMAN** — Review and merge this pull request.
+   - **Why a human:** merging is the maintainer's decision.
+   - **Done when:** the pull request is merged and the site workflow on main is green.
+2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
+   - **Done when:** https://whiskerandwrench.com/adopters/paperwork/ shows the sheet.
+3. [ ] **HUMAN** — Fill the printed sheet from one real adoption agreement and keep it at the shelter.
+   - **Why a human:** the page cannot see a shelter's agreement, and a contract written before that review would be a guess.
+   - **You need:** the published sheet, the agreement the shelter already uses, and a counselor who can say which lines do not fit.
+   - **Procedure:**
+     1. Open `/adopters/paperwork/` and print the sheet.
+     2. Fill every blank from the agreement. Leave a line empty when the shelter does not use it.
+     3. Keep the paper at the shelter. Do not post names, addresses, or chip numbers on a public issue.
+   - **Done when:** the filled sheet exists and no fee, deadline, or required-paper list has been added to the page.
+4. [ ] **AGENT** — Turn the counselor's notes into form fields only after that review. _(blocked by step 3)_

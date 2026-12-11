@@ -22,7 +22,7 @@ Each requirement carries a stable ID and explicit acceptance criteria. The mappi
 
 ## Product Summary
 
-The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index and Plan 001. The site includes a fictional dispatch to intake software preview. Operational software is outside this release (see `docs/product/app-vision.md`).
+The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index and Plan 001. The site includes a fictional dispatch to intake software preview and a printable adoption paperwork sheet. Operational software is outside this release (see `docs/product/app-vision.md`).
 
 ## Functional Requirements
 
@@ -90,6 +90,14 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 **FR-011** `MUST` Volunteers can print the existing Plan 001 shopping list.
 
 - `FR-011-AC-1`: The print button opens browser printing. The print layout retains the plan title, draft notice and shopping list, and omits build controls and unrelated sections.
+
+**FR-021** `MUST` A shelter can print a paperwork sheet for an adoption and fill it from the agreement it already uses.
+
+- `FR-021-AC-1`: The home page and `/software/` link to `/adopters/paperwork/`. The page says it is not an adoption contract, and it gives no sample fee, no deadline, and no list of papers a town requires.
+- `FR-021-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-021-AC-3`: Print keeps the title, the not-a-contract notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
+
+FR-012 through FR-020 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 
 ## Non-Functional Requirements
 

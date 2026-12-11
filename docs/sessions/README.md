@@ -32,3 +32,4 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-11 | [Adoption paperwork sheet](2026-12-11-adoption-paperwork.md) | adoption paperwork, adopters, FR-021, site/adopters/paperwork, contract, fee |
