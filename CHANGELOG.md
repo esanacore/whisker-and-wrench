@@ -8,6 +8,7 @@ This project follows semantic versioning.
 
 ### Added
 
+- Training notes at `/adopters/training/`. A family or counselor prints the sheet and writes what the shelter already said about how this animal lives. It is not a training program and it stores nothing.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.

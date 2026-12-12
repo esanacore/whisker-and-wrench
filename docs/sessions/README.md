@@ -32,3 +32,4 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-12 | [Training notes](2026-12-12-training-notes.md) | training notes, adopters, FR-022, site/adopters/training, training program, session length |

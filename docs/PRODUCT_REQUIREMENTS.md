@@ -91,6 +91,14 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 
 - `FR-011-AC-1`: The print button opens browser printing. The print layout retains the plan title, draft notice and shopping list, and omits build controls and unrelated sections.
 
+**FR-022** `MUST` A family can print training notes and fill them from what the shelter already said.
+
+- `FR-022-AC-1`: The home page and `/software/` link to `/adopters/training/`. The page says it is not a training program, and it names no method, sets no session length, and does not require a class.
+- `FR-022-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-022-AC-3`: Print keeps the title, the not-a-program notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
+
+FR-012 through FR-021 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
+
 ## Non-Functional Requirements
 
 ### Security

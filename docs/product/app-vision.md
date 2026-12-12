@@ -14,6 +14,10 @@
 - Pet insurance info (referrals; actually selling insurance needs a license)
 - Adoption paperwork and shelter contact
 
+## Training notes
+
+`/adopters/training/` is a printable sheet a family or counselor fills from what the shelter or foster already said. The lines cover who knows the animal, what they already do, what to practice first, what to leave alone, and who to ask. It is not a training program. It names no method and no tool, sets no session length, and does not require a class. It stores nothing. A counselor should try it with one real animal before any line becomes a lesson.
+
 ## First admin workflow preview
 
 The dispatch to intake preview uses a fictional stray-dog report. It shows assignment, the field outcome and the intake handoff. Use the [facilitator guide](dispatch-walkthrough.md) with officers and shelter staff to learn what information must cross that boundary and what happens when intake is delayed.

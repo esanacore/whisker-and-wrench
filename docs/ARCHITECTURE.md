@@ -7,6 +7,7 @@ This document provides a high-level overview of how this project is wired and or
 Today Whisker & Wrench is a static website plus build plans. There is no
 server, database or user data. The dispatch to intake preview in `site/software/` rehearses one admin workflow
 with a fixed fictional case. Named transitions cover an intake delay, retry and confirmed handoff. The preview keeps progress in memory and makes no case requests.
+`site/adopters/training/` is a printable sheet for what a shelter already told a family. It steps through blank lines and stores nothing. It is not a training program.
 See `docs/product/app-vision.md` for the broader product research.
 
 ## Component Diagram
