@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-12
 - **Agent:** Grok 4.7 (Cursor Automation)
-- **Branch / PR:** `cursor/bc-2e2105fb-615c-4373-9cd6-291aa41f7db5-fa65`
+- **Branch / PR:** `cursor/bc-2e2105fb-615c-4373-9cd6-291aa41f7db5-fa65`, pull request 43
 - **Topics:** training notes, adopters, FR-022, site/adopters/training, training program, session length
 - **Related:** docs/product/app-vision.md, FR-022, pull requests 23, 29, 32, 33, 34, 37, 38, 42, branch cursor/project-feature-evaluation-2f05
 
