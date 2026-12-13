@@ -32,3 +32,4 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-13 | [Insurance notes](2026-12-13-insurance-notes.md) | insurance notes, adopters, FR-023, site/adopters/insurance, pet insurance, referral |

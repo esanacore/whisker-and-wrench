@@ -15,7 +15,7 @@ normal pull requests, then published to the built-in GitHub wiki on merge by
 
 ## What this project does
 
-Whisker & Wrench publishes free furniture plans and prototypes software for animal shelters and animal control. The dispatch to intake preview walks through a fictional stray-dog call with an optional intake delay and retry. Shelters can use a fundraising starter and print the Plan 001 shopping list.
+Whisker & Wrench publishes free furniture plans and prototypes software for animal shelters and animal control. The dispatch to intake preview walks through a fictional stray-dog call with an optional intake delay and retry. Families can print insurance notes and fill them from what a shelter already said. The notes are not a policy, a quote, or a referral. Shelters can use a fundraising starter and print the Plan 001 shopping list.
 
 ## Getting started
 

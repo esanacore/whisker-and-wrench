@@ -15,6 +15,7 @@ Tools, plans and software to help animal shelters and animal control. Website: [
 - **Auto-deploy**: pushes to `main` deploy to Cloudflare Pages once the checks pass.
 - **Shelter fundraising starter** (`/shelters/#fundraising-starter`): set a target and draft a donor appeal for raised beds.
 - **Software preview** (`/software/`): walk through a fictional stray-dog call with either a confirmed shelter handoff or a delay and retry. Case progress resets on refresh.
+- **Insurance notes** (`/adopters/insurance/`): print blank lines for what a shelter already said about pet insurance. The page is not a policy, a quote, or a referral, and it saves nothing.
 - **Demo**: [demo.html](demo.html) is a one-file tour you can open from a clone; it's also live at [whiskerandwrench.com/demo.html](https://whiskerandwrench.com/demo.html).
 
 ```mermaid
