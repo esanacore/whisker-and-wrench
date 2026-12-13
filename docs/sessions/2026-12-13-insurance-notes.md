@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-13
 - **Agent:** Grok 4.7 (Cursor Automation)
-- **Branch / PR:** `cursor/bc-24eb5655-d783-46f0-9fff-fd4718b8ed9f-ca9c`
+- **Branch / PR:** `cursor/bc-24eb5655-d783-46f0-9fff-fd4718b8ed9f-ca9c`, pull request 44
 - **Topics:** insurance notes, adopters, FR-023, site/adopters/insurance, pet insurance, referral
 - **Related:** docs/product/app-vision.md, FR-023, pull requests 23, 29, 32, 33, 34, 37, 38, 42, 43, branch cursor/project-feature-evaluation-2f05
 
