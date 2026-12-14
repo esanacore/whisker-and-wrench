@@ -11,6 +11,7 @@ This project follows semantic versioning.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.
+- Plate in `docs/drawings/`: a one-page, patent-style drawing of the main parts with a numbered key. The cot is drawn dashed because it is not build-tested yet (Engineering Constitution 1.57.0, ADR-0008).
 
 - Dispatch to intake software preview at `/software/`. Step through a fictional stray-dog call, review the shelter intake handoff, and restart the sample.
 

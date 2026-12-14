@@ -16,6 +16,7 @@ Tools, plans and software to help animal shelters and animal control. Website: [
 - **Shelter fundraising starter** (`/shelters/#fundraising-starter`): set a target and draft a donor appeal for raised beds.
 - **Software preview** (`/software/`): walk through a fictional stray-dog call with either a confirmed shelter handoff or a delay and retry. Case progress resets on refresh.
 - **Demo**: [demo.html](demo.html) is a one-file tour you can open from a clone; it's also live at [whiskerandwrench.com/demo.html](https://whiskerandwrench.com/demo.html).
+- **Plate**: [docs/drawings/plate.svg](docs/drawings/plate.svg) is a one-page drawing of the main parts, with a numbered key in [docs/drawings/README.md](docs/drawings/README.md).
 
 ```mermaid
 flowchart LR
