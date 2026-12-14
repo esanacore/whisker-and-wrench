@@ -39,3 +39,4 @@ Newest first.
 | 2026-12-08 | [Plan 005 feeding station sheet](2026-12-08-feeding-stand-station-sheet.md) | feeding stand, plan 005, station sheet, FR-018, measure.html, plans/005-feeding-stand |
 | 2026-12-09 | [Donor update sheet](2026-12-09-donor-update-sheet.md) | fundraising, donor update, photos, stats, FR-019, shelters |
 | 2026-12-11 | [Adoption paperwork sheet](2026-12-11-adoption-paperwork.md) | adoption paperwork, adopters, FR-021, site/adopters/paperwork, contract, fee |
+| 2026-12-12 | [Training notes](2026-12-12-training-notes.md) | training notes, adopters, FR-022, site/adopters/training, training program, session length |

@@ -44,6 +44,7 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-018 | MUST | Feeding spot station sheet, no cut list | FR-018-AC-1, FR-018-AC-2, FR-018-AC-3 | `scripts/test-site.sh` smoke checks (FR-018); `tests/browser/feeding-stand.spec.mjs` | Verified |
 | FR-019 | MUST | Printable donor update sheet for photos and stats | FR-019-AC-1, FR-019-AC-2, FR-019-AC-3, FR-019-AC-4 | `scripts/test-site.sh` smoke checks (FR-019); `tests/browser/donor-update.spec.mjs`; `tests/browser` (axe + 375px for `/shelters/donor-update/`) | Verified |
 | FR-021 | MUST | Printable adoption paperwork sheet, not a contract | FR-021-AC-1, FR-021-AC-2, FR-021-AC-3 | `scripts/test-site.sh` smoke checks (FR-021); `tests/browser/paperwork.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/paperwork/`) | Verified |
+| FR-022 | MUST | Printable training notes, not a training program | FR-022-AC-1, FR-022-AC-2, FR-022-AC-3 | `scripts/test-site.sh` smoke checks (FR-022); `tests/browser/training.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/training/`) | Verified |
 
 ## Non-Functional Requirements
 

@@ -19,11 +19,11 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-12-11, adoption paperwork sheet.
-- **Changes**: Added `/adopters/paperwork/`, a six-check printable sheet. It is not a contract and stores nothing.
+- **Session**: 2026-12-12, training notes.
+- **Changes**: Added `/adopters/training/`, a six-note printable sheet. It is not a training program and stores nothing.
 - **Verification**: Declared site suite, including the new browser spec, axe, and the 375px check.
 - **Release**: Leave the change under Unreleased. Do not cut a version in this pull request. Pull request 23 already prepares 0.2.0 notes.
-- **Open follow-ups**: A counselor fills the sheet from a real agreement. The size-check branch still has no pull request. Do not rebuild it.
+- **Open follow-ups**: A counselor or foster fills the sheet from what they already tell families. The size-check branch still has no pull request. Do not rebuild it. Pull request 42 already covers adoption paperwork.
 
 ## Next Steps
 
@@ -33,13 +33,13 @@ format.
    - **Why a human:** merging is the maintainer's decision.
    - **Done when:** the pull request is merged and the site workflow on main is green.
 2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
-   - **Done when:** https://whiskerandwrench.com/adopters/paperwork/ shows the sheet.
-3. [ ] **HUMAN** — Fill the printed sheet from one real adoption agreement and keep it at the shelter.
-   - **Why a human:** the page cannot see a shelter's agreement, and a contract written before that review would be a guess.
-   - **You need:** the published sheet, the agreement the shelter already uses, and a counselor who can say which lines do not fit.
+   - **Done when:** https://whiskerandwrench.com/adopters/training/ shows the sheet.
+3. [ ] **HUMAN** — Fill the printed sheet from what one shelter or foster already tells families, and keep the paper at home or at the shelter.
+   - **Why a human:** the page cannot hear what a shelter already says, and a lesson written before that review would be a guess.
+   - **You need:** the published sheet, a counselor or foster who knows one animal, and a quiet place to write.
    - **Procedure:**
-     1. Open `/adopters/paperwork/` and print the sheet.
-     2. Fill every blank from the agreement. Leave a line empty when the shelter does not use it.
-     3. Keep the paper at the shelter. Do not post names, addresses, or chip numbers on a public issue.
-   - **Done when:** the filled sheet exists and no fee, deadline, or required-paper list has been added to the page.
+     1. Open `/adopters/training/` and print the sheet.
+     2. Fill every blank from what that person already tells families. Leave a line empty when they do not say it.
+     3. Keep the paper at home or at the shelter. Do not post names or phone numbers on a public issue.
+   - **Done when:** the filled sheet exists and no method, session length, or required class has been added to the page.
 4. [ ] **AGENT** — Turn the counselor's notes into form fields only after that review. _(blocked by step 3)_

@@ -27,6 +27,7 @@ Current version **0.2.0**.
 - **Software preview** (`/software/`): walk through a fictional stray-dog call with either a confirmed shelter handoff or a delay and retry. Case progress resets on refresh.
 - **Adopter preview** (`/adopters/`): step through questions for the first weeks with a fictional adopted dog. It is a conversation checklist, not veterinary or legal advice, and it saves nothing.
 - **Adoption paperwork sheet** (`/adopters/paperwork/`): print blank lines for the papers, fee, and signatures a shelter already uses. It is not a contract, and it saves nothing.
+- **Training notes** (`/adopters/training/`): print blank lines for what a shelter already told a family about how this animal lives. It is not a training program, and it saves nothing.
 - **Demo**: [demo.html](demo.html) is a one-file tour you can open from a clone; it's also live at [whiskerandwrench.com/demo.html](https://whiskerandwrench.com/demo.html).
 
 ```mermaid
