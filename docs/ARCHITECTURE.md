@@ -36,6 +36,10 @@ flowchart LR
 2. `scripts/build-site.sh` copies `site/` to `dist/`, `demo.html` to `dist/demo.html`, and each
    `plans/<plan>/guide.html` to `dist/plans/<plan>/index.html` with its `guide.css` and `guide.js` beside it.
    A plan with `measure.html` and no guide is served from that file instead. The fit sheet keeps nothing in the browser.
+1. Authors edit `site/` pages, `demo.html`, a plan's `guide.html`, `guide.css` and `guide.js`, or a not-yet-a-guide plan's `measure.html`, `measure.css` and `measure.js`.
+2. `scripts/build-site.sh` copies `site/` to `dist/`, `demo.html` to `dist/demo.html`, and each
+   `plans/<plan>/guide.html` to `dist/plans/<plan>/index.html` with its `guide.css` and `guide.js` beside it.
+   A plan with `measure.html` and no guide is served from that file instead. The run sheet keeps nothing in the browser.
 3. CI tests `dist/`, then uploads it to Cloudflare Pages on pushes to `main`.
 4. Visitors get plain static files. Guides run a small script in the
    browser (the step-by-step viewer); Plan 001 stores the current step number
@@ -58,6 +62,7 @@ flowchart LR
 - `scripts/`: build and test scripts, plus `serve-dist.mjs` (local server the browser tests use).
 - `tests/browser/`: Playwright tests: Plan 001 stepper, Plan 002 measuring sheet, 375px layout, axe accessibility.
 - `tests/browser/`: Playwright tests: Plan 001 stepper, Plan 003 fit sheet, 375px layout, axe accessibility.
+- `tests/browser/`: Playwright tests: Plan 001 stepper, Plan 004 run sheet, 375px layout, axe accessibility.
 - `docs/`: research, product notes and constitution docs.
 - `constitution/`: Eric's Engineering Constitution (submodule).
 - `dist/`: build output. Not committed.

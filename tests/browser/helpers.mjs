@@ -5,6 +5,7 @@ import { test as base, expect } from "@playwright/test";
 export const PAGES = ["/", "/plans/", "/shelters/", "/software/", "/adopters/", "/plans/001-shelter-cot/", "/404.html", "/demo.html"];
 export const PAGES = ["/", "/plans/", "/shelters/", "/software/", "/plans/001-shelter-cot/", "/plans/002-kitty-cot/", "/404.html", "/demo.html"];
 export const PAGES = ["/", "/plans/", "/shelters/", "/software/", "/plans/001-shelter-cot/", "/plans/003-cat-tower/", "/404.html", "/demo.html"];
+export const PAGES = ["/", "/plans/", "/shelters/", "/software/", "/plans/001-shelter-cot/", "/plans/004-play-yard/", "/404.html", "/demo.html"];
 
 // A test page that:
 // - answers any request to another host (Google Fonts) with an empty

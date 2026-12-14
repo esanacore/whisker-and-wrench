@@ -7,6 +7,7 @@
 # 4. Requirement smoke checks.
 # 5. Prove the link checker catches a broken link (negative test).
 # 6. Browser tests (Playwright): Plan 001 stepper, Plan 003 fit sheet, 375px layout, axe a11y.
+# 6. Browser tests (Playwright): Plan 001 stepper, Plan 004 run sheet, 375px layout, axe a11y.
 #
 # Usage: bash scripts/test-site.sh
 # One-time setup: `npm ci` and `npx playwright install chromium`.
@@ -113,6 +114,22 @@ if grep -qE "localStorage|sessionStorage" plans/003-cat-tower/measure.js; then
   smoke_fail=1
 else
   echo "PASS  FR-016: the fit sheet does not use browser storage"
+must_contain dist/plans/index.html 'href="/plans/004-play-yard/"' FR-017
+must_contain dist/plans/004-play-yard/index.html "Not a build guide" FR-017
+must_contain dist/plans/004-play-yard/index.html "no cut list" FR-017
+must_contain dist/plans/004-play-yard/index.html "no platform height" FR-017
+must_contain dist/plans/004-play-yard/index.html "no weight rating" FR-017
+if cmp -s plans/004-play-yard/measure.html dist/plans/004-play-yard/index.html; then
+  echo "PASS  FR-017: /plans/004-play-yard/ matches measure.html"
+else
+  echo "FAIL  FR-017: /plans/004-play-yard/ differs from measure.html"
+  smoke_fail=1
+fi
+if grep -qE "localStorage|sessionStorage" plans/004-play-yard/measure.js; then
+  echo "FAIL  FR-017: the run sheet stores data in the browser"
+  smoke_fail=1
+else
+  echo "PASS  FR-017: the run sheet does not use browser storage"
 fi
 if grep -qE 'src="https?://|href="https?://[^"]*\.(css|js)"|fonts\.googleapis' dist/demo.html; then
   echo "FAIL  FR-007: demo.html loads something from the network"; smoke_fail=1
