@@ -36,3 +36,4 @@ Newest first.
 | 2026-11-20 | [Kitty Cot measuring sheet](2026-11-20-kitty-cot-measure-sheet.md) | kitty cot, plan 002, measuring sheet, FR-015, measure.html, cut list |
 | 2026-11-24 | [Cat tower fit sheet](2026-11-24-cat-tower-fit-sheet.md) | Plan 003, Modular Cat Tower, fit sheet, plans/003-cat-tower, FR-016, measure.html |
 | 2026-12-01 | [Play yard run sheet](2026-12-01-play-yard-run-sheet.md) | Plan 004, Play Yard Platform, run sheet, plans/004-play-yard, FR-017, measure.html |
+| 2026-12-08 | [Plan 005 feeding station sheet](2026-12-08-feeding-stand-station-sheet.md) | feeding stand, plan 005, station sheet, FR-018, measure.html, plans/005-feeding-stand |

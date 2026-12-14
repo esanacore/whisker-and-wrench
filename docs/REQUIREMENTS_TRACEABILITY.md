@@ -41,6 +41,7 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-015 | MUST | Kitty Cot measuring sheet, no cut list | FR-015-AC-1, FR-015-AC-2, FR-015-AC-3 | `scripts/test-site.sh` smoke checks (FR-015); `tests/browser/kitty-cot.spec.mjs`; `tests/browser` (axe + 375px for `/plans/002-kitty-cot/`) | Verified |
 | FR-016 | MUST | Cat tower room fit sheet, with no cut list | FR-016-AC-1, FR-016-AC-2, FR-016-AC-3 | `scripts/test-site.sh` smoke checks (FR-016); `tests/browser/cat-tower.spec.mjs` | Verified |
 | FR-017 | MUST | Play yard run sheet, with no cut list | FR-017-AC-1, FR-017-AC-2, FR-017-AC-3 | `scripts/test-site.sh` smoke checks (FR-017); `tests/browser/play-yard.spec.mjs` | Verified |
+| FR-018 | MUST | Feeding spot station sheet, no cut list | FR-018-AC-1, FR-018-AC-2, FR-018-AC-3 | `scripts/test-site.sh` smoke checks (FR-018); `tests/browser/feeding-stand.spec.mjs` | Verified |
 
 ## Non-Functional Requirements
 

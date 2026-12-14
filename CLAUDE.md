@@ -55,6 +55,7 @@ TODO.md / CHANGELOG.md        Living task list and release notes
 site/                         Website source (home, plans index, 404, CSS, _headers)
 plans/LICENSE                 CC BY-NC 4.0 for all plans
 plans/001-shelter-cot/        Plan 001: PVC shelter cot (guide.html, guide.css, guide.js + spec)
+plans/005-feeding-stand/      Plan 005: station sheet (measure.html), not a build guide yet
 scripts/build-site.sh         Builds dist/: copies site/, demo.html, and each plans/*/guide.* to /plans/<plan>/
 scripts/test-site.sh          Full test suite (HTML validation, link check, smoke checks)
 docs/business-model.md        Pricing, funding, nonprofit vs LLC notes

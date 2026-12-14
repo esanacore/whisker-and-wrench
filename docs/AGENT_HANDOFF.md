@@ -19,27 +19,21 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-12-01, play yard run sheet.
-- **Changes**: Added `/plans/004-play-yard/`, a six-check run sheet for one outdoor run. It has no cut list, platform height, or weight rating, and it saves nothing in the browser.
-- **Verification**: `bash scripts/test-site.sh` passed (8 pages, 31 browser tests). Chromium was used to look at each check and the print layout.
-- **Release**: Left under Unreleased. No version bump. Pull request 23 already prepares 0.2.0 notes.
-- **Open follow-ups**: A person still has to measure one run. Plan 005 is still a name. Open pull requests 23, 29, 32, and 33 were left alone.
+- **Session**: 2026-12-08, Plan 005 feeding station sheet.
+- **Changes**: Added a printable station sheet at `/plans/005-feeding-stand/` (FR-018). It records one real feeding spot. It is not a build guide and it sets no pipe length, stand height, bowl count, or weight rating.
+- **Verification**: Declared site suite (`bash scripts/test-site.sh`), requirements traceability, and the secrets sweep.
+- **Release**: Left in Unreleased. This is a prep sheet, not a finished plan, and the maintainer merges it.
+- **Open follow-ups**: Do not turn Plan 005 into a guide until a person has filled the sheet at a real spot and a test stand has been built. Leave open pull requests #23, #29, #32, #33, and #34 alone unless a review finds a gap. Cloudflare Email Routing still needs Eric's approval before the contact address changes.
 
 ## Next Steps
 
 **Human action required:** steps 1 and 3.
 
-1. [ ] **HUMAN** — Review and merge this pull request.
-   - **Why a human:** merging is the maintainer's decision.
-   - **Done when:** the pull request is merged and the site workflow on main is green.
-2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
-   - **Done when:** https://whiskerandwrench.com/plans/004-play-yard/ shows the run sheet.
-3. [ ] **HUMAN** — Fill the printed sheet in one real outdoor run and keep it at the shelter.
-   - **Why a human:** the page cannot see a run, and a cut list written before that measurement would be a guess.
-   - **You need:** the published run sheet, a tape, and one outdoor run the shelter is willing to fit a platform into.
-   - **Procedure:**
-     1. Open `/plans/004-play-yard/` and print the sheet.
-     2. Fill every blank in the run. Use the same unit on every line.
-     3. Keep the paper at the shelter. Do not post the numbers on a public issue.
-   - **Done when:** the filled sheet exists and no pipe length, platform height, or weight rating has been added to the plan.
-4. [ ] **AGENT** — Turn that filled sheet into a play yard guide only after a test platform has been built and checked against it. _(blocked by step 3)_
+1. [ ] **HUMAN** — Review and merge this pull request after the required checks pass.
+   - **Why a human:** merging publishes the sheet, and that is the maintainer's decision.
+   - **Done when:** the pull request is merged and CI on the default branch is green.
+2. [ ] **AUTOMATED** — Validate and deploy the site from main.
+3. [ ] **HUMAN** — Print the station sheet and fill it in at one real feeding spot. Keep the paper at the shelter.
+   - **Why a human:** only someone at the shelter can measure the bowls, the floor, and the cleaning routine, and the notes can identify that shelter's setup.
+   - **Done when:** the filled sheet is stored at the shelter and has not been posted on a public issue.
+4. [ ] **AGENT** — Leave Plan 005 as a station sheet until that paper exists and a test stand has been built against it. Do not add pipe lengths, a stand height, a bowl count, or a weight rating before then.

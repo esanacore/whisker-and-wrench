@@ -18,6 +18,7 @@ See `docs/product/app-vision.md` for the broader product research.
 flowchart LR
     plans["plans/*/guide.html<br/>and measure.html"] --> build
     plans["plans/*/guide.html<br/>or measure.html"] --> build
+    plans["plans/*/guide.html or measure.html"] --> build
     site["site/<br/>(home, plans index, CSS)"] --> build
     build["scripts/build-site.sh"] --> dist["dist/"]
     dist --> tests["scripts/test-site.sh<br/>html-validate + link check<br/>Playwright + axe"]
@@ -40,6 +41,11 @@ flowchart LR
 2. `scripts/build-site.sh` copies `site/` to `dist/`, `demo.html` to `dist/demo.html`, and each
    `plans/<plan>/guide.html` to `dist/plans/<plan>/index.html` with its `guide.css` and `guide.js` beside it.
    A plan with `measure.html` and no guide is served from that file instead. The run sheet keeps nothing in the browser.
+1. Authors edit `site/` pages, `demo.html`, or a plan's `guide.html`, `guide.css` and `guide.js`.
+   A plan that is not a guide yet can use `measure.html`, `measure.css` and `measure.js`.
+2. `scripts/build-site.sh` copies `site/` to `dist/`, `demo.html` to `dist/demo.html`, and each
+   `plans/<plan>/guide.html` to `dist/plans/<plan>/index.html` with its `guide.css` and `guide.js` beside it.
+   When a plan has `measure.html` and no guide, that file is served at `/plans/<plan>/` instead.
 3. CI tests `dist/`, then uploads it to Cloudflare Pages on pushes to `main`.
 4. Visitors get plain static files. Guides run a small script in the
    browser (the step-by-step viewer); Plan 001 stores the current step number
@@ -63,6 +69,9 @@ flowchart LR
 - `tests/browser/`: Playwright tests: Plan 001 stepper, Plan 002 measuring sheet, 375px layout, axe accessibility.
 - `tests/browser/`: Playwright tests: Plan 001 stepper, Plan 003 fit sheet, 375px layout, axe accessibility.
 - `tests/browser/`: Playwright tests: Plan 001 stepper, Plan 004 run sheet, 375px layout, axe accessibility.
+- `plans/`: build plans. A published plan has `guide.html` (visual guide) and `README.md` (plain-text spec). Plan 005 has `measure.html` instead: a station sheet, not a guide. Licensed CC BY-NC 4.0.
+- `scripts/`: build and test scripts, plus `serve-dist.mjs` (local server the browser tests use).
+- `tests/browser/`: Playwright tests: Plan 001 stepper, Plan 005 station sheet, 375px layout, axe accessibility.
 - `docs/`: research, product notes and constitution docs.
 - `constitution/`: Eric's Engineering Constitution (submodule).
 - `dist/`: build output. Not committed.

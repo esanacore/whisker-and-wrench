@@ -16,6 +16,7 @@ Keep entries specific, actionable, and current.
 - [ ] Measure one real cat kennel with the Plan 002 sheet and keep the numbers with the shelter. Do not write a Kitty Cot cut list until that sheet exists and a test cot has been built.
 - [ ] Keep Plan 003 a fit sheet until someone measures a real room and a test tower is built. Do not add shelf sizes, pipe lengths, or a weight rating before that.
 - [ ] Keep Plan 004 a run sheet until someone measures a real outdoor run and a test platform is built. Do not add a platform height, pipe lengths, or a weight rating before that.
+- [ ] Keep Plan 005 a station sheet until someone measures a real feeding spot and a test stand is built. Do not add a stand height, a bowl count, pipe lengths, or a weight rating before that.
 
 ## Technical Debt
 

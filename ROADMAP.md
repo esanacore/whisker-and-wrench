@@ -24,6 +24,7 @@
 | 004 | Play Yard Platform | Low dog bench / lookout for outdoor runs | Planned |
 | 004 | Play Yard Platform | Run sheet for one outdoor run. No pipe lengths, platform height, or weight rating until a run is measured and a test platform is built | Run sheet |
 | 005 | Raised Feeding Stand | Two-bowl stand, hose-down friendly | Planned |
+| 005 | Raised Feeding Stand | Station sheet for one feeding spot. No pipe lengths, stand height, bowl count, or weight rating until a spot is measured and a test stand is built | Station sheet |
 
 Also: small and large versions of 001 (only B, C and fabric lengths change).
 

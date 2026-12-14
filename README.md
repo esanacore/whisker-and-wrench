@@ -17,6 +17,7 @@ Current version **0.2.0**.
 - **Plan 002: Kitty Cot measuring sheet** (`plans/002-kitty-cot/`): a printable sheet for recording one cat kennel before anyone designs the cot. Served at `/plans/002-kitty-cot/`. Not a build guide, and it has no pipe lengths.
 - **Plan 003: Modular Cat Tower** (`plans/003-cat-tower/`): a fit sheet for the room a tower has to stand in. Served at `/plans/003-cat-tower/`. Not a build guide. No cut list, shelf size, or weight rating.
 - **Plan 004: Play Yard Platform** (`plans/004-play-yard/`): a run sheet for the outdoor run a low platform has to sit in. Served at `/plans/004-play-yard/`. Not a build guide. No cut list, platform height, or weight rating.
+- **Plan 005: Raised Feeding Stand** (`plans/005-feeding-stand/`): a station sheet for the feeding spot a raised stand has to fit. Served at `/plans/005-feeding-stand/`. Not a build guide. No cut list, stand height, or weight rating.
 - **Automated checks**: every push builds the site, validates the HTML, checks internal and external links, and runs the engineering constitution's checks.
 - **Auto-deploy**: pushes to `main` deploy to Cloudflare Pages once the checks pass.
 - **Shelter fundraising starter** (`/shelters/#fundraising-starter`): estimate a target in whole US dollars and draft a donor appeal for raised beds.
@@ -86,6 +87,7 @@ It builds `dist/`, validates every page with html-validate, checks every interna
 It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the Plan 002 measuring sheet, and the dispatch to intake walkthrough, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
 It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the Plan 003 fit sheet, and the dispatch to intake walkthrough, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
 It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the play yard run sheet, and the dispatch to intake walkthrough, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
+It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the Plan 005 station sheet, and the dispatch to intake walkthrough, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
 
 ## Deploy
 
@@ -109,6 +111,7 @@ plans/
   002-kitty-cot/              Plan 002: measure.html, measure.css, measure.js (no cut list)
   003-cat-tower/              Plan 003: measure.html, measure.css, measure.js (fit sheet, not a guide)
   004-play-yard/              Plan 004: measure.html run sheet, not a build guide yet
+  005-feeding-stand/          Plan 005: measure.html station sheet, not a build guide yet
 scripts/
   build-site.sh               Assemble dist/ from site/ and plans/
   test-site.sh                Full test suite
