@@ -9,7 +9,7 @@
 ## Website next steps
 
 1. Decide on `www` and the extra domains (whiskerandwrench.org, whiskerwrench.com) as redirects.
-2. Ask shelters to try the fundraising starter with a sample budget and donation appeal.
+2. Ask shelters to try the fundraising starter and the donor update sheet with a sample budget, an appeal, and numbers from their own records.
 3. Turn on Cloudflare Web Analytics (cookie-free) once there's traffic worth measuring.
 
 ## Furniture plan series
@@ -17,10 +17,10 @@
 | # | Plan | Notes | Status |
 |---|------|-------|--------|
 | 001 | PVC Shelter Cot, medium | Raised dog bed, 1" Sch 40, standard tees/elbows | Draft, needs a test build |
-| 002 | Kitty Cot | Small raised bed that fits a cat kennel | Planned |
-| 003 | Modular Cat Tower | PVC posts, wipeable non-porous shelves, comes apart fast for cleaning | Planned |
-| 004 | Play Yard Platform | Low dog bench / lookout for outdoor runs | Planned |
-| 005 | Raised Feeding Stand | Two-bowl stand, hose-down friendly | Planned |
+| 002 | Kitty Cot | Small raised bed that fits a cat kennel. Measuring sheet only, no cut list | Measure first |
+| 003 | Modular Cat Tower | Fit sheet for one room. No pipe lengths, shelf sizes, or weight rating until a room is measured and a test tower is built | Fit sheet |
+| 004 | Play Yard Platform | Run sheet for one outdoor run. No pipe lengths, platform height, or weight rating until a run is measured and a test platform is built | Run sheet |
+| 005 | Raised Feeding Stand | Station sheet for one feeding spot. No pipe lengths, stand height, bowl count, or weight rating until a spot is measured and a test stand is built | Station sheet |
 
 Also: small and large versions of 001 (only B, C and fabric lengths change).
 
@@ -33,7 +33,7 @@ Also: small and large versions of 001 (only B, C and fabric lengths change).
 
 ## Software
 
-The dispatch to intake preview at `/software/` lets staff compare a confirmed handoff and a repeatable intake delay using one fictional case. The broader product direction still depends on field research.
+The dispatch to intake preview at `/software/` lets staff rehearse a field-to-shelter receipt and a repeatable intake delay using one fictional case. The adopter preview at `/adopters/` lists questions for the first weeks after a fictional adoption and does not give care instructions. Three printable sheets hold what a shelter already says: `/adopters/paperwork/` (not a contract), `/adopters/training/` (not a training program), and `/adopters/insurance/` (not a policy, a quote, or a referral). The broader product direction still depends on field research.
 
 1. Interview Mom (ACO, Town of Babylon NY) about a day of animal control work: calls, dispatch, field visits, records, licensing, what software they use now and what's painful.
 2. Talk to 3 to 5 shelters about what they'd pay for.

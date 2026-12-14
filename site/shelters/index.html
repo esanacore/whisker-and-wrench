@@ -20,6 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Big+Shoulders+Display:wght@900&amp;family=Fredoka:wght@600;700&amp;display=swap">
   <link rel="stylesheet" href="/assets/site.css">
+  <script src="/shelters/fundraising.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -62,11 +63,17 @@
         <span class="eyebrow">Now listening</span>
         <h3>Software pilot</h3>
         <p>We're designing tools for records, calls, field visits, and new adopters. If your current software gets in the way, we want to hear about it. Pilot shelters help shape what we build.</p>
+        <div class="actions">
+          <a class="go" href="/adopters/paperwork/">Print an adoption paperwork sheet</a>
+          <a class="go" href="/adopters/training/">Print training notes</a>
+          <a class="go" href="/adopters/insurance/">Print insurance notes</a>
+        </div>
       </div>
       <div class="card">
         <span class="eyebrow">Free with any project</span>
         <h3>Fundraising kit</h3>
-        <p>A short write-up, a dollar goal, and photos and stats you can share with donors, ready to drop into a fundraiser.</p>
+        <p>A short write-up, a way to set a dollar goal, and a sheet for the photos and stats your shelter copies from its own records.</p>
+        <a class="go" href="/shelters/donor-update/">See the donor update sheet</a>
       </div>
     </div>
   </section>
@@ -83,7 +90,7 @@
     <h2>How to pay for it</h2>
     <div class="callout">
       <h3>Run your own fundraiser, then pay the invoice</h3>
-      <p>Your shelter runs the fundraiser (a GoFundMe charity fundraiser works well), so donations go straight to you. If you're a registered nonprofit, that keeps them tax-deductible for your donors. Once it's funded, you pay our invoice. Start with the <a href="#fundraising-starter">fundraising starter</a> below.</p>
+      <p>Run the fundraiser through the donation page your shelter has approved. Once funded, use the proceeds to pay the written invoice. Start with the <a href="#fundraising-starter">fundraising starter</a> below.</p>
     </div>
   </section>
 
@@ -111,6 +118,30 @@
         <p>“Help [shelter name] raise [amount] for [number] raised beds. The funds will cover [materials or build costs]. Give through [official shelter donation page]. We'll post an update when the beds are ready.”</p>
         <p>Replace the brackets, confirm the budget and donation link with your shelter, and choose a date to report back to donors.</p>
       </div>
+      <div class="card">
+        <h3>Photos and stats</h3>
+        <p>Print a sheet, copy the numbers from your own quote and donation page, and list the photos to take. The sheet has no sample amounts and no sample animal counts.</p>
+        <a class="go" href="/shelters/donor-update/">Open the donor update sheet</a>
+      </div>
+    </div>
+    <div id="fundraising-estimator" hidden>
+      <form class="card" id="fundraising-form" aria-labelledby="estimator-title" aria-describedby="estimator-help" autocomplete="off">
+        <h3 id="estimator-title">Estimate a fundraising target</h3>
+        <p id="estimator-help">Use whole US dollars. Include delivery in project costs and subtract only confirmed pledges. The estimate stays on this page.</p>
+        <div class="estimator-fields">
+          <label>Project costs ($)
+            <input id="project-cost" type="number" min="0" max="1000000" step="1" inputmode="numeric" required>
+          </label>
+          <label>Expected fees ($)
+            <input id="project-fees" type="number" min="0" max="1000000" step="1" inputmode="numeric" value="0" required>
+          </label>
+          <label>Confirmed pledges ($)
+            <input id="project-pledges" type="number" min="0" max="1000000" step="1" inputmode="numeric" value="0" required>
+          </label>
+        </div>
+        <div><button class="btn" type="submit">Calculate target</button></div>
+        <p><output id="project-target" for="project-cost project-fees project-pledges"></output></p>
+      </form>
     </div>
   </section>
 

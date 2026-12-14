@@ -7,20 +7,30 @@
 
 Tools, plans and software to help animal shelters and animal control. Website: [whiskerandwrench.com](https://whiskerandwrench.com).
 
+Current version **0.2.0**.
+
 ## Current Capabilities
 
 - **Website** (`site/`): home page, build plans index, 404 page. Plain HTML and CSS, no framework, dark mode, works on phones.
-- **Plan 001: PVC Shelter Cot** (`plans/001-shelter-cot/`): an interactive, LEGO-style build guide for a raised dog cot made only from big-box plumbing parts. Served at `/plans/001-shelter-cot/`. Includes a printable shopping list for volunteers. Draft, not yet build-tested.
+- **Plan 001: PVC Shelter Cot** (`plans/001-shelter-cot/`): an interactive, LEGO-style build guide for a raised dog cot made only from big-box plumbing parts. Served at `/plans/001-shelter-cot/`. Includes a volunteer shopping checklist and a print layout. Draft, not yet build-tested.
+- **Plan 002: Kitty Cot measuring sheet** (`plans/002-kitty-cot/`): a printable sheet for recording one cat kennel before anyone designs the cot. Served at `/plans/002-kitty-cot/`. Not a build guide, and it has no pipe lengths.
+- **Plan 003: Modular Cat Tower** (`plans/003-cat-tower/`): a fit sheet for the room a tower has to stand in. Served at `/plans/003-cat-tower/`. Not a build guide. No cut list, shelf size, or weight rating.
+- **Plan 004: Play Yard Platform** (`plans/004-play-yard/`): a run sheet for the outdoor run a low platform has to sit in. Served at `/plans/004-play-yard/`. Not a build guide. No cut list, platform height, or weight rating.
+- **Plan 005: Raised Feeding Stand** (`plans/005-feeding-stand/`): a station sheet for the feeding spot a raised stand has to fit. Served at `/plans/005-feeding-stand/`. Not a build guide. No cut list, stand height, or weight rating.
 - **Automated checks**: every push builds the site, validates the HTML, checks internal and external links, and runs the engineering constitution's checks.
 - **Auto-deploy**: pushes to `main` deploy to Cloudflare Pages once the checks pass.
-- **Shelter fundraising starter** (`/shelters/#fundraising-starter`): set a target and draft a donor appeal for raised beds.
-- **Software preview** (`/software/`): walk through a fictional stray-dog call with either a confirmed shelter handoff or a delay and retry. Case progress resets on refresh.
+- **Shelter fundraising starter** (`/shelters/#fundraising-starter`): estimate a target in whole US dollars and draft a donor appeal for raised beds. The donor update sheet (`/shelters/donor-update/`) lists photos to take and leaves every stat line blank.
+- **Software preview** (`/software/`): walk through a fictional stray-dog call from field readiness to separate shelter receipt confirmation, with a delay and retry option. Case progress resets on refresh.
+- **Adopter preview** (`/adopters/`): step through questions for the first weeks with a fictional adopted dog. It is a conversation checklist, not veterinary or legal advice, and it saves nothing.
+- **Adoption paperwork sheet** (`/adopters/paperwork/`): print blank lines for the papers, fee, and signatures a shelter already uses. It is not a contract, and it saves nothing.
+- **Training notes** (`/adopters/training/`): print blank lines for what a shelter already told a family about how this animal lives. It is not a training program, and it saves nothing.
+- **Insurance notes** (`/adopters/insurance/`): print blank lines for what a shelter already said about pet insurance. The page is not a policy, a quote, or a referral, and it saves nothing.
 - **Demo**: [demo.html](demo.html) is a one-file tour you can open from a clone; it's also live at [whiskerandwrench.com/demo.html](https://whiskerandwrench.com/demo.html).
 - **Plate**: [docs/drawings/plate.svg](docs/drawings/plate.svg) is a one-page drawing of the main parts, with a numbered key in [docs/drawings/README.md](docs/drawings/README.md).
 
 ```mermaid
 flowchart LR
-    plans["plans/*/guide.html"] --> build["scripts/build-site.sh"]
+    plans["plans/*/guide.html or measure.html"] --> build["scripts/build-site.sh"]
     site["site/"] --> build
     build --> dist["dist/"] --> checks["HTML + link checks"] --> cf["Cloudflare Pages"]
 ```
@@ -64,7 +74,7 @@ python3 -m http.server 8788 --directory dist
 
 </details>
 
-You can also open `plans/001-shelter-cot/guide.html` straight in a browser. Use the arrow keys or swipe to step through.
+You can also open `plans/001-shelter-cot/guide.html` straight in a browser. Use the arrow keys or swipe to step through. The sheets for Plans 002 to 005 (`plans/<plan>/measure.html`) open the same way. They are sheets to fill in, not cut lists.
 
 ## Test
 
@@ -74,7 +84,7 @@ Same command on every platform (use Git Bash on Windows):
 bash scripts/test-site.sh
 ```
 
-It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps and the dispatch to intake walkthrough, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
+It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the four plan sheets (Plans 002 to 005), the dispatch to intake walkthrough, the first-weeks checklist, and the printable sheets, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
 
 ## Deploy
 
@@ -95,6 +105,10 @@ demo.html                     Self-contained demo page (served at /demo.html)
 plans/
   LICENSE                     CC BY-NC 4.0 for all build plans
   001-shelter-cot/            Plan 001: guide.html, guide.css, guide.js + README spec
+  002-kitty-cot/              Plan 002: measure.html, measure.css, measure.js (no cut list)
+  003-cat-tower/              Plan 003: measure.html, measure.css, measure.js (fit sheet, not a guide)
+  004-play-yard/              Plan 004: measure.html run sheet, not a build guide yet
+  005-feeding-stand/          Plan 005: measure.html station sheet, not a build guide yet
 scripts/
   build-site.sh               Assemble dist/ from site/ and plans/
   test-site.sh                Full test suite
