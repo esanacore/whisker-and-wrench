@@ -6,13 +6,7 @@ This project follows semantic versioning.
 
 ## Unreleased
 
-## 0.2.0 - 2026-11-09
-
 ### Added
-
-- Separate field readiness and shelter receipt actions in the dispatch preview, with retry when intake cannot confirm receipt.
-- Browser-only fundraising target estimator for whole US dollars.
-- Keyboard-accessible cot shopping checklist with progress and reset. The print layout keeps the supply list and omits checklist controls.
 
 - First weeks home checklist at `/adopters/`. A new pet parent can step through food, grooming, prevention, vaccine papers and town registration for a fictional adopted dog, then review the questions to confirm. The page gives no product names or doses and saves nothing.
 - Plan 002 Kitty Cot measuring sheet at `/plans/002-kitty-cot/`. It walks through where to measure a cat kennel and prints a blank log. It is not a build guide and has no pipe lengths.
@@ -23,6 +17,14 @@ This project follows semantic versioning.
 - Adoption paperwork sheet at `/adopters/paperwork/`. A shelter prints it and writes the papers, fee, and signatures its own process already uses. It is not a contract and it stores nothing.
 - Training notes at `/adopters/training/`. A family or counselor prints the sheet and writes what the shelter already said about how this animal lives. It is not a training program and it stores nothing.
 - Insurance notes at `/adopters/insurance/`. A family prints the sheet and writes what the shelter already said. It is not a policy, a quote, or a referral, and it stores nothing.
+
+## 0.2.0 - 2026-11-09
+
+### Added
+
+- Separate field readiness and shelter receipt actions in the dispatch preview, with retry when intake cannot confirm receipt.
+- Browser-only fundraising target estimator for whole US dollars.
+- Keyboard-accessible cot shopping checklist with progress and reset. The print layout keeps the supply list and omits checklist controls.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.

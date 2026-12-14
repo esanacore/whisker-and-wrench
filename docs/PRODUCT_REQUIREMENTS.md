@@ -108,39 +108,31 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 
 - `FR-014-AC-1`: Each supply line can be checked from the keyboard and its quantity is announced with the item. The count updates and Clear checks or refresh resets all checks.
 - `FR-014-AC-2`: Checklist keyboard actions do not move the build step. Printed output retains the list and hides interactive checklist controls.
-**FR-024** `MUST` A new pet parent can rehearse questions for the first weeks after a fictional adoption.
 
-- `FR-024-AC-1`: The home page links to `/adopters/`. The checklist starts on food and advances through grooming, prevention, vaccine papers and town registration. The first action works from the keyboard.
-- `FR-024-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
-- `FR-024-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
 **FR-015** `MUST` A volunteer can record the kennel measurements a Kitty Cot has to fit, without a cut list.
 
 - `FR-015-AC-1`: `/plans/` links to `/plans/002-kitty-cot/`. The page says it is not a build guide and that it has no cut list.
 - `FR-015-AC-2`: Next walks through every measurement in order. Each one shows its name and a drawing. Back returns to the previous measurement. The last measurement's button reads "Start over" and returns to the first. The first action works from the keyboard.
 - `FR-015-AC-3`: Print keeps the title, the not-a-build notice, and every blank line, and hides the walkthrough controls. The page gives no pipe length. Refresh starts over. The sheet uses no browser storage.
 
-FR-012, FR-013, and FR-014 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 **FR-016** `MUST` A volunteer can record the room a modular cat tower has to fit, without a cut list, a shelf size, or a weight rating.
 
 - `FR-016-AC-1`: `/plans/` links to `/plans/003-cat-tower/`. The page says it is not a build guide and that it has no cut list, no shelf size, and no weight rating.
 - `FR-016-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
 - `FR-016-AC-3`: Print keeps the title, the not-a-build notice, and every blank line, and hides the walkthrough controls. The page gives no pipe length, shelf size, or weight. Refresh starts over. The sheet uses no browser storage.
 
-FR-012, FR-013, FR-014, and FR-015 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 **FR-017** `MUST` A volunteer can record the outdoor run a play yard platform has to fit, without a cut list, a platform height, or a weight rating.
 
 - `FR-017-AC-1`: `/plans/` links to `/plans/004-play-yard/`. The page says it is not a build guide and that it has no cut list, no platform height, and no weight rating.
 - `FR-017-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
 - `FR-017-AC-3`: Print keeps the title, the not-a-build notice, and every blank line, and hides the walkthrough controls. The page gives no pipe length, platform height, or weight. Refresh starts over. The sheet uses no browser storage.
 
-FR-012, FR-013, FR-014, FR-015, and FR-016 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 **FR-018** `MUST` A volunteer can record the feeding spot a raised stand has to fit, without a cut list, a stand height, or a weight rating.
 
 - `FR-018-AC-1`: `/plans/` links to `/plans/005-feeding-stand/`. The page says it is not a build guide and that it has no cut list, no stand height, and no weight rating.
 - `FR-018-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
 - `FR-018-AC-3`: Print keeps the title, the not-a-build notice, and every blank line, and hides the walkthrough controls. The page gives no pipe length, stand height, or weight. Refresh starts over. The sheet uses no browser storage.
 
-FR-012, FR-013, FR-014, FR-015, FR-016, and FR-017 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 **FR-019** `MUST` Shelters can print a donor update sheet for photos and stats.
 
 - `FR-019-AC-1`: The fundraising starter links to `/shelters/donor-update/`.
@@ -149,27 +141,32 @@ FR-012, FR-013, FR-014, FR-015, FR-016, and FR-017 are unused on this branch so 
 - `FR-019-AC-4`: Print shows the title, every check, and the write-in lines, and hides the stepper controls and the site header.
 
 FR-012 through FR-018 are reserved by open pull requests and are not defined on this branch.
+
 **FR-021** `MUST` A shelter can print a paperwork sheet for an adoption and fill it from the agreement it already uses.
 
 - `FR-021-AC-1`: The home page and `/software/` link to `/adopters/paperwork/`. The page says it is not an adoption contract, and it gives no sample fee, no deadline, and no list of papers a town requires.
 - `FR-021-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
 - `FR-021-AC-3`: Print keeps the title, the not-a-contract notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
 
-FR-012 through FR-020 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 **FR-022** `MUST` A family can print training notes and fill them from what the shelter already said.
 
 - `FR-022-AC-1`: The home page and `/software/` link to `/adopters/training/`. The page says it is not a training program, and it names no method, sets no session length, and does not require a class.
 - `FR-022-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
 - `FR-022-AC-3`: Print keeps the title, the not-a-program notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
 
-FR-012 through FR-021 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 **FR-023** `MUST` A family can print insurance notes and fill them from what the shelter already said.
 
 - `FR-023-AC-1`: The home page and `/software/` link to `/adopters/insurance/`. The page says it is not a policy, not a quote, and not a referral, and that Whisker & Wrench does not sell pet insurance. It names no company and sets no price.
 - `FR-023-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
 - `FR-023-AC-3`: Print keeps the title, the not-a-policy notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
 
-FR-012 through FR-022 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
+**FR-024** `MUST` A new pet parent can rehearse questions for the first weeks after a fictional adoption.
+
+- `FR-024-AC-1`: The home page links to `/adopters/`. The checklist starts on food and advances through grooming, prevention, vaccine papers and town registration. The first action works from the keyboard.
+- `FR-024-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
+- `FR-024-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
+
+FR-020 is not assigned here. The medium cot size check on branch `cursor/project-feature-evaluation-2f05` uses it, and that branch has no pull request yet.
 
 ## Non-Functional Requirements
 

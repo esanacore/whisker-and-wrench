@@ -13,8 +13,7 @@ Keep entries specific, actionable, and current.
 - [ ] Ask someone who already talks with families about pet insurance to fill `/adopters/insurance/` from what they already say, and note which blank lines they leave empty. Do not add a company, a price, or a recommendation before that review.
 
 - [ ] Decide on `www.whiskerandwrench.com` and the extra domains as redirects to the apex.
-- [ ] Ask a shelter to test the fundraising estimator with a sample budget and appeal, then refine the prompts and whole-dollar assumption.
-- [ ] Ask a shelter to test the fundraising starter and the donor update sheet with a sample budget, an appeal, and numbers from their own records, then refine the prompts.
+- [ ] Ask a shelter to test the fundraising estimator and the donor update sheet with a sample budget, an appeal, and numbers from their own records, then refine the prompts and the whole-dollar assumption.
 - [ ] Set up hello@whiskerandwrench.com with Cloudflare Email Routing (forwards to Eric's Gmail; adds 3 MX + 1 SPF TXT record, approved 2026-10-26), then swap it into `/shelters/#contact`. Steps in `docs/OPERATIONS.md`.
 - [ ] Turn the Plan 001 guide renderer into a reusable template so new plans are mostly data (see ROADMAP).
 - [ ] Measure one real cat kennel with the Plan 002 sheet and keep the numbers with the shelter. Do not write a Kitty Cot cut list until that sheet exists and a test cot has been built.
@@ -26,9 +25,6 @@ Keep entries specific, actionable, and current.
 
 - [x] `demo.html` is a real self-contained demo (simulated 3-step stepper, links to the live guide), served at `/demo.html`.
 - [ ] `.constitution-bootstrap/` holds the bootstrap report and merge templates. Delete once Eric is happy the merges are done.
-- [ ] Pull requests 23 and 29 both declare FR-012. When they merge, keep one owner for that id. This branch uses FR-021 and leaves FR-012 through FR-020 unused.
-- [ ] Pull requests 23 and 29 both declare FR-012, and later branches use FR-015 through FR-021. When they merge, keep one owner for each id. This branch uses FR-022 and leaves FR-012 through FR-021 unused.
-- [ ] Pull requests 23 and 29 both declare FR-012, and later branches use FR-015 through FR-022. When they merge, keep one owner for each id. This branch uses FR-023 and leaves FR-012 through FR-022 unused.
 - [ ] The first three commits predate the Conventional Commits rule. Leave as is (rewriting pushed history isn't worth it).
 - [x] CSP no longer allows `'unsafe-inline'`. Guide CSS/JS live in `guide.css`/`guide.js`; a smoke check blocks new inline code.
 

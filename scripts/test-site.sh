@@ -6,8 +6,7 @@
 # 3. Check every internal link and #anchor resolves.
 # 4. Requirement smoke checks.
 # 5. Prove the link checker catches a broken link (negative test).
-# 6. Browser tests (Playwright): Plan 001 stepper, Plan 003 fit sheet, 375px layout, axe a11y.
-# 6. Browser tests (Playwright): Plan 001 stepper, Plan 004 run sheet, 375px layout, axe a11y.
+# 6. Browser tests (Playwright): Plan 001 stepper, the printable sheets, 375px layout, axe a11y.
 #
 # Usage: bash scripts/test-site.sh
 # One-time setup: `npm ci` and `npx playwright install chromium`.
@@ -53,11 +52,7 @@ for guide in plans/*/guide.html; do
     smoke_fail=1
   fi
 done
-for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/software/index.html dist/adopters/index.html dist/404.html dist/plans/*/index.html; do
-for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/404.html dist/plans/*/index.html; do
-for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/software/index.html dist/adopters/paperwork/index.html dist/404.html dist/plans/*/index.html; do
-for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/software/index.html dist/adopters/training/index.html dist/404.html dist/plans/*/index.html; do
-for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/software/index.html dist/adopters/insurance/index.html dist/404.html dist/plans/*/index.html; do
+for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/adopters/index.html dist/adopters/paperwork/index.html dist/adopters/training/index.html dist/adopters/insurance/index.html dist/404.html dist/plans/*/index.html; do
   must_contain "$page" 'href="/"' FR-004
 done
 must_contain dist/index.html 'href="/adopters/"' FR-024
@@ -117,6 +112,7 @@ if grep -qE "localStorage|sessionStorage" plans/002-kitty-cot/measure.js; then
   smoke_fail=1
 else
   echo "PASS  FR-015: the measuring sheet does not use browser storage"
+fi
 must_contain dist/plans/index.html 'href="/plans/003-cat-tower/"' FR-016
 must_contain dist/plans/003-cat-tower/index.html "Not a build guide" FR-016
 must_contain dist/plans/003-cat-tower/index.html "no cut list" FR-016
@@ -133,6 +129,7 @@ if grep -qE "localStorage|sessionStorage" plans/003-cat-tower/measure.js; then
   smoke_fail=1
 else
   echo "PASS  FR-016: the fit sheet does not use browser storage"
+fi
 must_contain dist/plans/index.html 'href="/plans/004-play-yard/"' FR-017
 must_contain dist/plans/004-play-yard/index.html "Not a build guide" FR-017
 must_contain dist/plans/004-play-yard/index.html "no cut list" FR-017
@@ -149,6 +146,7 @@ if grep -qE "localStorage|sessionStorage" plans/004-play-yard/measure.js; then
   smoke_fail=1
 else
   echo "PASS  FR-017: the run sheet does not use browser storage"
+fi
 must_contain dist/plans/index.html 'href="/plans/005-feeding-stand/"' FR-018
 must_contain dist/plans/005-feeding-stand/index.html "Not a build guide" FR-018
 must_contain dist/plans/005-feeding-stand/index.html "no cut list" FR-018
