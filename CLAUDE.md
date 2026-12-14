@@ -55,6 +55,7 @@ TODO.md / CHANGELOG.md        Living task list and release notes
 site/                         Website source (home, plans index, 404, CSS, _headers)
 plans/LICENSE                 CC BY-NC 4.0 for all plans
 plans/001-shelter-cot/        Plan 001: PVC shelter cot (guide.html, guide.css, guide.js + spec)
+plans/005-feeding-stand/      Plan 005: station sheet (measure.html), not a build guide yet
 scripts/build-site.sh         Builds dist/: copies site/, demo.html, and each plans/*/guide.* to /plans/<plan>/
 scripts/test-site.sh          Full test suite (HTML validation, link check, smoke checks)
 docs/business-model.md        Pricing, funding, nonprofit vs LLC notes
@@ -65,7 +66,7 @@ constitution/                 Engineering constitution submodule
 .github/workflows/site.yml    Site checks + Cloudflare Pages deploy
 ```
 
-Plan guides live only in `plans/<plan>/` (`guide.html`, `guide.css`, `guide.js`). Never copy them into `site/`; the build does that. Keep CSS and JS in files, never inline: the CSP has no `'unsafe-inline'` and the smoke checks fail on inline script or style. New plans get a row in `site/plans/index.html` and `site/sitemap.xml`.
+Plan guides live only in `plans/<plan>/` (`guide.html`, `guide.css`, `guide.js`). A plan that is not a guide yet can use `measure.html`, `measure.css`, and `measure.js`; the build serves that file at `/plans/<plan>/` when the folder has no `guide.html`. Never copy plans into `site/`; the build does that. Keep CSS and JS in files, never inline: the CSP has no `'unsafe-inline'` and the smoke checks fail on inline script or style. New plans get a row in `site/plans/index.html` and `site/sitemap.xml`.
 
 ## Status
 
@@ -107,4 +108,5 @@ Before completing work:
 - Clear or archive `docs/SESSION_PLAN.md`.
 - End every push with a Next Steps procedure (`constitution/AI_WORKFLOW.md`, "Next Steps Procedure"): a numbered checklist, each step tagged **HUMAN**, **AGENT**, or **AUTOMATED**, in the PR and `docs/AGENT_HANDOFF.md`.
 - Keep `demo.html` current when user-facing behavior changes.
+- Keep the drawings current — every repository carries a patent-style plate (`docs/drawings/plate.svg`) with a numbered key in `docs/drawings/README.md`, and a repository with a physical component also carries a dimensioned drawing set generated from its CAD; when a change alters what they show, update them in the same change (`constitution/DOCUMENTATION.md`, "Drawings").
 - Summarize changes and verification.

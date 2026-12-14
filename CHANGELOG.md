@@ -8,6 +8,24 @@ This project follows semantic versioning.
 
 ### Added
 
+- First weeks home checklist at `/adopters/`. A new pet parent can step through food, grooming, prevention, vaccine papers and town registration for a fictional adopted dog, then review the questions to confirm. The page gives no product names or doses and saves nothing.
+- Plan 002 Kitty Cot measuring sheet at `/plans/002-kitty-cot/`. It walks through where to measure a cat kennel and prints a blank log. It is not a build guide and has no pipe lengths.
+- Plan 003 fit sheet at `/plans/003-cat-tower/`. A volunteer can record the floor, the overhead clearance, the path in, how the room is cleaned, and which cats will use a modular cat tower. It is not a build guide, and it has no cut list, shelf size, or weight rating.
+- Plan 004 run sheet at `/plans/004-play-yard/`. A volunteer can record the ground, the gate, the weather, how the run is cleaned, and which dogs will use a play yard platform. It is not a build guide, and it has no cut list, platform height, or weight rating.
+- Plan 005 station sheet at `/plans/005-feeding-stand/`. A volunteer can record the bowls, who eats there, the floor, the water, and how that spot is cleaned. It is not a build guide, and it has no cut list, stand height, or weight rating.
+- Donor update sheet at `/shelters/donor-update/`. Shelters print it, copy dollar amounts and counts from their own records, and list the photos to take. The sheet has no sample amounts and saves nothing in the browser.
+- Adoption paperwork sheet at `/adopters/paperwork/`. A shelter prints it and writes the papers, fee, and signatures its own process already uses. It is not a contract and it stores nothing.
+- Training notes at `/adopters/training/`. A family or counselor prints the sheet and writes what the shelter already said about how this animal lives. It is not a training program and it stores nothing.
+- Insurance notes at `/adopters/insurance/`. A family prints the sheet and writes what the shelter already said. It is not a policy, a quote, or a referral, and it stores nothing.
+- Plate in `docs/drawings/`: a one-page, patent-style drawing of the main parts with a numbered key. The cot is drawn dashed because it is not build-tested yet (Engineering Constitution 1.57.0, ADR-0008).
+
+## 0.2.0 - 2026-11-09
+
+### Added
+
+- Separate field readiness and shelter receipt actions in the dispatch preview, with retry when intake cannot confirm receipt.
+- Browser-only fundraising target estimator for whole US dollars.
+- Keyboard-accessible cot shopping checklist with progress and reset. The print layout keeps the supply list and omits checklist controls.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.

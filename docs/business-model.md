@@ -16,7 +16,7 @@
 
 - The **shelter** runs the fundraiser (GoFundMe charity fundraiser pays the nonprofit directly; donations are deductible; shelters have donor lists), then pays our invoice.
 - If we ever run a campaign ourselves as a business: donations aren't deductible, the money is taxable income, and the description must say plainly that it pays for our services to that shelter.
-- Offer a **fundraising kit**: short blurb, dollar goal, photos/stats of what the project does for the animals.
+- Offer a **fundraising kit**: short blurb and dollar-goal prompt on `/shelters/#fundraising-starter`, plus a donor update sheet at `/shelters/donor-update/` for photos and for stats the shelter copies from its own records. The sheet does not supply sample amounts.
 - Kuranda's ShelterBeds wish-list program is a good model to study.
 
 Not legal or financial advice. Talk to a lawyer/accountant when forming the entity.

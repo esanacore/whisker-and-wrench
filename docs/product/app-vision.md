@@ -12,11 +12,23 @@
 - Vaccine records and reminders
 - Pet registration / licensing help
 - Pet insurance info (referrals; actually selling insurance needs a license)
+
+## First adopter preview
+
+`/adopters/` is a five-topic checklist for a fictional adopted dog named Pebble. Each topic is a question for the shelter or a veterinarian: food, grooming, parasite prevention, vaccine papers, and town registration. It does not name products or doses, does not sell insurance, and does not store answers. A shelter educator or veterinarian should review it before any step becomes a care instruction.
+
+## Adoption paperwork sheet
+
+`/adopters/paperwork/` is a printable sheet a shelter fills from the agreement it already uses. The lines cover which adoption, which papers go home, what the adopter brings, who signs, and what staff say out loud. It is not a contract. It sets no fee, no deadline, and no required-paper list, and it stores nothing. A shelter adoption counselor should try it against a real agreement before any line becomes a form field.
+
+## Training notes
+
+`/adopters/training/` is a printable sheet a family or counselor fills from what the shelter or foster already said. The lines cover who knows the animal, what they already do, what to practice first, what to leave alone, and who to ask. It is not a training program. It names no method and no tool, sets no session length, and does not require a class. It stores nothing. A counselor should try it with one real animal before any line becomes a lesson.
+
+## Insurance notes
+
+`/adopters/insurance/` is a printable sheet a family fills from what the shelter already said. It is not a policy, not a quote, and not a referral. It is not insurance advice. Whisker & Wrench does not sell pet insurance. The page names no company and sets no price. It stores nothing. Someone who already talks with families should try it before any line becomes a recommendation.
 - Adoption paperwork and shelter contact
-
-## First admin workflow preview
-
-The dispatch to intake preview uses a fictional stray-dog report. It shows assignment, the field outcome and the intake handoff. Use the [facilitator guide](dispatch-walkthrough.md) with officers and shelter staff to learn what information must cross that boundary and what happens when intake is delayed.
 
 ## Open questions
 
