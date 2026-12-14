@@ -3,8 +3,8 @@
 - **Date:** 2026-11-17
 - **Agent:** Cursor Grok 4.7
 - **Branch / PR:** feat/adopter-first-weeks-checklist
-- **Topics:** adopters, first weeks home, FR-012, checklist, site/adopters, preview.js, new pet parent
-- **Related:** FR-012, docs/product/app-vision.md, docs/AGENT_HANDOFF.md from 2026-11-09. No earlier session file existed.
+- **Topics:** adopters, first weeks home, FR-024 (FR-012 on its own branch; renumbered when the open pull requests were combined, because pull request 23 also used FR-012), checklist, site/adopters, preview.js, new pet parent
+- **Related:** FR-024, docs/product/app-vision.md, docs/AGENT_HANDOFF.md from 2026-11-09. No earlier session file existed.
 
 ## Request
 

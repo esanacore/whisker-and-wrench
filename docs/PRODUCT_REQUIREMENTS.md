@@ -105,11 +105,11 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 
 - `FR-014-AC-1`: Each supply line can be checked from the keyboard and its quantity is announced with the item. The count updates and Clear checks or refresh resets all checks.
 - `FR-014-AC-2`: Checklist keyboard actions do not move the build step. Printed output retains the list and hides interactive checklist controls.
-**FR-012** `MUST` A new pet parent can rehearse questions for the first weeks after a fictional adoption.
+**FR-024** `MUST` A new pet parent can rehearse questions for the first weeks after a fictional adoption.
 
-- `FR-012-AC-1`: The home page links to `/adopters/`. The checklist starts on food and advances through grooming, prevention, vaccine papers and town registration. The first action works from the keyboard.
-- `FR-012-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
-- `FR-012-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
+- `FR-024-AC-1`: The home page links to `/adopters/`. The checklist starts on food and advances through grooming, prevention, vaccine papers and town registration. The first action works from the keyboard.
+- `FR-024-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
+- `FR-024-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
 
 ## Non-Functional Requirements
 

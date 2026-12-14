@@ -1,6 +1,6 @@
 import { test, expect } from "./helpers.mjs";
 
-test("FR-012: first weeks checklist walks a fictional adoption", async ({ page, errors }) => {
+test("FR-024: first weeks checklist walks a fictional adoption", async ({ page, errors }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto("/");
   await page.getByRole("link", { name: "Try the first weeks home checklist" }).click();

@@ -37,7 +37,7 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-012 | MUST | Separate shelter receipt confirmation | FR-012-AC-1, FR-012-AC-2 | `tests/browser/dispatch-preview.spec.mjs` | Verified |
 | FR-013 | MUST | Local fundraising estimator | FR-013-AC-1, FR-013-AC-2 | `tests/browser/shelter-resources.spec.mjs` | Verified |
 | FR-014 | MUST | Volunteer shopping checklist | FR-014-AC-1, FR-014-AC-2 | `tests/browser/shelter-resources.spec.mjs` | Verified |
-| FR-012 | MUST | Fictional first-weeks checklist for adopters | FR-012-AC-1, FR-012-AC-2, FR-012-AC-3 | `tests/browser/adopter-preview.spec.mjs`; `scripts/test-site.sh` smoke checks (FR-012) | Verified |
+| FR-024 | MUST | Fictional first-weeks checklist for adopters | FR-024-AC-1, FR-024-AC-2, FR-024-AC-3 | `tests/browser/adopter-preview.spec.mjs`; `scripts/test-site.sh` smoke checks (FR-024) | Verified |
 
 ## Non-Functional Requirements
 
