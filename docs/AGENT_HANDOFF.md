@@ -19,11 +19,11 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-11-17, first weeks home checklist.
-- **Changes**: Added `/adopters/`, a five-question checklist for a fictional adopted dog. It links from the home page, the dispatch preview, and the demo. No products, doses, or saved answers.
-- **Verification**: `bash scripts/test-site.sh` passed (8 pages, 30 browser tests). Secrets sweep was clean. Chromium was checked at desktop width, 375px, and in dark mode, including the finished question list.
-- **Release**: Leave the change in Unreleased. Do not tag a release in this pull request.
-- **Open follow-ups**: Practitioner review of the checklist before any care instructions. The dispatch facilitator session, fundraising trial, Plan 001 test build, and Cloudflare email routing are unchanged and still open.
+- **Session**: 2026-11-20, Plan 002 Kitty Cot measuring sheet.
+- **Changes**: Added `/plans/002-kitty-cot/`, a six-step measuring sheet with a printable blank log. No pipe lengths, no cut list, no browser storage.
+- **Verification**: `bash scripts/test-site.sh` passed (8 pages, 31 browser tests).
+- **Release**: Left in Unreleased. Do not tag until this page is on main and a person has confirmed the live sheet.
+- **Open follow-ups**: Measure one real cat kennel. Do not write a Kitty Cot guide from guessed lengths. Pull requests 23 and 29 are still separate.
 
 ## Next Steps
 
@@ -33,13 +33,13 @@ format.
    - **Why a human:** merging is the maintainer's decision.
    - **Done when:** the pull request is merged and the site workflow on main is green.
 2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
-   - **Done when:** https://whiskerandwrench.com/adopters/ shows the first weeks home checklist.
-3. [ ] **HUMAN** — Ask a shelter educator or veterinarian to read the checklist and say whether the five questions are the right ones.
-   - **Why a human:** only someone who counsels new pet parents can judge the questions, and care instructions must wait for that review.
-   - **You need:** the published `/adopters/` page, and a person who does adoption counseling or veterinary care.
+   - **Done when:** https://whiskerandwrench.com/plans/002-kitty-cot/ shows the measuring sheet.
+3. [ ] **HUMAN** — Measure one real cat kennel with the printed sheet and keep the numbers at the shelter.
+   - **Why a human:** the page cannot see a kennel, and a cut list written before that measurement would be a guess.
+   - **You need:** the published measuring sheet, a tape, and one cat kennel the shelter is willing to fit.
    - **Procedure:**
-     1. Open the checklist and step through all five topics.
-     2. Note missing questions, using a fictional dog. Leave out names, addresses, and case records.
-     3. Send the notes back by a GitHub issue or another channel Eric chooses.
-   - **Done when:** the notes are recorded and no product names or doses have been added to the page.
-4. [ ] **AGENT** — Turn that feedback into the next checklist edit, still without doses, product names, or saved answers. _(blocked by step 3)_
+     1. Open `/plans/002-kitty-cot/` and print the sheet.
+     2. Fill every blank at the kennel. Use the same unit on every line.
+     3. Keep the paper at the shelter. Do not post the numbers on a public issue.
+   - **Done when:** the filled sheet exists and no pipe length has been added to the plan.
+4. [ ] **AGENT** — Turn that filled sheet into a Kitty Cot guide only after a test cot has been built and checked against it. _(blocked by step 3)_

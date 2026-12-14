@@ -33,3 +33,4 @@ Newest first.
 | Date | Session | Topics |
 | --- | --- | --- |
 | 2026-11-17 | [First weeks home checklist](2026-11-17-adopter-checklist.md) | adopters, first weeks home, FR-012, checklist, site/adopters, preview.js, new pet parent |
+| 2026-11-20 | [Kitty Cot measuring sheet](2026-11-20-kitty-cot-measure-sheet.md) | kitty cot, plan 002, measuring sheet, FR-015, measure.html, cut list |
