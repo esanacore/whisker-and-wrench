@@ -19,11 +19,11 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-11-20, Plan 002 Kitty Cot measuring sheet.
-- **Changes**: Added `/plans/002-kitty-cot/`, a six-step measuring sheet with a printable blank log. No pipe lengths, no cut list, no browser storage.
+- **Session**: 2026-11-24, cat tower fit sheet.
+- **Changes**: Added `/plans/003-cat-tower/`, a six-check fit sheet for one real room. It has no cut list, shelf size, or weight rating, and it saves nothing in the browser.
 - **Verification**: `bash scripts/test-site.sh` passed (8 pages, 31 browser tests).
-- **Release**: Left in Unreleased. Do not tag until this page is on main and a person has confirmed the live sheet.
-- **Open follow-ups**: Measure one real cat kennel. Do not write a Kitty Cot guide from guessed lengths. Pull requests 23 and 29 are still separate.
+- **Release**: Left under Unreleased. No version bump. Pull request 23 already prepares 0.2.0 notes.
+- **Open follow-ups**: A person still has to measure one room. Plans 004 and 005 are still names. Open pull requests 23, 29, and 32 were left alone.
 
 ## Next Steps
 
@@ -33,13 +33,13 @@ format.
    - **Why a human:** merging is the maintainer's decision.
    - **Done when:** the pull request is merged and the site workflow on main is green.
 2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
-   - **Done when:** https://whiskerandwrench.com/plans/002-kitty-cot/ shows the measuring sheet.
-3. [ ] **HUMAN** — Measure one real cat kennel with the printed sheet and keep the numbers at the shelter.
-   - **Why a human:** the page cannot see a kennel, and a cut list written before that measurement would be a guess.
-   - **You need:** the published measuring sheet, a tape, and one cat kennel the shelter is willing to fit.
+   - **Done when:** https://whiskerandwrench.com/plans/003-cat-tower/ shows the fit sheet.
+3. [ ] **HUMAN** — Fill the printed sheet in one real room and keep it at the shelter.
+   - **Why a human:** the page cannot see a room, and a cut list written before that measurement would be a guess.
+   - **You need:** the published fit sheet, a tape, and one room the shelter is willing to fit a tower into.
    - **Procedure:**
-     1. Open `/plans/002-kitty-cot/` and print the sheet.
-     2. Fill every blank at the kennel. Use the same unit on every line.
+     1. Open `/plans/003-cat-tower/` and print the sheet.
+     2. Fill every blank in the room. Use the same unit on every line.
      3. Keep the paper at the shelter. Do not post the numbers on a public issue.
-   - **Done when:** the filled sheet exists and no pipe length has been added to the plan.
-4. [ ] **AGENT** — Turn that filled sheet into a Kitty Cot guide only after a test cot has been built and checked against it. _(blocked by step 3)_
+   - **Done when:** the filled sheet exists and no pipe length, shelf size, or weight rating has been added to the plan.
+4. [ ] **AGENT** — Turn that filled sheet into a cat tower guide only after a test tower has been built and checked against it. _(blocked by step 3)_

@@ -34,3 +34,4 @@ Newest first.
 | --- | --- | --- |
 | 2026-11-17 | [First weeks home checklist](2026-11-17-adopter-checklist.md) | adopters, first weeks home, FR-012, checklist, site/adopters, preview.js, new pet parent |
 | 2026-11-20 | [Kitty Cot measuring sheet](2026-11-20-kitty-cot-measure-sheet.md) | kitty cot, plan 002, measuring sheet, FR-015, measure.html, cut list |
+| 2026-11-24 | [Cat tower fit sheet](2026-11-24-cat-tower-fit-sheet.md) | Plan 003, Modular Cat Tower, fit sheet, plans/003-cat-tower, FR-016, measure.html |

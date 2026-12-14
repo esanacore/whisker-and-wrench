@@ -24,6 +24,7 @@ Each requirement carries a stable ID and explicit acceptance criteria. The mappi
 
 The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index and Plan 001. The site includes two fictional software previews: dispatch to intake, and a first-weeks checklist for a new pet parent. Operational software is outside this release (see `docs/product/app-vision.md`).
 The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index, Plan 001, and a Plan 002 measuring sheet. The site includes a fictional dispatch to intake software preview. Operational software is outside this release (see `docs/product/app-vision.md`).
+The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index, Plan 001, and a Plan 003 fit sheet. The site includes a fictional dispatch to intake software preview. Operational software is outside this release (see `docs/product/app-vision.md`).
 
 ## Functional Requirements
 
@@ -118,6 +119,13 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 - `FR-015-AC-3`: Print keeps the title, the not-a-build notice, and every blank line, and hides the walkthrough controls. The page gives no pipe length. Refresh starts over. The sheet uses no browser storage.
 
 FR-012, FR-013, and FR-014 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
+**FR-016** `MUST` A volunteer can record the room a modular cat tower has to fit, without a cut list, a shelf size, or a weight rating.
+
+- `FR-016-AC-1`: `/plans/` links to `/plans/003-cat-tower/`. The page says it is not a build guide and that it has no cut list, no shelf size, and no weight rating.
+- `FR-016-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-016-AC-3`: Print keeps the title, the not-a-build notice, and every blank line, and hides the walkthrough controls. The page gives no pipe length, shelf size, or weight. Refresh starts over. The sheet uses no browser storage.
+
+FR-012, FR-013, FR-014, and FR-015 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 
 ## Non-Functional Requirements
 

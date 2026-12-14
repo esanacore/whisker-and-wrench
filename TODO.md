@@ -14,6 +14,7 @@ Keep entries specific, actionable, and current.
 - [ ] Set up hello@whiskerandwrench.com with Cloudflare Email Routing (forwards to Eric's Gmail; adds 3 MX + 1 SPF TXT record, approved 2026-10-26), then swap it into `/shelters/#contact`. Steps in `docs/OPERATIONS.md`.
 - [ ] Turn the Plan 001 guide renderer into a reusable template so new plans are mostly data (see ROADMAP).
 - [ ] Measure one real cat kennel with the Plan 002 sheet and keep the numbers with the shelter. Do not write a Kitty Cot cut list until that sheet exists and a test cot has been built.
+- [ ] Keep Plan 003 a fit sheet until someone measures a real room and a test tower is built. Do not add shelf sizes, pipe lengths, or a weight rating before that.
 
 ## Technical Debt
 
