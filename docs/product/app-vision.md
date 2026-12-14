@@ -12,6 +12,10 @@
 - Vaccine records and reminders
 - Pet registration / licensing help
 - Pet insurance info (referrals; actually selling insurance needs a license)
+
+## Insurance notes
+
+`/adopters/insurance/` is a printable sheet a family fills from what the shelter already said. It is not a policy, not a quote, and not a referral. It is not insurance advice. Whisker & Wrench does not sell pet insurance. The page names no company and sets no price. It stores nothing. Someone who already talks with families should try it before any line becomes a recommendation.
 - Adoption paperwork and shelter contact
 
 ## Training notes

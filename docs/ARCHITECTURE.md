@@ -13,6 +13,7 @@ The adopter preview in `site/adopters/` steps through questions for a fictional 
 Plan 002 (`plans/002-kitty-cot/`) is a measuring sheet, not a guide. It keeps the current measurement in memory and does not store kennel numbers.
 `site/adopters/paperwork/` is a printable sheet for an adoption. It steps through blank lines and stores nothing. It is not a contract.
 `site/adopters/training/` is a printable sheet for what a shelter already told a family. It steps through blank lines and stores nothing. It is not a training program.
+`site/adopters/insurance/` is a printable sheet for what a shelter already said about pet insurance. It steps through blank lines and stores nothing. It is not a policy, a quote, or a referral.
 See `docs/product/app-vision.md` for the broader product research.
 
 ## Component Diagram

@@ -19,11 +19,11 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-12-12, training notes.
-- **Changes**: Added `/adopters/training/`, a six-note printable sheet. It is not a training program and stores nothing.
+- **Session**: 2026-12-13, insurance notes.
+- **Changes**: Added `/adopters/insurance/`, a six-note printable sheet. It is not a policy, a quote, or a referral, and it stores nothing.
 - **Verification**: Declared site suite, including the new browser spec, axe, and the 375px check.
 - **Release**: Leave the change under Unreleased. Do not cut a version in this pull request. Pull request 23 already prepares 0.2.0 notes.
-- **Open follow-ups**: A counselor or foster fills the sheet from what they already tell families. The size-check branch still has no pull request. Do not rebuild it. Pull request 42 already covers adoption paperwork.
+- **Open follow-ups**: Someone who already talks with families fills the sheet from what they already say. The size-check branch still has no pull request. Do not rebuild it. Pull request 43 already covers training notes.
 
 ## Next Steps
 
@@ -33,13 +33,13 @@ format.
    - **Why a human:** merging is the maintainer's decision.
    - **Done when:** the pull request is merged and the site workflow on main is green.
 2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
-   - **Done when:** https://whiskerandwrench.com/adopters/training/ shows the sheet.
-3. [ ] **HUMAN** — Fill the printed sheet from what one shelter or foster already tells families, and keep the paper at home or at the shelter.
-   - **Why a human:** the page cannot hear what a shelter already says, and a lesson written before that review would be a guess.
-   - **You need:** the published sheet, a counselor or foster who knows one animal, and a quiet place to write.
+   - **Done when:** https://whiskerandwrench.com/adopters/insurance/ shows the sheet.
+3. [ ] **HUMAN** — Fill the printed sheet from what one shelter already tells families about pet insurance, and keep the paper at home or at the shelter.
+   - **Why a human:** the page cannot hear what a shelter already says, and a company or a price written before that review would be a guess. Selling insurance needs a license this project does not have.
+   - **You need:** the published sheet, a person at the shelter who already talks with families about this, and a quiet place to write.
    - **Procedure:**
-     1. Open `/adopters/training/` and print the sheet.
-     2. Fill every blank from what that person already tells families. Leave a line empty when they do not say it.
-     3. Keep the paper at home or at the shelter. Do not post names or phone numbers on a public issue.
-   - **Done when:** the filled sheet exists and no method, session length, or required class has been added to the page.
-4. [ ] **AGENT** — Turn the counselor's notes into form fields only after that review. _(blocked by step 3)_
+     1. Open `/adopters/insurance/` and print the sheet.
+     2. Fill every blank from what that person already says. Leave a line empty when they do not say it.
+     3. Keep the paper at home or at the shelter. Do not post names, policy numbers, or card numbers on a public issue.
+   - **Done when:** the filled sheet exists and no company, price, or recommendation has been added to the page.
+4. [ ] **AGENT** — Turn the reviewer's notes into form fields only after that review. _(blocked by step 3)_

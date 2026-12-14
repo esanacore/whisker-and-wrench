@@ -22,6 +22,7 @@ This project follows semantic versioning.
 - Donor update sheet at `/shelters/donor-update/`. Shelters print it, copy dollar amounts and counts from their own records, and list the photos to take. The sheet has no sample amounts and saves nothing in the browser.
 - Adoption paperwork sheet at `/adopters/paperwork/`. A shelter prints it and writes the papers, fee, and signatures its own process already uses. It is not a contract and it stores nothing.
 - Training notes at `/adopters/training/`. A family or counselor prints the sheet and writes what the shelter already said about how this animal lives. It is not a training program and it stores nothing.
+- Insurance notes at `/adopters/insurance/`. A family prints the sheet and writes what the shelter already said. It is not a policy, a quote, or a referral, and it stores nothing.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.

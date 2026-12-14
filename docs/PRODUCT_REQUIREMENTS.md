@@ -163,6 +163,13 @@ FR-012 through FR-020 are unused on this branch so they stay available for other
 - `FR-022-AC-3`: Print keeps the title, the not-a-program notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
 
 FR-012 through FR-021 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
+**FR-023** `MUST` A family can print insurance notes and fill them from what the shelter already said.
+
+- `FR-023-AC-1`: The home page and `/software/` link to `/adopters/insurance/`. The page says it is not a policy, not a quote, and not a referral, and that Whisker & Wrench does not sell pet insurance. It names no company and sets no price.
+- `FR-023-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-023-AC-3`: Print keeps the title, the not-a-policy notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
+
+FR-012 through FR-022 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 
 ## Non-Functional Requirements
 
