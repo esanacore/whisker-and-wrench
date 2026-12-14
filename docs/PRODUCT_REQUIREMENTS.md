@@ -25,6 +25,7 @@ Each requirement carries a stable ID and explicit acceptance criteria. The mappi
 The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index and Plan 001. The site includes two fictional software previews: dispatch to intake, and a first-weeks checklist for a new pet parent. Operational software is outside this release (see `docs/product/app-vision.md`).
 The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index, Plan 001, and a Plan 002 measuring sheet. The site includes a fictional dispatch to intake software preview. Operational software is outside this release (see `docs/product/app-vision.md`).
 The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index, Plan 001, and a Plan 003 fit sheet. The site includes a fictional dispatch to intake software preview. Operational software is outside this release (see `docs/product/app-vision.md`).
+The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index and Plan 001. The site includes a fictional dispatch to intake software preview and a printable adoption paperwork sheet. Operational software is outside this release (see `docs/product/app-vision.md`).
 
 ## Functional Requirements
 
@@ -148,6 +149,13 @@ FR-012, FR-013, FR-014, FR-015, FR-016, and FR-017 are unused on this branch so 
 - `FR-019-AC-4`: Print shows the title, every check, and the write-in lines, and hides the stepper controls and the site header.
 
 FR-012 through FR-018 are reserved by open pull requests and are not defined on this branch.
+**FR-021** `MUST` A shelter can print a paperwork sheet for an adoption and fill it from the agreement it already uses.
+
+- `FR-021-AC-1`: The home page and `/software/` link to `/adopters/paperwork/`. The page says it is not an adoption contract, and it gives no sample fee, no deadline, and no list of papers a town requires.
+- `FR-021-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-021-AC-3`: Print keeps the title, the not-a-contract notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
+
+FR-012 through FR-020 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
 
 ## Non-Functional Requirements
 

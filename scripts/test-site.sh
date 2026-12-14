@@ -55,6 +55,7 @@ for guide in plans/*/guide.html; do
 done
 for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/software/index.html dist/adopters/index.html dist/404.html dist/plans/*/index.html; do
 for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/404.html dist/plans/*/index.html; do
+for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/software/index.html dist/adopters/paperwork/index.html dist/404.html dist/plans/*/index.html; do
   must_contain "$page" 'href="/"' FR-004
 done
 must_contain dist/index.html 'href="/adopters/"' FR-024
@@ -80,6 +81,10 @@ fi
 must_contain dist/shelters/index.html 'href="/shelters/donor-update/"' FR-019
 must_contain dist/shelters/donor-update/index.html "no sample dollar amounts" FR-019
 must_contain dist/shelters/donor-update/sheet.js "Nothing is saved" FR-019
+must_contain dist/index.html 'href="/adopters/paperwork/"' FR-021
+must_contain dist/software/index.html 'href="/adopters/paperwork/"' FR-021
+must_contain dist/adopters/paperwork/index.html "not an adoption contract" FR-021
+must_contain dist/adopters/paperwork/sheet.js "Nothing is saved" FR-021
 must_contain dist/demo.html "simplified drawings" FR-007
 # Pages serves demo.html at the clean URL /demo too; both need the relaxed CSP.
 if grep -qx "/demo" dist/_headers; then

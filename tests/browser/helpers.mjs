@@ -8,6 +8,7 @@ export const PAGES = ["/", "/plans/", "/shelters/", "/software/", "/plans/001-sh
 export const PAGES = ["/", "/plans/", "/shelters/", "/software/", "/plans/001-shelter-cot/", "/plans/004-play-yard/", "/404.html", "/demo.html"];
 export const PAGES = ["/", "/plans/", "/shelters/", "/software/", "/plans/001-shelter-cot/", "/plans/005-feeding-stand/", "/404.html", "/demo.html"];
 export const PAGES = ["/", "/plans/", "/shelters/", "/shelters/donor-update/", "/software/", "/plans/001-shelter-cot/", "/404.html", "/demo.html"];
+export const PAGES = ["/", "/plans/", "/shelters/", "/software/", "/adopters/paperwork/", "/plans/001-shelter-cot/", "/404.html", "/demo.html"];
 
 // A test page that:
 // - answers any request to another host (Google Fonts) with an empty

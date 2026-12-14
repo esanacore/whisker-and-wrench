@@ -19,28 +19,27 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-12-09, donor update sheet for the fundraising kit.
-- **Changes**: Added `/shelters/donor-update/` (FR-019). A shelter can print six checks, copy its own dollar amounts and counts, and list photos to take. The sheet has no sample amounts and saves nothing in the browser.
-- **Verification**: `bash scripts/test-site.sh` passed (8 pages, 30 browser tests). Requirements traceability and the secrets sweep were run in the same session.
-- **Release**: Keep the change in Unreleased. Do not tag a release from this branch.
-- **Open follow-ups**: A shelter still needs to try the sheet with its own records. Pull requests 23, 29, 32, 33, 34, and 37 already cover other thin features and were left alone.
+- **Session**: 2026-12-11, adoption paperwork sheet.
+- **Changes**: Added `/adopters/paperwork/`, a six-check printable sheet. It is not a contract and stores nothing.
+- **Verification**: Declared site suite, including the new browser spec, axe, and the 375px check.
+- **Release**: Leave the change under Unreleased. Do not cut a version in this pull request. Pull request 23 already prepares 0.2.0 notes.
+- **Open follow-ups**: A counselor fills the sheet from a real agreement. The size-check branch still has no pull request. Do not rebuild it.
 
 ## Next Steps
 
 **Human action required:** steps 1 and 3.
 
-1. [ ] **HUMAN** — Review and merge the donor update pull request after the required checks pass.
-   - **Why a human:** Merging publishes the sheet, and that approval belongs to the maintainer.
-   - **Done when:** The pull request is merged and the site check on main is green.
-2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys main to Cloudflare Pages.
-   - **Watch for:** The Site workflow on the merge commit. A red run means the sheet is not on whiskerandwrench.com yet.
-3. [ ] **HUMAN** — Print the donor update sheet and fill it from one shelter's own quote and donation page. _(blocked by step 2)_
-   - **Why a human:** Only the shelter knows its real figures, and only a person can say whether the lines match how they update donors.
-   - **You need:** The live page at https://whiskerandwrench.com/shelters/donor-update/ after step 2, a written quote or sample budget, and the donation page the shelter already approves.
+1. [ ] **HUMAN** — Review and merge this pull request.
+   - **Why a human:** merging is the maintainer's decision.
+   - **Done when:** the pull request is merged and the site workflow on main is green.
+2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
+   - **Done when:** https://whiskerandwrench.com/adopters/paperwork/ shows the sheet.
+3. [ ] **HUMAN** — Fill the printed sheet from one real adoption agreement and keep it at the shelter.
+   - **Why a human:** the page cannot see a shelter's agreement, and a contract written before that review would be a guess.
+   - **You need:** the published sheet, the agreement the shelter already uses, and a counselor who can say which lines do not fit.
    - **Procedure:**
-     1. Open the donor update sheet from the fundraising starter.
-     2. Print it, or use the browser's print command.
-     3. Copy the amounts and counts from those records onto the paper. Leave a line blank if you do not have that number.
-     4. Take none of the photos yet if an animal, a face, a collar tag, or a case file would be in frame.
-   - **Done when:** The shelter says the lines are enough, or names a missing line. Do not paste the filled sheet, donor names, or real amounts into a public issue.
-4. [ ] **AGENT** _(suggestion)_ — If the shelter names a missing line, add that line and nothing else. Do not add sample amounts, a calculator, or another plan sheet.
+     1. Open `/adopters/paperwork/` and print the sheet.
+     2. Fill every blank from the agreement. Leave a line empty when the shelter does not use it.
+     3. Keep the paper at the shelter. Do not post names, addresses, or chip numbers on a public issue.
+   - **Done when:** the filled sheet exists and no fee, deadline, or required-paper list has been added to the page.
+4. [ ] **AGENT** — Turn the counselor's notes into form fields only after that review. _(blocked by step 3)_

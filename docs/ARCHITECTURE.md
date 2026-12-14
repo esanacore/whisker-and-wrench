@@ -11,6 +11,7 @@ server, database or user data. The donor update sheet at `site/shelters/donor-up
 with a fixed fictional case. Named transitions cover an intake delay, retry and confirmed handoff. The preview keeps progress in memory and makes no case requests.
 The adopter preview in `site/adopters/` steps through questions for a fictional adopted dog and keeps that progress in memory too.
 Plan 002 (`plans/002-kitty-cot/`) is a measuring sheet, not a guide. It keeps the current measurement in memory and does not store kennel numbers.
+`site/adopters/paperwork/` is a printable sheet for an adoption. It steps through blank lines and stores nothing. It is not a contract.
 See `docs/product/app-vision.md` for the broader product research.
 
 ## Component Diagram

@@ -38,3 +38,4 @@ Newest first.
 | 2026-12-01 | [Play yard run sheet](2026-12-01-play-yard-run-sheet.md) | Plan 004, Play Yard Platform, run sheet, plans/004-play-yard, FR-017, measure.html |
 | 2026-12-08 | [Plan 005 feeding station sheet](2026-12-08-feeding-stand-station-sheet.md) | feeding stand, plan 005, station sheet, FR-018, measure.html, plans/005-feeding-stand |
 | 2026-12-09 | [Donor update sheet](2026-12-09-donor-update-sheet.md) | fundraising, donor update, photos, stats, FR-019, shelters |
+| 2026-12-11 | [Adoption paperwork sheet](2026-12-11-adoption-paperwork.md) | adoption paperwork, adopters, FR-021, site/adopters/paperwork, contract, fee |
