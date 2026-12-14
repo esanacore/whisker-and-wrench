@@ -34,6 +34,18 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-009 | MUST | Intake delay and retry | FR-009-AC-1, FR-009-AC-2 | `tests/browser/dispatch-preview.spec.mjs` | Verified |
 | FR-010 | MUST | Shelter fundraising starter | FR-010-AC-1 | `tests/browser/shelter-resources.spec.mjs` | Verified |
 | FR-011 | MUST | Printable Plan 001 shopping list | FR-011-AC-1 | `tests/browser/shelter-resources.spec.mjs` | Verified |
+| FR-012 | MUST | Separate shelter receipt confirmation | FR-012-AC-1, FR-012-AC-2 | `tests/browser/dispatch-preview.spec.mjs` | Verified |
+| FR-013 | MUST | Local fundraising estimator | FR-013-AC-1, FR-013-AC-2 | `tests/browser/shelter-resources.spec.mjs` | Verified |
+| FR-014 | MUST | Volunteer shopping checklist | FR-014-AC-1, FR-014-AC-2 | `tests/browser/shelter-resources.spec.mjs` | Verified |
+| FR-015 | MUST | Kitty Cot measuring sheet, no cut list | FR-015-AC-1, FR-015-AC-2, FR-015-AC-3 | `scripts/test-site.sh` smoke checks (FR-015); `tests/browser/kitty-cot.spec.mjs`; `tests/browser` (axe + 375px for `/plans/002-kitty-cot/`) | Verified |
+| FR-016 | MUST | Cat tower room fit sheet, with no cut list | FR-016-AC-1, FR-016-AC-2, FR-016-AC-3 | `scripts/test-site.sh` smoke checks (FR-016); `tests/browser/cat-tower.spec.mjs` | Verified |
+| FR-017 | MUST | Play yard run sheet, with no cut list | FR-017-AC-1, FR-017-AC-2, FR-017-AC-3 | `scripts/test-site.sh` smoke checks (FR-017); `tests/browser/play-yard.spec.mjs` | Verified |
+| FR-018 | MUST | Feeding spot station sheet, no cut list | FR-018-AC-1, FR-018-AC-2, FR-018-AC-3 | `scripts/test-site.sh` smoke checks (FR-018); `tests/browser/feeding-stand.spec.mjs` | Verified |
+| FR-019 | MUST | Printable donor update sheet for photos and stats | FR-019-AC-1, FR-019-AC-2, FR-019-AC-3, FR-019-AC-4 | `scripts/test-site.sh` smoke checks (FR-019); `tests/browser/donor-update.spec.mjs`; `tests/browser` (axe + 375px for `/shelters/donor-update/`) | Verified |
+| FR-021 | MUST | Printable adoption paperwork sheet, not a contract | FR-021-AC-1, FR-021-AC-2, FR-021-AC-3 | `scripts/test-site.sh` smoke checks (FR-021); `tests/browser/paperwork.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/paperwork/`) | Verified |
+| FR-022 | MUST | Printable training notes, not a training program | FR-022-AC-1, FR-022-AC-2, FR-022-AC-3 | `scripts/test-site.sh` smoke checks (FR-022); `tests/browser/training.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/training/`) | Verified |
+| FR-023 | MUST | Printable insurance notes, not a policy or a referral | FR-023-AC-1, FR-023-AC-2, FR-023-AC-3 | `scripts/test-site.sh` smoke checks (FR-023); `tests/browser/insurance.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/insurance/`) | Verified |
+| FR-024 | MUST | Fictional first-weeks checklist for adopters | FR-024-AC-1, FR-024-AC-2, FR-024-AC-3 | `tests/browser/adopter-preview.spec.mjs`; `scripts/test-site.sh` smoke checks (FR-024) | Verified |
 
 ## Non-Functional Requirements
 
@@ -50,8 +62,8 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 
 | Metric | Count |
 | --- | --- |
-| Total requirements | 17 |
-| Verified | 17 |
+| Total requirements | 29 |
+| Verified | 29 |
 | In progress | 0 |
 | Not started | 0 |
 | Requirements without a verifying test (gaps) | 0 |

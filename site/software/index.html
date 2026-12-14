@@ -41,7 +41,7 @@
   <section class="hero">
     <span class="eyebrow">Software preview · fictional case</span>
     <h1>Dispatch to intake</h1>
-    <p>Walk through a fictional stray-dog call from dispatch to shelter intake. Try both a confirmed handoff and an intake delay. Refreshing the page starts a new walkthrough.</p>
+    <p>Walk through a fictional stray-dog call from dispatch to shelter intake. Play both roles: the field officer marks the case ready, and shelter intake confirms receipt. You can also rehearse a delay before or during intake. Refreshing the page starts a new walkthrough.</p>
   </section>
 
   <section aria-labelledby="call">
@@ -53,6 +53,7 @@
       <div class="chips">
         <button class="btn" id="advance-case" type="button" disabled>Assign to field officer</button>
         <button class="btn" id="delay-case" type="button" hidden>Shelter intake unavailable</button>
+        <button class="btn" id="decline-receipt" type="button" hidden>Cannot confirm receipt</button>
       </div>
     </div>
   </section>
@@ -73,6 +74,7 @@
       <p><strong>Animal:</strong> Adult dog, identity unknown.</p>
       <p><strong>Found at:</strong> Maple Park trailhead.</p>
       <p><strong>Field outcome:</strong> Officer secured the dog and brought it to the shelter.</p>
+      <p><strong>Receipt:</strong> Shelter intake confirmed receipt for WW-001.</p>
       <p><strong>Intake follow-up:</strong> Create an intake record and check for identification.</p>
     </div>
   </section>
@@ -81,9 +83,29 @@
     <div class="card">
       <p>Run both paths with a field officer and an intake worker. Compare who has custody, who confirms receipt, and what information each person needs before the case can move forward.</p>
       <p>Use fictional examples when sharing feedback. Public issues can be read by anyone.</p>
+      <p>When an animal goes home, print the paperwork sheet and fill it from the agreement your shelter already uses.</p>
+      <a class="go" href="/adopters/paperwork/">Open the adoption paperwork sheet</a>
+      <p>When a family asks how to live with this animal, print the training notes and fill them from what your shelter already said. The page is not a training program.</p>
+      <a class="go" href="/adopters/training/">Open the training notes</a>
+      <p>When a family asks about pet insurance, print the insurance notes and fill them from what your shelter already said. The page is not a policy, a quote, or a referral, and Whisker &amp; Wrench does not sell insurance.</p>
+      <a class="go" href="/adopters/insurance/">Open the insurance notes</a>
       <a class="go" href="/shelters/#contact">Contact Whisker &amp; Wrench</a>
     </div>
   </section>
+  <section aria-labelledby="adopters-title">
+    <h2 id="adopters-title">For new pet parents</h2>
+    <div class="card">
+      <p>The other preview is a first-weeks checklist for a fictional adopted dog. It lists questions to confirm with the shelter. It is not veterinary or legal advice.</p>
+      <a class="go" href="/adopters/">Try the first weeks home checklist</a>
+    </div>
+  </section>
 </main>
+
+<footer class="foot-bar">
+<div class="wrap foot">
+  <p>Build plans are free to use under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>: build them, share them, adapt them for your shelter, just don't sell them. Site code is <a href="https://github.com/esanacore/whisker-and-wrench/blob/main/LICENSE">MIT licensed</a>.</p>
+  <p>&copy; 2026 Whisker &amp; Wrench</p>
+</div>
+</footer>
 </body>
 </html>
