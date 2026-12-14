@@ -42,6 +42,7 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-016 | MUST | Cat tower room fit sheet, with no cut list | FR-016-AC-1, FR-016-AC-2, FR-016-AC-3 | `scripts/test-site.sh` smoke checks (FR-016); `tests/browser/cat-tower.spec.mjs` | Verified |
 | FR-017 | MUST | Play yard run sheet, with no cut list | FR-017-AC-1, FR-017-AC-2, FR-017-AC-3 | `scripts/test-site.sh` smoke checks (FR-017); `tests/browser/play-yard.spec.mjs` | Verified |
 | FR-018 | MUST | Feeding spot station sheet, no cut list | FR-018-AC-1, FR-018-AC-2, FR-018-AC-3 | `scripts/test-site.sh` smoke checks (FR-018); `tests/browser/feeding-stand.spec.mjs` | Verified |
+| FR-019 | MUST | Printable donor update sheet for photos and stats | FR-019-AC-1, FR-019-AC-2, FR-019-AC-3, FR-019-AC-4 | `scripts/test-site.sh` smoke checks (FR-019); `tests/browser/donor-update.spec.mjs`; `tests/browser` (axe + 375px for `/shelters/donor-update/`) | Verified |
 
 ## Non-Functional Requirements
 

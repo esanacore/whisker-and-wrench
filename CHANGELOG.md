@@ -19,6 +19,7 @@ This project follows semantic versioning.
 - Plan 003 fit sheet at `/plans/003-cat-tower/`. A volunteer can record the floor, the overhead clearance, the path in, how the room is cleaned, and which cats will use a modular cat tower. It is not a build guide, and it has no cut list, shelf size, or weight rating.
 - Plan 004 run sheet at `/plans/004-play-yard/`. A volunteer can record the ground, the gate, the weather, how the run is cleaned, and which dogs will use a play yard platform. It is not a build guide, and it has no cut list, platform height, or weight rating.
 - Plan 005 station sheet at `/plans/005-feeding-stand/`. A volunteer can record the bowls, who eats there, the floor, the water, and how that spot is cleaned. It is not a build guide, and it has no cut list, stand height, or weight rating.
+- Donor update sheet at `/shelters/donor-update/`. Shelters print it, copy dollar amounts and counts from their own records, and list the photos to take. The sheet has no sample amounts and saves nothing in the browser.
 - Intake-delay and retry path in the dispatch preview. The sample shows who retains custody until the receiving shelter confirms the handoff.
 - Fundraising starter with a budget prompt, sample donor appeal and link to the cot shopping list.
 - Print layout and print button for the Plan 001 shopping list.

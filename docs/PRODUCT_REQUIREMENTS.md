@@ -140,6 +140,14 @@ FR-012, FR-013, FR-014, FR-015, and FR-016 are unused on this branch so they sta
 - `FR-018-AC-3`: Print keeps the title, the not-a-build notice, and every blank line, and hides the walkthrough controls. The page gives no pipe length, stand height, or weight. Refresh starts over. The sheet uses no browser storage.
 
 FR-012, FR-013, FR-014, FR-015, FR-016, and FR-017 are unused on this branch so they stay available for other open work. Those numbers are not assigned here.
+**FR-019** `MUST` Shelters can print a donor update sheet for photos and stats.
+
+- `FR-019-AC-1`: The fundraising starter links to `/shelters/donor-update/`.
+- `FR-019-AC-2`: The sheet walks six checks: which update, the money, what is built, photos to take, the caption, and keeping the paper. Next, Back, and Start over work from the keyboard. Refresh returns to the first check. The page does not use browser storage.
+- `FR-019-AC-3`: The sheet shows no sample dollar amount and no sample animal count. Photo guidance says not to include a person's face, a collar tag, microchip paperwork, or a case file.
+- `FR-019-AC-4`: Print shows the title, every check, and the write-in lines, and hides the stepper controls and the site header.
+
+FR-012 through FR-018 are reserved by open pull requests and are not defined on this branch.
 
 ## Non-Functional Requirements
 

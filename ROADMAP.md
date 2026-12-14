@@ -9,7 +9,7 @@
 ## Website next steps
 
 1. Decide on `www` and the extra domains (whiskerandwrench.org, whiskerwrench.com) as redirects.
-2. Ask shelters to try the fundraising starter with a sample budget and donation appeal.
+2. Ask shelters to try the fundraising starter and the donor update sheet with a sample budget, an appeal, and numbers from their own records.
 3. Turn on Cloudflare Web Analytics (cookie-free) once there's traffic worth measuring.
 
 ## Furniture plan series

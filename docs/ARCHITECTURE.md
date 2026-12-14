@@ -7,6 +7,7 @@ This document provides a high-level overview of how this project is wired and or
 Today Whisker & Wrench is a static website plus build plans. There is no
 server, database or user data. The dispatch to intake preview in `site/software/` rehearses one admin workflow
 with a fixed fictional case. Named transitions separate field readiness from shelter receipt and cover a delay and retry. The fundraising estimator computes locally, and the cot checklist uses the shopping list rows without storing check state. The preview keeps progress in memory and makes no case requests.
+server, database or user data. The donor update sheet at `site/shelters/donor-update/` is a printable checklist. It keeps the current check in memory only and stores no amounts. The dispatch to intake preview in `site/software/` rehearses one admin workflow
 with a fixed fictional case. Named transitions cover an intake delay, retry and confirmed handoff. The preview keeps progress in memory and makes no case requests.
 The adopter preview in `site/adopters/` steps through questions for a fictional adopted dog and keeps that progress in memory too.
 Plan 002 (`plans/002-kitty-cot/`) is a measuring sheet, not a guide. It keeps the current measurement in memory and does not store kennel numbers.
