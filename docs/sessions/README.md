@@ -32,6 +32,7 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-15 | [Plan 001 size check on current main](2026-12-15-cot-size-check.md) | Plan 001, size check, small cot, large cot, FR-020, site/plans/001-shelter-cot/size, cut list, plate key |
 | 2026-12-13 | [Combine the open feature pull requests](2026-12-13-combine-open-pull-requests.md) | integration, merge conflicts, pull requests 23 29 32 33 34 37 38 42 43 44, FR-012, FR-024, FR-020, shared files, page list |
 | 2026-12-13 | [Insurance notes](2026-12-13-insurance-notes.md) | insurance notes, adopters, FR-023, site/adopters/insurance, pet insurance, referral |
 | 2026-12-12 | [Training notes](2026-12-12-training-notes.md) | training notes, adopters, FR-022, site/adopters/training, training program, session length |

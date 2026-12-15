@@ -4,6 +4,8 @@
 
 Open `guide.html` in a browser for the visual step-by-step guide.
 
+Before buying pipe, print the size check at `/plans/001-shelter-cot/size/` and fill it at the spot. That sheet copies nothing from this cut list. It does not set a small or large size.
+
 ## Specs
 
 - Frame centerline: 36" x 28". Footprint about 37" x 29".
