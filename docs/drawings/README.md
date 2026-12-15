@@ -14,8 +14,8 @@ One row per reference numeral on the plate. Numerals go up in twos so a part can
 
 | No. | Part |
 | --- | --- |
-| 10 | The website pages: home, build plans index, "For shelters" with its fundraising starter (`site/`) |
-| 12 | The Plan 001 guide: a picture-first, step-by-step build guide (`plans/001-shelter-cot/guide.html`) |
+| 10 | The website pages: home, build plans index, the sheets for plans 002 through 005, "For shelters" with its fundraising starter and donor update, and the adopter checklist plus the paperwork, training, and insurance sheets (`site/`) |
+| 12 | The Plan 001 guide, including the medium size check a volunteer prints before cutting. The guide is picture-first (`plans/001-shelter-cot/guide.html`). The size check (`site/plans/001-shelter-cot/size/`) asks whether the draft footprint fits a spot. It is not a small or large plan. |
 | 14 | The software preview: one fictional stray-dog call stepped from dispatch to shelter intake (`site/software/`) |
 | 16 | The build, which gathers the pages and guides into `dist/` (`scripts/build-site.sh`) |
 | 18 | The gate: HTML validation, link checks, smoke checks and browser tests that every push must pass (`scripts/test-site.sh`, `.github/workflows/site.yml`) |
@@ -24,7 +24,7 @@ One row per reference numeral on the plate. Numerals go up in twos so a part can
 | 24 | The printable shopping list for one trip to the hardware store |
 | 26 | The PVC shelter cot: a pipe frame, a mesh bed and four capped legs (`plans/001-shelter-cot/README.md`). Planned: draft, not yet build-tested |
 
-Left off the plate: `demo.html`, the 404 page, the research and business notes in `docs/`, and the shelter and adopter apps, which are research only.
+Left off as their own numerals: `demo.html`, the 404 page, and the research and business notes in `docs/`. The plan sheets and adopter pages are part of numeral 10. The size check is part of numeral 12. Installed shelter and adopter apps are still research only, so they are not drawn.
 
 ## How it is made
 

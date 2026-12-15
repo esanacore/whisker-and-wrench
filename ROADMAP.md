@@ -16,17 +16,17 @@
 
 | # | Plan | Notes | Status |
 |---|------|-------|--------|
-| 001 | PVC Shelter Cot, medium | Raised dog bed, 1" Sch 40, standard tees/elbows | Draft, needs a test build |
+| 001 | PVC Shelter Cot, medium | Raised dog bed, 1" Sch 40, standard tees/elbows. Size check records a spot. Small and large are not published. | Draft, needs a test build |
 | 002 | Kitty Cot | Small raised bed that fits a cat kennel. Measuring sheet only, no cut list | Measure first |
 | 003 | Modular Cat Tower | Fit sheet for one room. No pipe lengths, shelf sizes, or weight rating until a room is measured and a test tower is built | Fit sheet |
 | 004 | Play Yard Platform | Run sheet for one outdoor run. No pipe lengths, platform height, or weight rating until a run is measured and a test platform is built | Run sheet |
 | 005 | Raised Feeding Stand | Station sheet for one feeding spot. No pipe lengths, stand height, bowl count, or weight rating until a spot is measured and a test stand is built | Station sheet |
 
-Also: small and large versions of 001 (only B, C and fabric lengths change).
+Also: small and large versions of 001 are not published. Only B, C, and fabric lengths would change, and the size check does not set them.
 
 ### Next steps for plans
 
-1. Build Plan 001, measure actual fitting depths, correct cut lengths, photograph it.
+1. Build Plan 001, measure actual fitting depths, correct cut lengths, photograph it. The size check at `/plans/001-shelter-cot/size/` records whether the medium draft fits a spot. It does not set B, C, or fabric lengths. Do not publish a small or large cut list from it.
 2. Load-test it (target weight TBD) and record results in the plan README.
 3. Price the parts list at a real store.
 4. Turn the guide renderer (isometric SVG in guide.html) into a reusable template so new plans are mostly data.

@@ -152,6 +152,12 @@ must_contain dist/plans/005-feeding-stand/index.html "Not a build guide" FR-018
 must_contain dist/plans/005-feeding-stand/index.html "no cut list" FR-018
 must_contain dist/plans/005-feeding-stand/index.html "no stand height" FR-018
 must_contain dist/plans/005-feeding-stand/index.html "no weight rating" FR-018
+must_contain dist/plans/001-shelter-cot/index.html 'href="/plans/001-shelter-cot/size/"' FR-020
+must_contain dist/plans/index.html 'href="/plans/001-shelter-cot/size/"' FR-020
+must_contain dist/index.html 'href="/plans/001-shelter-cot/size/"' FR-020
+must_contain dist/plans/001-shelter-cot/size/index.html "Do not scale" FR-020
+must_contain dist/plans/001-shelter-cot/size/index.html 'href="/"' FR-004
+must_contain dist/plans/001-shelter-cot/size/sheet.js "Nothing is saved" FR-020
 if cmp -s plans/005-feeding-stand/measure.html dist/plans/005-feeding-stand/index.html; then
   echo "PASS  FR-018: /plans/005-feeding-stand/ matches measure.html"
 else
@@ -163,6 +169,12 @@ if grep -qE "localStorage|sessionStorage" plans/005-feeding-stand/measure.js; th
   smoke_fail=1
 else
   echo "PASS  FR-018: the station sheet does not use browser storage"
+fi
+if grep -qE "localStorage|sessionStorage" site/plans/001-shelter-cot/size/sheet.js; then
+  echo "FAIL  FR-020: the size check stores data in the browser"
+  smoke_fail=1
+else
+  echo "PASS  FR-020: the size check does not use browser storage"
 fi
 if grep -qE 'src="https?://|href="https?://[^"]*\.(css|js)"|fonts\.googleapis' dist/demo.html; then
   echo "FAIL  FR-007: demo.html loads something from the network"; smoke_fail=1

@@ -22,10 +22,7 @@ Each requirement carries a stable ID and explicit acceptance criteria. The mappi
 
 ## Product Summary
 
-The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index and Plan 001. The site includes two fictional software previews: dispatch to intake, and a first-weeks checklist for a new pet parent. Operational software is outside this release (see `docs/product/app-vision.md`).
-The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index, Plan 001, and a Plan 002 measuring sheet. The site includes a fictional dispatch to intake software preview. Operational software is outside this release (see `docs/product/app-vision.md`).
-The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index, Plan 001, and a Plan 003 fit sheet. The site includes a fictional dispatch to intake software preview. Operational software is outside this release (see `docs/product/app-vision.md`).
-The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. Current release goal: a live static site with a home page, a plans index and Plan 001. The site includes a fictional dispatch to intake software preview and a printable adoption paperwork sheet. Operational software is outside this release (see `docs/product/app-vision.md`).
+The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunteers and animal control officers what Whisker & Wrench is and gives them free build plans. The current release is a live static site with a home page, a plans index, the Plan 001 draft guide, a size check for that medium cot, sheets for plans 002 through 005, a fictional dispatch to intake preview, a first-weeks checklist, and printable sheets for fundraising, donor updates, adoption paperwork, training notes, and insurance notes. Operational software is outside this release (see `docs/product/app-vision.md`).
 
 ## Functional Requirements
 
@@ -140,7 +137,11 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 - `FR-019-AC-3`: The sheet shows no sample dollar amount and no sample animal count. Photo guidance says not to include a person's face, a collar tag, microchip paperwork, or a case file.
 - `FR-019-AC-4`: Print shows the title, every check, and the write-in lines, and hides the stepper controls and the site header.
 
-FR-012 through FR-018 are reserved by open pull requests and are not defined on this branch.
+**FR-020** `MUST` A volunteer can check whether the medium Plan 001 cot fits a spot before cutting pipe.
+
+- `FR-020-AC-1`: The Plan 001 guide, the home page, and `/plans/` link to `/plans/001-shelter-cot/size/`. The page says the medium cot is the only published size, and that the reader must not scale the cuts.
+- `FR-020-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-020-AC-3`: Print keeps the title, the not-a-cut-list notice, and every blank line, and hides the walkthrough controls. The page gives no pipe length, fabric size, or weight rating. Refresh starts over. The sheet uses no browser storage.
 
 **FR-021** `MUST` A shelter can print a paperwork sheet for an adoption and fill it from the agreement it already uses.
 
@@ -165,8 +166,6 @@ FR-012 through FR-018 are reserved by open pull requests and are not defined on 
 - `FR-024-AC-1`: The home page links to `/adopters/`. The checklist starts on food and advances through grooming, prevention, vaccine papers and town registration. The first action works from the keyboard.
 - `FR-024-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
 - `FR-024-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
-
-FR-020 is not assigned here. The medium cot size check on branch `cursor/project-feature-evaluation-2f05` uses it, and that branch has no pull request yet.
 
 ## Non-Functional Requirements
 

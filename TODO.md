@@ -6,7 +6,8 @@ Keep entries specific, actionable, and current.
 
 ## Features
 
-- [ ] Redraw `docs/drawings/plate.svg` for the combined site. It was drawn for version 0.1.0, before the plan sheets, the adopter pages and the donor update sheet existed, and it still says 0.1.0.
+- [x] Bring the plate key and caption up to version 0.2.0. The same symbols still stand for the page stack (numeral 10), the Plan 001 guide and its size check (numeral 12), and the dashed cot. A new figure for every sheet would crowd a plate whose cot is still unbuilt.
+- [ ] After a real Plan 001 build, compare filled size-check sheets with the measured cot before anyone publishes a small or large cut list.
 - [ ] Use the [facilitator guide](docs/product/dispatch-walkthrough.md) with an officer and shelter intake staff. Record missing fields, intake exceptions and which system owns each record before adding persistence.
 - [ ] Ask a shelter educator or veterinarian to review the first-weeks checklist at `/adopters/` before any care instructions are added. Until then it stays a list of questions.
 - [ ] Ask a shelter adoption counselor to fill `/adopters/paperwork/` from the agreement they already use, and note which blank lines they leave empty.

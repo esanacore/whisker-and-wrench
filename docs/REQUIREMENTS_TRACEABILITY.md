@@ -42,6 +42,7 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-017 | MUST | Play yard run sheet, with no cut list | FR-017-AC-1, FR-017-AC-2, FR-017-AC-3 | `scripts/test-site.sh` smoke checks (FR-017); `tests/browser/play-yard.spec.mjs` | Verified |
 | FR-018 | MUST | Feeding spot station sheet, no cut list | FR-018-AC-1, FR-018-AC-2, FR-018-AC-3 | `scripts/test-site.sh` smoke checks (FR-018); `tests/browser/feeding-stand.spec.mjs` | Verified |
 | FR-019 | MUST | Printable donor update sheet for photos and stats | FR-019-AC-1, FR-019-AC-2, FR-019-AC-3, FR-019-AC-4 | `scripts/test-site.sh` smoke checks (FR-019); `tests/browser/donor-update.spec.mjs`; `tests/browser` (axe + 375px for `/shelters/donor-update/`) | Verified |
+| FR-020 | MUST | Medium cot size check, no cut list | FR-020-AC-1, FR-020-AC-2, FR-020-AC-3 | `scripts/test-site.sh` smoke checks (FR-020); `tests/browser/size-check.spec.mjs`; `tests/browser` (axe + 375px for `/plans/001-shelter-cot/size/`) | Verified |
 | FR-021 | MUST | Printable adoption paperwork sheet, not a contract | FR-021-AC-1, FR-021-AC-2, FR-021-AC-3 | `scripts/test-site.sh` smoke checks (FR-021); `tests/browser/paperwork.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/paperwork/`) | Verified |
 | FR-022 | MUST | Printable training notes, not a training program | FR-022-AC-1, FR-022-AC-2, FR-022-AC-3 | `scripts/test-site.sh` smoke checks (FR-022); `tests/browser/training.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/training/`) | Verified |
 | FR-023 | MUST | Printable insurance notes, not a policy or a referral | FR-023-AC-1, FR-023-AC-2, FR-023-AC-3 | `scripts/test-site.sh` smoke checks (FR-023); `tests/browser/insurance.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/insurance/`) | Verified |
@@ -62,8 +63,8 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 
 | Metric | Count |
 | --- | --- |
-| Total requirements | 29 |
-| Verified | 29 |
+| Total requirements | 30 |
+| Verified | 30 |
 | In progress | 0 |
 | Not started | 0 |
 | Requirements without a verifying test (gaps) | 0 |
