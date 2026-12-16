@@ -154,10 +154,15 @@
 <path d="M103.59 215.09L172.23 215.09" stroke="#231a12" stroke-width="0.1" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.4 1.1"/>
 <path d="M99.77 218.91L168.41 218.91" stroke="#231a12" stroke-width="0.1" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.4 1.1"/>
 <path d="M95.94 222.74L164.58 222.74" stroke="#231a12" stroke-width="0.1" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.4 1.1"/>
-<path d="M68.00 166.00L96.00 184.00" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M96.00 184.00L118.00 198.00" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M118.00 198.00L116.93 195.85" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M118.00 198.00L115.60 197.94" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M68.00 166.00L104.00 156.00" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104.00 156.00L136.00 168.00" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136.00 168.00L158.00 176.00" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158.00 176.00L168.00 200.00" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M168.00 200.00L165.70 197.85" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M168.00 200.00L166.15 198.70" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64.00 163.00L50.00 176.00" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50.00 176.00L52.05 174.55" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50.00 176.00L51.55 176.85" stroke="#231a12" stroke-width="0.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M20.00 244.60L196.00 244.60" stroke="#231a12" stroke-width="0.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M26.00 68.00Q23.66 60.38 17.00 56.00" stroke="#231a12" stroke-width="0.2" fill="none"/>
 <text x="15.80" y="57.60" font-size="5" font-style="italic" text-anchor="end" fill="#231a12">10</text>
@@ -177,9 +182,38 @@
 <text x="15.80" y="233.60" font-size="5" font-style="italic" text-anchor="end" fill="#231a12">24</text>
 <path d="M169.80 214.40Q185.49 211.92 196.00 200.00" stroke="#231a12" stroke-width="0.2" fill="none"/>
 <text x="197.20" y="201.60" font-size="5" font-style="italic" text-anchor="start" fill="#231a12">26</text>
+<path d="M48.00 190.00L60.00 190.00L62.00 192.00L62.00 202.00L48.00 202.00Z" stroke="#231a12" stroke-width="0.3" fill="url(#paperfill)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60.00 190.00L60.00 192.00L62.00 192.00" stroke="#231a12" stroke-width="0.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M49.40 191.30L61.40 191.30L63.40 193.30L63.40 203.30L49.40 203.30Z" stroke="#231a12" stroke-width="0.3" fill="url(#paperfill)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61.40 191.30L61.40 193.30L63.40 193.30" stroke="#231a12" stroke-width="0.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50.80 192.60L62.80 192.60L64.80 194.60L64.80 204.60L50.80 204.60Z" stroke="#231a12" stroke-width="0.3" fill="url(#paperfill)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62.80 192.60L62.80 194.60L64.80 194.60" stroke="#231a12" stroke-width="0.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52.20 193.90L64.20 193.90L66.20 195.90L66.20 205.90L52.20 205.90Z" stroke="#231a12" stroke-width="0.35" fill="url(#paperfill)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64.20 193.90L64.20 195.90L66.20 195.90" stroke="#231a12" stroke-width="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54.20 198.40L64.20 198.40" stroke="#231a12" stroke-width="0.14" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54.20 201.00L64.20 201.00" stroke="#231a12" stroke-width="0.14" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54.20 203.60L64.20 203.60" stroke="#231a12" stroke-width="0.14" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M59.20 184.20Q59.20 188.00 59.20 193.40" stroke="#231a12" stroke-width="0.2" fill="none"/>
+<text x="59.20" y="182.40" font-size="5" font-style="italic" text-anchor="middle" fill="#231a12">28</text>
+<path d="M70.00 190.00L86.00 190.00L88.00 192.00L88.00 203.00L70.00 203.00Z" stroke="#231a12" stroke-width="0.35" fill="url(#paperfill)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M86.00 190.00L86.00 192.00L88.00 192.00" stroke="#231a12" stroke-width="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74.00 195.20L79.00 192.40L84.00 195.20Z" stroke="#231a12" stroke-width="0.28" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75.20 195.20L82.80 195.20L82.80 201.40L75.20 201.40Z" stroke="#231a12" stroke-width="0.28" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78.00 197.60L80.20 197.60L80.20 201.40L78.00 201.40Z" stroke="#231a12" stroke-width="0.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.00 184.20Q79.00 187.40 79.00 189.60" stroke="#231a12" stroke-width="0.2" fill="none"/>
+<text x="79.00" y="182.40" font-size="5" font-style="italic" text-anchor="middle" fill="#231a12">30</text>
+<path d="M92.00 190.00L108.00 190.00L110.00 192.00L110.00 203.00L92.00 203.00Z" stroke="#231a12" stroke-width="0.35" fill="url(#paperfill)" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108.00 190.00L108.00 192.00L110.00 192.00" stroke="#231a12" stroke-width="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="96.20" y="194.20" width="9.60" height="6.40" rx="0.4" stroke="#231a12" stroke-width="0.28" fill="none"/>
+<circle cx="101.00" cy="197.40" r="1.70" stroke="#231a12" stroke-width="0.24" fill="none"/>
+<circle cx="101.00" cy="197.40" r="0.45" stroke="#231a12" stroke-width="0.16" fill="#231a12"/>
+<path d="M95.40 199.40L106.60 199.40" stroke="#231a12" stroke-width="0.14" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M95.40 201.20L106.60 201.20" stroke="#231a12" stroke-width="0.14" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.00 184.20Q101.00 187.40 101.00 189.60" stroke="#231a12" stroke-width="0.2" fill="none"/>
+<text x="101.00" y="182.40" font-size="5" font-style="italic" text-anchor="middle" fill="#231a12">32</text>
 </g>
 <text x="108" y="262" font-size="7" text-anchor="middle" font-style="italic" fill="#231a12">Fig. 1.</text>
-<text x="108" y="20" font-size="6.2" text-anchor="middle" letter-spacing="0.8" fill="#231a12">ERIC SANACORE.</text><text x="108" y="29" font-size="5.2" text-anchor="middle" letter-spacing="1.4" fill="#231a12">WHISKER &amp; WRENCH.</text><text x="16" y="38" font-size="3.6" fill="#231a12">Plate I. A build plan, from its page to the shelter floor.</text><text x="200" y="38" font-size="3.6" text-anchor="end" fill="#231a12">Drawn for version 0.1.0.</text><line x1="16" y1="40.5" x2="200" y2="40.5" stroke="#231a12" stroke-width="0.3"/><line x1="16" y1="41.5" x2="200" y2="41.5" stroke="#231a12" stroke-width="0.12"/>
+<text x="108" y="20" font-size="6.2" text-anchor="middle" letter-spacing="0.8" fill="#231a12">ERIC SANACORE.</text><text x="108" y="29" font-size="5.2" text-anchor="middle" letter-spacing="1.4" fill="#231a12">WHISKER &amp; WRENCH.</text><text x="16" y="38" font-size="3.6" fill="#231a12">Plate I. Plans and sheets, from the page to the shelter floor.</text><text x="200" y="38" font-size="3.6" text-anchor="end" fill="#231a12">Drawn for version 0.2.0.</text><line x1="16" y1="40.5" x2="200" y2="40.5" stroke="#231a12" stroke-width="0.3"/><line x1="16" y1="41.5" x2="200" y2="41.5" stroke="#231a12" stroke-width="0.12"/>
 <text x="108" y="287.6" font-size="2.9" text-anchor="middle" font-style="italic" fill="#231a12">A decorative plate in the manner of an antique patent drawing. It is not a patent or a patent application.</text>
 </g>
 </svg>

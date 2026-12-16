@@ -2,11 +2,11 @@
 
 The Whisker & Wrench plate: how a build plan gets from its page in this repository to a shelter floor, drawn in the manner of an antique patent drawing. The standard is in `constitution/DOCUMENTATION.md`, "Drawings". For the precise picture, see `docs/ARCHITECTURE.md`.
 
-![Plate: site pages, a plan guide and a software preview feed the build, pass the checks, are published, and reach a reader who takes away a shopping list and a cot](plate.svg)
+![Plate: site pages, prep sheets, a plan guide and a software preview feed the build, pass the checks, are published, and reach a reader who takes away a shopping list, adopter pages, a donor update and a cot](plate.svg)
 
 A decorative plate. It is not a patent or a patent application.
 
-Solid lines are parts that exist. The cot is dashed because Plan 001 is a draft that nobody has built and measured yet.
+Solid lines are parts that exist. The cot is dashed because Plan 001 is a draft that nobody has built and measured yet. The prep sheets, adopter pages, and donor update are solid because those pages exist. The furniture they ask about is not drawn.
 
 ## Key
 
@@ -23,8 +23,11 @@ One row per reference numeral on the plate. Numerals go up in twos so a part can
 | 22 | The reader's view of the guide: the stepper, which remembers the current step (`plans/001-shelter-cot/guide.js`) |
 | 24 | The printable shopping list for one trip to the hardware store |
 | 26 | The PVC shelter cot: a pipe frame, a mesh bed and four capped legs (`plans/001-shelter-cot/README.md`). Planned: draft, not yet build-tested |
+| 28 | The prep sheets for plans 002 to 005: Kitty Cot, cat tower, play yard, and feeding stand (`plans/002-kitty-cot/` through `plans/005-feeding-stand/`). The pages exist. None is a build guide, and no cut length is drawn |
+| 30 | The adopter pages: first-weeks questions, paperwork, training notes, and insurance notes (`site/adopters/`). A house stands for going home. No fee, method, or price is drawn |
+| 32 | The donor update sheet (`site/shelters/donor-update/`). A camera stands for the photos to take. The lines are blank, and no amount is drawn |
 
-Left off the plate: `demo.html`, the 404 page, the research and business notes in `docs/`, and the shelter and adopter apps, which are research only.
+Left off the plate: `demo.html`, the 404 page, the research and business notes in `docs/`, and the shelter and adopter apps, which are research only. The medium cot size check is not drawn here. It is proposed on an open pull request and is not on this branch.
 
 ## How it is made
 

@@ -26,7 +26,7 @@ Current version **0.2.0**.
 - **Training notes** (`/adopters/training/`): print blank lines for what a shelter already told a family about how this animal lives. It is not a training program, and it saves nothing.
 - **Insurance notes** (`/adopters/insurance/`): print blank lines for what a shelter already said about pet insurance. The page is not a policy, a quote, or a referral, and it saves nothing.
 - **Demo**: [demo.html](demo.html) is a one-file tour you can open from a clone; it's also live at [whiskerandwrench.com/demo.html](https://whiskerandwrench.com/demo.html).
-- **Plate**: [docs/drawings/plate.svg](docs/drawings/plate.svg) is a one-page drawing of the main parts, with a numbered key in [docs/drawings/README.md](docs/drawings/README.md).
+- **Plate**: [docs/drawings/plate.svg](docs/drawings/plate.svg) is a one-page drawing of the main parts, including the prep sheets, adopter pages, and donor update. The numbered key is in [docs/drawings/README.md](docs/drawings/README.md). The cot is still dashed.
 
 ```mermaid
 flowchart LR
