@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-16
 - **Agent:** Grok 4.7 (Cursor Automation)
-- **Branch / PR:** `cursor/plate-combined-site`
+- **Branch / PR:** `cursor/plate-combined-site`, pull request 48
 - **Topics:** plate, drawings, docs/drawings/plate.svg, version 0.2.0, prep sheets, adopter pages, donor update, numeral 28, numeral 30, numeral 32
 - **Related:** TODO.md plate item, pull request 47 (size check, open), docs/drawings/README.md
 
