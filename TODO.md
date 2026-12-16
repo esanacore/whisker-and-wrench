@@ -6,7 +6,7 @@ Keep entries specific, actionable, and current.
 
 ## Features
 
-- [ ] Redraw `docs/drawings/plate.svg` for the combined site. It was drawn for version 0.1.0, before the plan sheets, the adopter pages and the donor update sheet existed, and it still says 0.1.0.
+- [x] Redraw `docs/drawings/plate.svg` for the combined site. Numerals 28, 30, and 32 are the prep sheets, the adopter pages, and the donor update. The caption says 0.2.0. The cot stays dashed.
 - [ ] Use the [facilitator guide](docs/product/dispatch-walkthrough.md) with an officer and shelter intake staff. Record missing fields, intake exceptions and which system owns each record before adding persistence.
 - [ ] Ask a shelter educator or veterinarian to review the first-weeks checklist at `/adopters/` before any care instructions are added. Until then it stays a list of questions.
 - [ ] Ask a shelter adoption counselor to fill `/adopters/paperwork/` from the agreement they already use, and note which blank lines they leave empty.
