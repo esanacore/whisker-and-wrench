@@ -191,7 +191,7 @@ shoppingList.innerHTML = SHOP.map(([quantity, name, note, category], index) => {
   const item = category === "tool"
     ? name
     : `<label><input type="checkbox" autocomplete="off" aria-describedby="${quantityId}"> ${name}</label>`;
-  return `<div class="row"><span class="q" id="${quantityId}">${quantity}</span><span class="n">${item}${note ? `<small>${note}</small>` : ""}</span><span class="tag">${category}</span></div>`;
+  return `<div class="row"><span class="q" id="${quantityId}">${quantity}</span><span class="n">${item}${note ? `<small>${note}</small>` : ""}<span class="shelf">Shelf price</span></span><span class="tag">${category}</span></div>`;
 }).join("");
 
 const shoppingChecks = Array.from(shoppingList.querySelectorAll("input"));
