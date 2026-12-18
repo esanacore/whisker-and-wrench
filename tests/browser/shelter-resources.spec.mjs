@@ -25,6 +25,7 @@ test("FR-010 and FR-011: shelter fundraising starter leads to the printable cot 
   await expect(page.getByText("Prototype · not yet build-tested")).toBeVisible();
   await expect(shopping.getByText("PVC primer + PVC cement")).toBeVisible();
   await expect(shopping.getByText("Drill,", { exact: false })).toBeVisible();
+  await expect(shopping.getByText("Shelf price").first()).toBeVisible();
   await expect(shopping).toHaveCSS("color", "rgb(0, 0, 0)");
   await expect(print).toBeHidden();
   await expect(page.locator("#build")).toBeHidden();
@@ -102,5 +103,25 @@ test("FR-014: check cot supplies, clear them, and keep print uncluttered", async
   await page.reload();
   await expect(elbows).not.toBeChecked();
   await expect(progress).toHaveText("0 of 8 supply lines checked");
+  expect(errors).toEqual([]);
+});
+
+test("FR-025: each supply row has a blank shelf-price line and no store price", async ({ page, errors }) => {
+  await page.goto("/plans/001-shelter-cot/#shopping-list");
+  const shopping = page.locator("#shopping-list");
+  const lines = shopping.locator(".shelf");
+  await expect(lines).toHaveCount(10);
+  await expect(shopping.getByText("The $40–55 figure above is an estimate, not a store price.")).toBeVisible();
+  await expect(shopping.locator("input:not([type=checkbox])")).toHaveCount(0);
+  const rows = await shopping.locator("#shop").innerText();
+  expect(rows).not.toMatch(/\$\d/);
+
+  const priceKeys = await page.evaluate(() => Object.keys(localStorage).filter((key) => /price/i.test(key)));
+  expect(priceKeys).toEqual([]);
+
+  await page.emulateMedia({ media: "print" });
+  await expect(lines).toHaveCount(10);
+  await expect(lines.first()).toBeVisible();
+  await expect(shopping.getByText("Leave the receipt at the shelter.")).toBeVisible();
   expect(errors).toEqual([]);
 });

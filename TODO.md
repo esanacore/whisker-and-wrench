@@ -6,6 +6,7 @@ Keep entries specific, actionable, and current.
 
 ## Features
 
+- [ ] Price Plan 001 at one Home Depot or Lowe's. Write each shelf price on the blank line, then replace the $40–55 estimate with those prices. Do not post the receipt.
 - [ ] Redraw `docs/drawings/plate.svg` for the combined site. It was drawn for version 0.1.0, before the plan sheets, the adopter pages and the donor update sheet existed, and it still says 0.1.0.
 - [ ] Use the [facilitator guide](docs/product/dispatch-walkthrough.md) with an officer and shelter intake staff. Record missing fields, intake exceptions and which system owns each record before adding persistence.
 - [ ] Ask a shelter educator or veterinarian to review the first-weeks checklist at `/adopters/` before any care instructions are added. Until then it stays a list of questions.

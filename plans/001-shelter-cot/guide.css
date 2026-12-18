@@ -52,6 +52,8 @@ section{display:flex;flex-direction:column;gap:14px}
 .row .q{font-family:var(--f-display);font-weight:800;font-size:1.3rem;font-variant-numeric:tabular-nums}
 .row .n{min-width:0}
 .row .n small{display:block;color:var(--muted);font-size:.82rem}
+.row .shelf{display:block;margin-top:6px;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.row .shelf::after{content:"";display:block;margin-top:2px;border-bottom:1.5px solid var(--ink);height:1.15rem;width:7.5rem}
 .row .tag{font-family:var(--f-mono);font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .sub{font-family:var(--f-mono);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding-top:14px}
 

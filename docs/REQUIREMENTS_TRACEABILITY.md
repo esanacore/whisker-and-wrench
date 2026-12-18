@@ -46,6 +46,7 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-022 | MUST | Printable training notes, not a training program | FR-022-AC-1, FR-022-AC-2, FR-022-AC-3 | `scripts/test-site.sh` smoke checks (FR-022); `tests/browser/training.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/training/`) | Verified |
 | FR-023 | MUST | Printable insurance notes, not a policy or a referral | FR-023-AC-1, FR-023-AC-2, FR-023-AC-3 | `scripts/test-site.sh` smoke checks (FR-023); `tests/browser/insurance.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/insurance/`) | Verified |
 | FR-024 | MUST | Fictional first-weeks checklist for adopters | FR-024-AC-1, FR-024-AC-2, FR-024-AC-3 | `tests/browser/adopter-preview.spec.mjs`; `scripts/test-site.sh` smoke checks (FR-024) | Verified |
+| FR-025 | MUST | Blank shelf-price line on each Plan 001 part, with no store price | FR-025-AC-1, FR-025-AC-2, FR-025-AC-3 | `tests/browser/shelter-resources.spec.mjs` | Verified |
 
 ## Non-Functional Requirements
 
@@ -62,8 +63,8 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 
 | Metric | Count |
 | --- | --- |
-| Total requirements | 29 |
-| Verified | 29 |
+| Total requirements | 30 |
+| Verified | 30 |
 | In progress | 0 |
 | Not started | 0 |
 | Requirements without a verifying test (gaps) | 0 |

@@ -57,6 +57,7 @@ Coverage is measured on every change (locally and, where possible, in CI). Recor
 | 2026-12-12 | 8 of 8 pages valid, 0 broken links, 30 browser tests passed | Training notes added to the page list, light and dark axe, 375px, and their own browser spec. |
 | 2026-12-13 | 8 of 8 pages valid, 0 broken links, 30 browser tests passed | Insurance notes added to the page list, light and dark axe, 375px, and their own browser spec. |
 | 2026-12-13 | 16 of 16 pages valid, 0 broken links, 69 browser tests passed | The ten open pull requests combined on one branch. Every page from every branch is in the page list for axe (light and dark) and 375px. |
+| 2026-12-18 | 16 of 16 pages valid, 0 broken links, 70 browser tests passed | Plan 001 shelf-price lines: ten blank lines, no dollar amount in the rows, print layout, and no stored price. |
 
 A downward trend is a signal to investigate, even when the number stays above the floor.
 

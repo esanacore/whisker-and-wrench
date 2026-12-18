@@ -28,7 +28,7 @@ Also: small and large versions of 001 (only B, C and fabric lengths change).
 
 1. Build Plan 001, measure actual fitting depths, correct cut lengths, photograph it.
 2. Load-test it (target weight TBD) and record results in the plan README.
-3. Price the parts list at a real store.
+3. Price the parts list at a real store. The shopping list already has a blank shelf-price line on each part. Replace the $40 to $55 estimate only after those lines are filled from the shelf.
 4. Turn the guide renderer (isometric SVG in guide.html) into a reusable template so new plans are mostly data.
 
 ## Software

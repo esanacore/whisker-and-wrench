@@ -32,6 +32,7 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-18 | [Shelf price lines](2026-12-18-shelf-price-lines.md) | shelf price, Plan 001, shopping list, FR-025, plans/001-shelter-cot |
 | 2026-12-13 | [Combine the open feature pull requests](2026-12-13-combine-open-pull-requests.md) | integration, merge conflicts, pull requests 23 29 32 33 34 37 38 42 43 44, FR-012, FR-024, FR-020, shared files, page list |
 | 2026-12-13 | [Insurance notes](2026-12-13-insurance-notes.md) | insurance notes, adopters, FR-023, site/adopters/insurance, pet insurance, referral |
 | 2026-12-12 | [Training notes](2026-12-12-training-notes.md) | training notes, adopters, FR-022, site/adopters/training, training program, session length |
