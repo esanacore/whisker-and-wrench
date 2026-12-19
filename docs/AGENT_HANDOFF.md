@@ -19,35 +19,45 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-12-13, combining the open feature pull requests.
-- **Changes**: Branch `integrate/open-feature-stack` merges pull requests 23, 29, 32, 33, 34, 37, 38, 42, 43 and 44 in date order. Each one branched from the same commit on main and edited the same shared files, so none could merge after another. The shared files (README, demo, changelog, roadmap, TODO, wiki, requirements, traceability, test plan, architecture, home page, plans list, test page list, smoke checks) now describe all ten features once.
-- **Requirement ids**: Pull requests 23 and 29 both used FR-012. Pull request 23 keeps it. The first-weeks checklist is now FR-024. FR-020 is left for the medium cot size check.
-- **Verification**: `bash scripts/test-site.sh` passes: 16 pages checked, 69 browser tests, every smoke check. The constitution checks that CI runs pass locally.
-- **Release**: `VERSION` is 0.2.0, from pull request 23. The changelog keeps pull request 23's 0.2.0 section and lists the nine later features under Unreleased. No tag or release was made.
-- **Open follow-ups**: Branch `cursor/project-feature-evaluation-2f05` (medium cot size check, FR-020) has no pull request and is not in this branch. The shelter reviews for each sheet are in `TODO.md`.
+- **Session**: 2026-12-19, Plan 001 printable cut list.
+- **Changes**: The Plan 001 guide now shows the calculated medium cut list at `#cut-list`. Printing the shopping list keeps that cut list and still hides the build stepper. The lengths are the ones already in the guide. No small or large length, store price, or weight rating was added.
+- **Requirement ids**: FR-026. FR-020 stays with pull request 47. FR-025 stays with pull request 50.
+- **Verification**: `bash scripts/test-site.sh` passes: 16 pages checked, 70 browser tests, every smoke check. Traceability covers 30 requirements. A browser pass checked the cut list, the shelters links, and the 375px layout.
+- **Release**: `VERSION` stays 0.2.0. The cut list is listed under Unreleased. No tag or release was made.
+- **Open follow-ups**: Pull requests 47, 48 and 50 are still open. A person still has to build and measure the medium cot before any calculated length changes.
 
 ## Next Steps
 
-**Human action required:** steps 1, 2, 4 and 5.
+**Human action required:** steps 1, 3, 4 and 5.
 
-1. [ ] **HUMAN** — Review and merge the pull request for `integrate/open-feature-stack`.
+1. [ ] **HUMAN** — Review and merge the pull request for `cursor/project-feature-completeness-evaluation-f73a`.
    - **Why a human:** merging is the maintainer's decision.
    - **Done when:** the pull request is merged and the site workflow on main is green.
-2. [ ] **HUMAN** — Close pull requests 23, 29, 32, 33, 34, 37, 38, 42, 43 and 44 as replaced by the combined one. _(blocked by step 1)_
-   - **Why a human:** closing someone's pull request is the maintainer's decision.
-   - **Done when:** none of the ten is open.
-3. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
-   - **Done when:** https://whiskerandwrench.com/adopters/ and https://whiskerandwrench.com/plans/005-feeding-stand/ show their pages.
-4. [ ] **HUMAN** — Decide whether the medium cot size check on branch `cursor/project-feature-evaluation-2f05` should get a pull request.
-   - **Why a human:** it is unreviewed work with no pull request, and whether the site needs it is a product decision.
-   - **Done when:** the branch has a pull request or is deleted.
-5. [ ] **HUMAN** — Take each printed sheet to one person who already does that work, as listed under the open items in `TODO.md`.
-   - **Why a human:** the pages cannot hear what a shelter already says or measure a real kennel, room, run or feeding spot.
-   - **You need:** the published site, a printer, and one shelter contact for each sheet.
+2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
+   - **Done when:** https://whiskerandwrench.com/plans/001-shelter-cot/#cut-list shows the calculated medium lengths and still says the plan has not been build-tested.
+3. [ ] **HUMAN** — If pull request 50 is still open when this one merges, keep both the blank shelf-price lines and the cut list.
+   - **Why a human:** choosing which shopping-list and print-layout text survives a conflict is the maintainer's decision.
+   - **You need:** this pull request and pull request 50.
    - **Procedure:**
-     1. Print the sheet named in the `TODO.md` item.
-     2. Fill it with that person from what they already do or say. Leave a line empty when they do not have it.
-     3. Note which lines stayed empty. Do not post names, amounts, or policy numbers on a public issue.
-   - **Done when:** each `TODO.md` review item is checked off or has a note saying who will do it.
-6. [ ] **AGENT** — Turn reviewers' notes into changes to the sheets only after those reviews. _(blocked by step 5)_
-   - **Done when:** each change cites the review it came from.
+     1. Open both diffs of `plans/001-shelter-cot/guide.html`, `guide.css` and `guide.js`.
+     2. Keep each shopping row's blank shelf-price line from pull request 50.
+     3. Keep the `#cut-list` section and the print rules that show it with the shopping list.
+   - **Done when:** the printed shopping list still has a blank price line on each part and still includes the cut list.
+4. [ ] **HUMAN** — If pull request 47 or 48 is still open when this one merges, keep the size-check page and the redrawn plate, and keep the cut-list sentence on numeral 24.
+   - **Why a human:** choosing which drawing text survives a conflict is the maintainer's decision.
+   - **You need:** this pull request and pull requests 47 and 48.
+   - **Procedure:**
+     1. Open the diffs of `docs/drawings/README.md`.
+     2. Keep numerals 28, 30 and 32 and the version 0.2.0 caption if pull request 48 is in the merge.
+     3. Keep the sentence on numeral 24 that the printable shopping list includes the calculated medium cut list.
+   - **Done when:** the key mentions the cut list, and the plate caption does not say 0.1.0 if pull request 48 has merged.
+5. [ ] **HUMAN** — Build one medium cot, measure the real fitting depths, and keep those notes with the printed cut list.
+   - **Why a human:** the page cannot glue pipe or measure a fitting.
+   - **You need:** the printed shopping list and cut list, the Plan 001 guide, and the parts for one medium cot.
+   - **Procedure:**
+     1. Print `/plans/001-shelter-cot/#shopping-list`.
+     2. Hand the store the cut list. Dry-fit before gluing.
+     3. Write any length that had to change. Do not post measurements, place names, or a dog's name on a public issue.
+   - **Done when:** the filled notes exist, and `TODO.md` says whether the calculated lengths were replaced.
+6. [ ] **AGENT** — Change the published cut lengths only from those measured notes. _(blocked by step 5)_
+   - **Done when:** the guide, the cut list and `plans/001-shelter-cot/README.md` cite the same build and no longer present a replaced calculated length as the cut.

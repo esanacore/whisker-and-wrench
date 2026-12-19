@@ -34,6 +34,7 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-009 | MUST | Intake delay and retry | FR-009-AC-1, FR-009-AC-2 | `tests/browser/dispatch-preview.spec.mjs` | Verified |
 | FR-010 | MUST | Shelter fundraising starter | FR-010-AC-1 | `tests/browser/shelter-resources.spec.mjs` | Verified |
 | FR-011 | MUST | Printable Plan 001 shopping list | FR-011-AC-1 | `tests/browser/shelter-resources.spec.mjs` | Verified |
+| FR-026 | MUST | Printable Plan 001 cut list for the medium cot | FR-026-AC-1, FR-026-AC-2, FR-026-AC-3 | `scripts/test-site.sh` smoke checks (FR-026); `tests/browser/shelter-resources.spec.mjs` | Verified |
 | FR-012 | MUST | Separate shelter receipt confirmation | FR-012-AC-1, FR-012-AC-2 | `tests/browser/dispatch-preview.spec.mjs` | Verified |
 | FR-013 | MUST | Local fundraising estimator | FR-013-AC-1, FR-013-AC-2 | `tests/browser/shelter-resources.spec.mjs` | Verified |
 | FR-014 | MUST | Volunteer shopping checklist | FR-014-AC-1, FR-014-AC-2 | `tests/browser/shelter-resources.spec.mjs` | Verified |
@@ -62,8 +63,8 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 
 | Metric | Count |
 | --- | --- |
-| Total requirements | 29 |
-| Verified | 29 |
+| Total requirements | 30 |
+| Verified | 30 |
 | In progress | 0 |
 | Not started | 0 |
 | Requirements without a verifying test (gaps) | 0 |

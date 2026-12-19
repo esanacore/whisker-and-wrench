@@ -90,6 +90,10 @@ must_contain dist/index.html 'href="/adopters/insurance/"' FR-023
 must_contain dist/software/index.html 'href="/adopters/insurance/"' FR-023
 must_contain dist/adopters/insurance/index.html "does not sell pet insurance" FR-023
 must_contain dist/adopters/insurance/sheet.js "Nothing is saved" FR-023
+must_contain dist/plans/001-shelter-cot/index.html 'id="cut-list"' FR-026
+must_contain dist/plans/001-shelter-cot/index.html "C · 26½″" FR-026
+must_contain dist/plans/001-shelter-cot/index.html "has not been build-tested" FR-026
+must_contain dist/plans/001-shelter-cot/index.html "medium cot only" FR-026
 must_contain dist/demo.html "simplified drawings" FR-007
 # Pages serves demo.html at the clean URL /demo too; both need the relaxed CSP.
 if grep -qx "/demo" dist/_headers; then

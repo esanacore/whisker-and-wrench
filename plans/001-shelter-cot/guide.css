@@ -146,19 +146,23 @@ section{display:flex;flex-direction:column;gap:14px}
     padding: 0;
   }
 
-  .wrap > :not(.hero, #shopping-list),
+  .wrap > :not(.hero, #shopping-list, #cut-list),
   .hero > :not(h1, .chips),
   #print-shopping-list,
   #shopping-progress,
   #shopping-list input,
-  #shopping-list .tag {
+  #shopping-list .tag,
+  #shopping-list a,
+  #shopping-list > p,
+  #cut-list .tag {
     display: none;
   }
 
   .hero { margin-bottom: 12pt; }
   h1 { font-size: 22pt; }
   h2 { font-size: 15pt; }
-  #shopping-list .row {
+  #shopping-list .row,
+  #cut-list .row {
     grid-template-columns: 2rem 1fr;
     padding: 4pt 0;
     break-inside: avoid;
