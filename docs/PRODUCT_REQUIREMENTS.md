@@ -92,7 +92,7 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 
 **FR-011** `MUST` Volunteers can print the existing Plan 001 shopping list.
 
-- `FR-011-AC-1`: The print button opens browser printing. The print layout retains the plan title, draft notice and shopping list, and omits build controls and unrelated sections.
+- `FR-011-AC-1`: The print button opens browser printing. The print layout retains the plan title, draft notice, shopping list and cut list, and omits build controls and unrelated sections.
 
 **FR-012** `MUST` Field readiness and shelter receipt are separate actions in the fictional walkthrough.
 
@@ -166,7 +166,13 @@ FR-012 through FR-018 are reserved by open pull requests and are not defined on 
 - `FR-024-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
 - `FR-024-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
 
-FR-020 is not assigned here. The medium cot size check on branch `cursor/project-feature-evaluation-2f05` uses it, and that branch has no pull request yet.
+FR-020 is not assigned here. Pull request 47 uses it for the medium cot size check.
+
+**FR-026** `MUST` Volunteers can read and print the Plan 001 cut list for the medium cot.
+
+- `FR-026-AC-1`: `/plans/001-shelter-cot/` has a `#cut-list` section with the calculated medium lengths already in the guide: C 26½″, B 24½″, A 3½″ and D 4″, plus the fabric panel size.
+- `FR-026-AC-2`: The section says the lengths are calculated, the plan has not been build-tested, and the list is for the medium cot only. It gives no small or large length and no weight rating.
+- `FR-026-AC-3`: The shopping-list print layout keeps the cut list and still hides the build stepper.
 
 ## Non-Functional Requirements
 

@@ -2,7 +2,7 @@
 
 **Status: draft prototype, not yet build-tested.** Lengths are calculated from standard 1" Sch 40 fitting depths (about 0.69" take-off per fitting). Dry-fit and adjust.
 
-Open `guide.html` in a browser for the visual step-by-step guide.
+Open `guide.html` in a browser for the visual step-by-step guide. The same page has a cut list of these calculated lengths, and printing the shopping list includes that cut list.
 
 ## Specs
 

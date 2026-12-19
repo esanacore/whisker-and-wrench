@@ -21,6 +21,7 @@ Keep entries specific, actionable, and current.
 - [ ] Keep Plan 003 a fit sheet until someone measures a real room and a test tower is built. Do not add shelf sizes, pipe lengths, or a weight rating before that.
 - [ ] Keep Plan 004 a run sheet until someone measures a real outdoor run and a test platform is built. Do not add a platform height, pipe lengths, or a weight rating before that.
 - [ ] Keep Plan 005 a station sheet until someone measures a real feeding spot and a test stand is built. Do not add a stand height, a bowl count, pipe lengths, or a weight rating before that.
+- [ ] Build the medium cot and replace the calculated cut lengths on the printed cut list only from those measurements. Do not add small or large lengths before that build.
 
 ## Technical Debt
 

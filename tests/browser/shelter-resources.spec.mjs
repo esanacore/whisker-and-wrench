@@ -25,9 +25,34 @@ test("FR-010 and FR-011: shelter fundraising starter leads to the printable cot 
   await expect(page.getByText("Prototype · not yet build-tested")).toBeVisible();
   await expect(shopping.getByText("PVC primer + PVC cement")).toBeVisible();
   await expect(shopping.getByText("Drill,", { exact: false })).toBeVisible();
+  await expect(page.locator("#cut-list")).toBeVisible();
+  await expect(page.getByText("C · 26½″")).toBeVisible();
   await expect(shopping).toHaveCSS("color", "rgb(0, 0, 0)");
   await expect(print).toBeHidden();
   await expect(page.locator("#build")).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test("FR-026: medium cot cut list shows the calculated lengths and prints with the shopping list", async ({ page, errors }) => {
+  await page.goto("/plans/001-shelter-cot/#cut-list");
+  const cuts = page.locator("#cut-list");
+  await expect(cuts.getByRole("heading", { name: "Cut list" })).toBeVisible();
+  await expect(cuts.getByText("calculated from standard 1″ Schedule 40 fitting depths")).toBeVisible();
+  await expect(cuts.getByText("has not been build-tested")).toBeVisible();
+  await expect(cuts.getByText("medium cot only")).toBeVisible();
+  await expect(cuts.getByText("C · 26½″")).toBeVisible();
+  await expect(cuts.getByText("B · 24½″")).toBeVisible();
+  await expect(cuts.getByText("A · 3½″")).toBeVisible();
+  await expect(cuts.getByText("D · 4″")).toBeVisible();
+  await expect(cuts.getByText("44″ × 36″ panel")).toBeVisible();
+  await expect(cuts.getByText("9″ and 35″")).toBeVisible();
+  await expect(cuts.locator("#cuts .row")).toHaveCount(7);
+
+  await page.emulateMedia({ media: "print" });
+  await expect(cuts).toBeVisible();
+  await expect(page.locator("#shopping-list")).toBeVisible();
+  await expect(page.locator("#build")).toBeHidden();
+  await expect(cuts.locator(".tag").first()).toBeHidden();
   expect(errors).toEqual([]);
 });
 
