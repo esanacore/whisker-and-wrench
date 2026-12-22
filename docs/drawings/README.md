@@ -21,7 +21,7 @@ One row per reference numeral on the plate. Numerals go up in twos so a part can
 | 18 | The gate: HTML validation, link checks, smoke checks and browser tests that every push must pass (`scripts/test-site.sh`, `.github/workflows/site.yml`) |
 | 20 | The host: Cloudflare Pages, which serves the checked files as whiskerandwrench.com (`docs/OPERATIONS.md`) |
 | 22 | The reader's view of the guide: the stepper, which remembers the current step (`plans/001-shelter-cot/guide.js`) |
-| 24 | The printable shopping list for one trip to the hardware store |
+| 24 | The printable shopping list for one trip to the hardware store. Each part has a blank shelf-price line. The figure does not show a store price. |
 | 26 | The PVC shelter cot: a pipe frame, a mesh bed and four capped legs (`plans/001-shelter-cot/README.md`). Planned: draft, not yet build-tested |
 
 Left off the plate: `demo.html`, the 404 page, the research and business notes in `docs/`, and the shelter and adopter apps, which are research only.

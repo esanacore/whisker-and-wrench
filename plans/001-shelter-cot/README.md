@@ -8,7 +8,7 @@ Open `guide.html` in a browser for the visual step-by-step guide.
 
 - Frame centerline: 36" x 28". Footprint about 37" x 29".
 - Bed surface about 5.5" off the floor.
-- Estimated parts cost $40 to $55 (not priced yet).
+- Estimated parts cost $40 to $55 (not priced yet). The shopping list prints a blank shelf-price line on each part. Write the price from the shelf there. Do not treat the estimate as a store price.
 
 ## Parts (plumbing aisle, all 1" Schedule 40)
 

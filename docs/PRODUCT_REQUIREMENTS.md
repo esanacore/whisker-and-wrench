@@ -166,7 +166,13 @@ FR-012 through FR-018 are reserved by open pull requests and are not defined on 
 - `FR-024-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
 - `FR-024-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
 
-FR-020 is not assigned here. The medium cot size check on branch `cursor/project-feature-evaluation-2f05` uses it, and that branch has no pull request yet.
+**FR-025** `MUST` A volunteer can write a shelf price on the Plan 001 shopping list without the page supplying one.
+
+- `FR-025-AC-1`: Each of the ten supply rows shows the words "Shelf price" and a blank line, on screen and in the print layout.
+- `FR-025-AC-2`: The shopping rows contain no dollar amount. The page still calls the $40–55 parts figure an estimate, not a store price.
+- `FR-025-AC-3`: The shelf-price line is not a text field. Refresh and the checklist do not store a price.
+
+FR-020 is not assigned here. Pull request 47 carries the medium cot size check as FR-020.
 
 ## Non-Functional Requirements
 
