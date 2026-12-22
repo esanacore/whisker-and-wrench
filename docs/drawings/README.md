@@ -24,7 +24,7 @@ One row per reference numeral on the plate. Numerals go up in twos so a part can
 | 24 | The printable shopping list for one trip to the hardware store |
 | 26 | The PVC shelter cot: a pipe frame, a mesh bed and four capped legs (`plans/001-shelter-cot/README.md`). Planned: draft, not yet build-tested |
 
-Left off the plate: `demo.html`, the 404 page, the research and business notes in `docs/`, and the shelter and adopter apps, which are research only.
+Left off the plate: `demo.html`, the 404 page, the research and business notes in `docs/`, the printable adopter sheets including `/adopters/vaccines/`, and the shelter and adopter apps, which are research only. Open pull request 48 redraws the combined site. If that pull request is still open when this page lands, keep numerals 28, 30, and 32 and mention the vaccine papers notes with the other adopter sheets.
 
 ## How it is made
 

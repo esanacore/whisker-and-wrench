@@ -11,7 +11,7 @@ The fundraising estimator computes locally, and the cot checklist uses the shopp
 The donor update sheet at `site/shelters/donor-update/` is a printable checklist. It keeps the current check in memory only and stores no amounts.
 The adopter preview in `site/adopters/` steps through questions for a fictional adopted dog and keeps that progress in memory too.
 Plans 002 to 005 (`plans/002-kitty-cot/`, `plans/003-cat-tower/`, `plans/004-play-yard/`, `plans/005-feeding-stand/`) are sheets to fill in, not guides. Each keeps the current line in memory and stores nothing in the browser.
-`site/adopters/paperwork/`, `site/adopters/training/` and `site/adopters/insurance/` are printable sheets for what a shelter already uses or says. Each steps through blank lines and stores nothing. They are not a contract, a training program, or a policy, quote, or referral.
+`site/adopters/paperwork/`, `site/adopters/training/`, `site/adopters/insurance/` and `site/adopters/vaccines/` are printable sheets for what a shelter already uses, says, or hands over. Each steps through blank lines and stores nothing. They are not a contract, a training program, a policy, quote, or referral, or a medical record.
 See `docs/product/app-vision.md` for the broader product research.
 
 ## Component Diagram
