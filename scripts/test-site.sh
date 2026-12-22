@@ -169,6 +169,19 @@ if grep -qE 'src="https?://|href="https?://[^"]*\.(css|js)"|fonts\.googleapis' d
 else
   echo "PASS  FR-007: demo.html is self-contained"
 fi
+must_contain docs/drawings/plate.svg "Drawn for version 0.2.0." PLATE
+must_contain docs/drawings/plate.svg ">28</text>" PLATE
+must_contain docs/drawings/plate.svg ">30</text>" PLATE
+must_contain docs/drawings/plate.svg ">32</text>" PLATE
+must_contain docs/drawings/README.md "| 28 |" PLATE
+must_contain docs/drawings/README.md "| 30 |" PLATE
+must_contain docs/drawings/README.md "| 32 |" PLATE
+if grep -qF "0.1.0" docs/drawings/plate.svg; then
+  echo "FAIL  PLATE: plate.svg still says 0.1.0"
+  smoke_fail=1
+else
+  echo "PASS  PLATE: plate.svg is not marked 0.1.0"
+fi
 if [ "$smoke_fail" -ne 0 ]; then
   echo "Smoke checks failed."
   exit 1

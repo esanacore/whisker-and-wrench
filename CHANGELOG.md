@@ -6,6 +6,10 @@ This project follows semantic versioning.
 
 ## Unreleased
 
+### Changed
+
+- The plate in `docs/drawings/` now draws the prep sheets (plans 002 to 005), the adopter pages, and the donor update sheet, and it is marked for version 0.2.0. The cot stays dashed. No cut length, fee, or dollar amount was added to the figure.
+
 ### Added
 
 - First weeks home checklist at `/adopters/`. A new pet parent can step through food, grooming, prevention, vaccine papers and town registration for a fictional adopted dog, then review the questions to confirm. The page gives no product names or doses and saves nothing.
