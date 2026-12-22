@@ -12,6 +12,7 @@ Keep entries specific, actionable, and current.
 - [ ] Ask a shelter adoption counselor to fill `/adopters/paperwork/` from the agreement they already use, and note which blank lines they leave empty.
 - [ ] Ask a shelter counselor or foster to fill `/adopters/training/` from what they already tell families, and note which blank lines they leave empty.
 - [ ] Ask someone who already talks with families about pet insurance to fill `/adopters/insurance/` from what they already say, and note which blank lines they leave empty. Do not add a company, a price, or a recommendation before that review.
+- [ ] Ask a shelter counselor or veterinarian to fill `/adopters/vaccines/` from papers they already hand over, and note which blank lines they leave empty. Do not add a vaccine name, a dose, a due date, or a reminder before that review.
 
 - [ ] Decide on `www.whiskerandwrench.com` and the extra domains as redirects to the apex.
 - [ ] Ask a shelter to test the fundraising estimator and the donor update sheet with a sample budget, an appeal, and numbers from their own records, then refine the prompts and the whole-dollar assumption.

@@ -17,6 +17,7 @@ This project follows semantic versioning.
 - Adoption paperwork sheet at `/adopters/paperwork/`. A shelter prints it and writes the papers, fee, and signatures its own process already uses. It is not a contract and it stores nothing.
 - Training notes at `/adopters/training/`. A family or counselor prints the sheet and writes what the shelter already said about how this animal lives. It is not a training program and it stores nothing.
 - Insurance notes at `/adopters/insurance/`. A family prints the sheet and writes what the shelter already said. It is not a policy, a quote, or a referral, and it stores nothing.
+- Vaccine papers notes at `/adopters/vaccines/`. A family prints the sheet and copies only what papers the shelter already handed over. It is not a medical record and not veterinary advice, it names no vaccine, sets no dose, and sets no due date, and it stores nothing.
 - Plate in `docs/drawings/`: a one-page, patent-style drawing of the main parts with a numbered key. The cot is drawn dashed because it is not build-tested yet (Engineering Constitution 1.57.0, ADR-0008).
 
 ## 0.2.0 - 2026-11-09

@@ -32,6 +32,7 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-22 | [Vaccine papers notes](2026-12-22-vaccine-papers.md) | vaccine papers, adopters, FR-027, site/adopters/vaccines, medical record, microchip |
 | 2026-12-13 | [Combine the open feature pull requests](2026-12-13-combine-open-pull-requests.md) | integration, merge conflicts, pull requests 23 29 32 33 34 37 38 42 43 44, FR-012, FR-024, FR-020, shared files, page list |
 | 2026-12-13 | [Insurance notes](2026-12-13-insurance-notes.md) | insurance notes, adopters, FR-023, site/adopters/insurance, pet insurance, referral |
 | 2026-12-12 | [Training notes](2026-12-12-training-notes.md) | training notes, adopters, FR-022, site/adopters/training, training program, session length |
