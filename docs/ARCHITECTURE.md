@@ -12,6 +12,7 @@ The donor update sheet at `site/shelters/donor-update/` is a printable checklist
 The adopter preview in `site/adopters/` steps through questions for a fictional adopted dog and keeps that progress in memory too.
 Plans 002 to 005 (`plans/002-kitty-cot/`, `plans/003-cat-tower/`, `plans/004-play-yard/`, `plans/005-feeding-stand/`) are sheets to fill in, not guides. Each keeps the current line in memory and stores nothing in the browser.
 `site/adopters/paperwork/`, `site/adopters/training/` and `site/adopters/insurance/` are printable sheets for what a shelter already uses or says. Each steps through blank lines and stores nothing. They are not a contract, a training program, or a policy, quote, or referral.
+Plan 001 also has a size check at `site/plans/001-shelter-cot/size/`. It walks through a fit check for the medium cot and stores nothing. It is not a second guide, so `guide.html` remains the only file copied over `dist/plans/001-shelter-cot/index.html`. The `size/` folder is part of `site/` and stays beside that guide.
 See `docs/product/app-vision.md` for the broader product research.
 
 ## Component Diagram

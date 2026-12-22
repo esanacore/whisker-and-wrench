@@ -12,7 +12,7 @@ Current version **0.2.0**.
 ## Current Capabilities
 
 - **Website** (`site/`): home page, build plans index, 404 page. Plain HTML and CSS, no framework, dark mode, works on phones.
-- **Plan 001: PVC Shelter Cot** (`plans/001-shelter-cot/`): an interactive, LEGO-style build guide for a raised dog cot made only from big-box plumbing parts. Served at `/plans/001-shelter-cot/`. Includes a volunteer shopping checklist and a print layout. Draft, not yet build-tested.
+- **Plan 001: PVC Shelter Cot** (`plans/001-shelter-cot/`): an interactive, LEGO-style build guide for a raised dog cot made only from big-box plumbing parts. Served at `/plans/001-shelter-cot/`. Includes a volunteer shopping checklist and a print layout. A size check at `/plans/001-shelter-cot/size/` asks whether the medium footprint fits a spot. It is not a small or large plan. Draft, not yet build-tested.
 - **Plan 002: Kitty Cot measuring sheet** (`plans/002-kitty-cot/`): a printable sheet for recording one cat kennel before anyone designs the cot. Served at `/plans/002-kitty-cot/`. Not a build guide, and it has no pipe lengths.
 - **Plan 003: Modular Cat Tower** (`plans/003-cat-tower/`): a fit sheet for the room a tower has to stand in. Served at `/plans/003-cat-tower/`. Not a build guide. No cut list, shelf size, or weight rating.
 - **Plan 004: Play Yard Platform** (`plans/004-play-yard/`): a run sheet for the outdoor run a low platform has to sit in. Served at `/plans/004-play-yard/`. Not a build guide. No cut list, platform height, or weight rating.
@@ -84,7 +84,7 @@ Same command on every platform (use Git Bash on Windows):
 bash scripts/test-site.sh
 ```
 
-It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the four plan sheets (Plans 002 to 005), the dispatch to intake walkthrough, the first-weeks checklist, and the printable sheets, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
+It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the medium cot size check, the four plan sheets (Plans 002 to 005), the dispatch to intake walkthrough, the first-weeks checklist, and the printable sheets, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
 
 ## Deploy
 

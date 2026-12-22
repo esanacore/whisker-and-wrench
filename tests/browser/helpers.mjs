@@ -13,6 +13,7 @@ export const PAGES = [
   "/adopters/training/",
   "/adopters/insurance/",
   "/plans/001-shelter-cot/",
+  "/plans/001-shelter-cot/size/",
   "/plans/002-kitty-cot/",
   "/plans/003-cat-tower/",
   "/plans/004-play-yard/",
