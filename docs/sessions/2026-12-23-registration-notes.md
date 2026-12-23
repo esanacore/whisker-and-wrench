@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-23
 - **Agent:** Grok 4.7 (Cursor Automation)
-- **Branch / PR:** `cursor/feature-completeness-and-evaluation-4375`
+- **Branch / PR:** `cursor/feature-completeness-and-evaluation-4375`, pull request 54
 - **Topics:** registration notes, town registration, adopters, FR-028, site/adopters/registration, license, legal advice
 - **Related:** docs/product/app-vision.md, FR-024, FR-028, pull requests 47, 48, 50, 52, 53
 
