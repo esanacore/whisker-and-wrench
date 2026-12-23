@@ -25,6 +25,7 @@ Current version **0.2.0**.
 - **Adoption paperwork sheet** (`/adopters/paperwork/`): print blank lines for the papers, fee, and signatures a shelter already uses. It is not a contract, and it saves nothing.
 - **Training notes** (`/adopters/training/`): print blank lines for what a shelter already told a family about how this animal lives. It is not a training program, and it saves nothing.
 - **Insurance notes** (`/adopters/insurance/`): print blank lines for what a shelter already said about pet insurance. The page is not a policy, a quote, or a referral, and it saves nothing.
+- **Registration notes** (`/adopters/registration/`): print blank lines for what a shelter or town clerk already said about a license. The page is not a license and not legal advice, and it saves nothing.
 - **Demo**: [demo.html](demo.html) is a one-file tour you can open from a clone; it's also live at [whiskerandwrench.com/demo.html](https://whiskerandwrench.com/demo.html).
 - **Plate**: [docs/drawings/plate.svg](docs/drawings/plate.svg) is a one-page drawing of the main parts, with a numbered key in [docs/drawings/README.md](docs/drawings/README.md).
 
@@ -84,7 +85,7 @@ Same command on every platform (use Git Bash on Windows):
 bash scripts/test-site.sh
 ```
 
-It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the four plan sheets (Plans 002 to 005), the dispatch to intake walkthrough, the first-weeks checklist, and the printable sheets, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
+It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the four plan sheets (Plans 002 to 005), the dispatch to intake walkthrough, the first-weeks checklist, and the printable sheets including the registration notes, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
 
 ## Deploy
 
