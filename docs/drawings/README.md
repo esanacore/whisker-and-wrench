@@ -24,7 +24,7 @@ One row per reference numeral on the plate. Numerals go up in twos so a part can
 | 24 | The printable shopping list for one trip to the hardware store |
 | 26 | The PVC shelter cot: a pipe frame, a mesh bed and four capped legs (`plans/001-shelter-cot/README.md`). Planned: draft, not yet build-tested |
 
-Left off the plate: `demo.html`, the 404 page, the research and business notes in `docs/`, and the shelter and adopter apps, which are research only.
+Left off the plate: `demo.html`, the 404 page, the research and business notes in `docs/`, the printable adopter sheets including `/adopters/food/`, and the shelter and adopter apps, which are research only.
 
 ## How it is made
 

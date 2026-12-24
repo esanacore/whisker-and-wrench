@@ -52,7 +52,7 @@ for guide in plans/*/guide.html; do
     smoke_fail=1
   fi
 done
-for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/adopters/index.html dist/adopters/paperwork/index.html dist/adopters/training/index.html dist/adopters/insurance/index.html dist/404.html dist/plans/*/index.html; do
+for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/adopters/index.html dist/adopters/paperwork/index.html dist/adopters/training/index.html dist/adopters/insurance/index.html dist/adopters/food/index.html dist/404.html dist/plans/*/index.html; do
   must_contain "$page" 'href="/"' FR-004
 done
 must_contain dist/index.html 'href="/adopters/"' FR-024
@@ -90,6 +90,18 @@ must_contain dist/index.html 'href="/adopters/insurance/"' FR-023
 must_contain dist/software/index.html 'href="/adopters/insurance/"' FR-023
 must_contain dist/adopters/insurance/index.html "does not sell pet insurance" FR-023
 must_contain dist/adopters/insurance/sheet.js "Nothing is saved" FR-023
+must_contain dist/index.html 'href="/adopters/food/"' FR-029
+must_contain dist/adopters/index.html 'href="/adopters/food/"' FR-029
+must_contain dist/software/index.html 'href="/adopters/food/"' FR-029
+must_contain dist/adopters/food/index.html "not a feeding plan" FR-029
+must_contain dist/adopters/food/index.html "names no food" FR-029
+must_contain dist/adopters/food/sheet.js "Nothing is saved" FR-029
+if grep -qE "localStorage|sessionStorage" site/adopters/food/sheet.js; then
+  echo "FAIL  FR-029: the food notes store data in the browser"
+  smoke_fail=1
+else
+  echo "PASS  FR-029: the food notes do not use browser storage"
+fi
 must_contain dist/demo.html "simplified drawings" FR-007
 # Pages serves demo.html at the clean URL /demo too; both need the relaxed CSP.
 if grep -qx "/demo" dist/_headers; then
