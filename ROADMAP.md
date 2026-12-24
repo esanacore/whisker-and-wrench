@@ -33,7 +33,7 @@ Also: small and large versions of 001 (only B, C and fabric lengths change).
 
 ## Software
 
-The dispatch to intake preview at `/software/` lets staff rehearse a field-to-shelter receipt and a repeatable intake delay using one fictional case. The adopter preview at `/adopters/` lists questions for the first weeks after a fictional adoption and does not give care instructions. Three printable sheets hold what a shelter already says: `/adopters/paperwork/` (not a contract), `/adopters/training/` (not a training program), and `/adopters/insurance/` (not a policy, a quote, or a referral). The broader product direction still depends on field research.
+The dispatch to intake preview at `/software/` lets staff rehearse a field-to-shelter receipt and a repeatable intake delay using one fictional case. The adopter preview at `/adopters/` lists questions for the first weeks after a fictional adoption and does not give care instructions. Printable sheets hold what a shelter already says: `/adopters/paperwork/` (not a contract), `/adopters/training/` (not a training program), `/adopters/insurance/` (not a policy, a quote, or a referral), and `/adopters/food/` (not a feeding plan and not veterinary advice). The broader product direction still depends on field research.
 
 1. Interview Mom (ACO, Town of Babylon NY) about a day of animal control work: calls, dispatch, field visits, records, licensing, what software they use now and what's painful.
 2. Talk to 3 to 5 shelters about what they'd pay for.

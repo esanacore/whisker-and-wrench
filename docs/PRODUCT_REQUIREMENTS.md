@@ -166,7 +166,13 @@ FR-012 through FR-018 are reserved by open pull requests and are not defined on 
 - `FR-024-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
 - `FR-024-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
 
-FR-020 is not assigned here. The medium cot size check on branch `cursor/project-feature-evaluation-2f05` uses it, and that branch has no pull request yet.
+**FR-029** `MUST` A family can print food notes and fill them from what the shelter already said.
+
+- `FR-029-AC-1`: The home page, `/adopters/` and `/software/` link to `/adopters/food/`. The page says it is not a feeding plan and not veterinary advice. It names no food, sets no amount, and sets no schedule. It does not tell anyone to change food.
+- `FR-029-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-029-AC-3`: Print keeps the title, the not-a-feeding-plan notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
+
+FR-020 is not assigned here. The medium cot size check uses it in pull request 47. FR-025, FR-026, FR-027 and FR-028 stay with pull requests 50, 52, 53 and 54.
 
 ## Non-Functional Requirements
 
