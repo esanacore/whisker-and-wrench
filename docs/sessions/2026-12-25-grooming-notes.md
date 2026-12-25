@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-25
 - **Agent:** Grok 4.7 (Cursor Automation)
-- **Branch / PR:** `cursor/project-feature-evaluation-and-enhancement-8211`
+- **Branch / PR:** `cursor/project-feature-evaluation-and-enhancement-8211`, pull request 58
 - **Topics:** grooming notes, adopters, FR-030, site/adopters/grooming, grooming guide, veterinary advice
 - **Related:** docs/product/app-vision.md, FR-024, FR-030, pull requests 47, 48, 50, 52, 53, 54, 55
 
