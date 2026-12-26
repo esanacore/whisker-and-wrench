@@ -140,7 +140,7 @@ The Whisker & Wrench website (whiskerandwrench.com) tells shelter staff, volunte
 - `FR-019-AC-3`: The sheet shows no sample dollar amount and no sample animal count. Photo guidance says not to include a person's face, a collar tag, microchip paperwork, or a case file.
 - `FR-019-AC-4`: Print shows the title, every check, and the write-in lines, and hides the stepper controls and the site header.
 
-FR-012 through FR-018 are reserved by open pull requests and are not defined on this branch.
+FR-012 through FR-019 and FR-021 through FR-024 are defined above.
 
 **FR-021** `MUST` A shelter can print a paperwork sheet for an adoption and fill it from the agreement it already uses.
 
@@ -166,7 +166,13 @@ FR-012 through FR-018 are reserved by open pull requests and are not defined on 
 - `FR-024-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
 - `FR-024-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
 
-FR-020 is not assigned here. The medium cot size check on branch `cursor/project-feature-evaluation-2f05` uses it, and that branch has no pull request yet.
+**FR-031** `MUST` A family can print prevention notes and fill them from what the shelter or veterinarian already said.
+
+- `FR-031-AC-1`: The home page, `/adopters/` and `/software/` link to `/adopters/prevention/`. The page says it is not veterinary advice. It names no product, sets no dose, and sets no schedule. It does not tell anyone to treat.
+- `FR-031-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-031-AC-3`: Print keeps the title, the not-veterinary-advice notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
+
+FR-020 is not assigned here. The medium cot size check uses it in pull request 47. FR-025, FR-026, FR-027, FR-028, FR-029 and FR-030 stay with pull requests 50, 52, 53, 54, 55 and 58.
 
 ## Non-Functional Requirements
 
