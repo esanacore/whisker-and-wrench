@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-27
 - **Agent:** Grok 4.7 (Cursor Automation)
-- **Branch / PR:** `cursor/project-feature-completeness-evaluation-93b4`
+- **Branch / PR:** `cursor/project-feature-completeness-evaluation-93b4`, pull request 60
 - **Topics:** dispatch review notes, software preview, FR-032, site/software/review, case record, facilitator guide
 - **Related:** docs/product/dispatch-walkthrough.md, FR-008, FR-009, FR-012, pull requests 47, 48, 50, 52, 53, 54, 55, 58, 59
 
