@@ -28,6 +28,10 @@
 ## Insurance notes
 
 `/adopters/insurance/` is a printable sheet a family fills from what the shelter already said. It is not a policy, not a quote, and not a referral. It is not insurance advice. Whisker & Wrench does not sell pet insurance. The page names no company and sets no price. It stores nothing. Someone who already talks with families should try it before any line becomes a recommendation.
+
+## Grooming notes
+
+`/adopters/grooming/` is a printable sheet a family fills from what the shelter already said. It is not a grooming guide and not veterinary advice. The page names no product and sets no schedule. It does not tell anyone to bathe, brush, or trim. It stores nothing. A shelter counselor, foster, or groomer should try it before any line becomes a grooming instruction.
 - Adoption paperwork and shelter contact
 
 ## Open questions
