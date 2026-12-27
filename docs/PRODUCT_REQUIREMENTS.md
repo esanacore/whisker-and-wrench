@@ -166,7 +166,13 @@ FR-012 through FR-018 are reserved by open pull requests and are not defined on 
 - `FR-024-AC-2`: The finished checklist lists questions to confirm with the shelter or a veterinarian, and the page states that it is not veterinary or legal advice and does not name products or doses.
 - `FR-024-AC-3`: Restarting or refreshing returns to the first topic and hides the question list. The walkthrough uses no browser storage.
 
-FR-020 is not assigned here. The medium cot size check on branch `cursor/project-feature-evaluation-2f05` uses it, and that branch has no pull request yet.
+**FR-032** `MUST` A field officer and an intake worker can print review notes for the fictional dispatch walkthrough and fill them from the process they already use.
+
+- `FR-032-AC-1`: The home page and `/software/` link to `/software/review/`. The page says it is not a case record and not a dispatch procedure, and it sets no required field, no custody rule, and no receiving location.
+- `FR-032-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-032-AC-3`: Print keeps the title, the not-a-case-record notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
+
+FR-020 is not assigned here. Pull request 47 uses it for the medium cot size check. FR-025 through FR-031 stay with the open pull requests that already use them.
 
 ## Non-Functional Requirements
 

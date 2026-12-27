@@ -52,7 +52,7 @@ for guide in plans/*/guide.html; do
     smoke_fail=1
   fi
 done
-for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/adopters/index.html dist/adopters/paperwork/index.html dist/adopters/training/index.html dist/adopters/insurance/index.html dist/404.html dist/plans/*/index.html; do
+for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/software/review/index.html dist/adopters/index.html dist/adopters/paperwork/index.html dist/adopters/training/index.html dist/adopters/insurance/index.html dist/404.html dist/plans/*/index.html; do
   must_contain "$page" 'href="/"' FR-004
 done
 must_contain dist/index.html 'href="/adopters/"' FR-024
@@ -90,6 +90,17 @@ must_contain dist/index.html 'href="/adopters/insurance/"' FR-023
 must_contain dist/software/index.html 'href="/adopters/insurance/"' FR-023
 must_contain dist/adopters/insurance/index.html "does not sell pet insurance" FR-023
 must_contain dist/adopters/insurance/sheet.js "Nothing is saved" FR-023
+must_contain dist/index.html 'href="/software/review/"' FR-032
+must_contain dist/software/index.html 'href="/software/review/"' FR-032
+must_contain dist/software/review/index.html "not a case record" FR-032
+must_contain dist/software/review/index.html "not a dispatch procedure" FR-032
+must_contain dist/software/review/sheet.js "Nothing is saved" FR-032
+if grep -qE "localStorage|sessionStorage" site/software/review/sheet.js; then
+  echo "FAIL  FR-032: the review notes store data in the browser"
+  smoke_fail=1
+else
+  echo "PASS  FR-032: the review notes do not use browser storage"
+fi
 must_contain dist/demo.html "simplified drawings" FR-007
 # Pages serves demo.html at the clean URL /demo too; both need the relaxed CSP.
 if grep -qx "/demo" dist/_headers; then

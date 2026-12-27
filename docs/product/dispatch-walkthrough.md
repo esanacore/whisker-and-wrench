@@ -1,6 +1,6 @@
 # Dispatch to intake facilitator guide
 
-Set aside 20 minutes with a dispatcher or field officer and a shelter intake worker. Open the Software preview from the home page. Use the fictional case for both runs.
+Set aside 20 minutes with a dispatcher or field officer and a shelter intake worker. Open the Software preview from the home page. Use the fictional case for both runs. Print the review notes at `/software/review/` and write findings on paper. The sheet is not a case record and not a dispatch procedure.
 
 1. Walk through assignment, field readiness and shelter receipt. Pause between readiness and receipt to ask what evidence intake needs to confirm the transfer. Ask each participant to explain what they know at each step and what their role needs from the previous person.
 2. Refresh and run the intake-unavailable path. Ask who has custody, who finds a receiving location, and how a change is communicated. Retry, mark the case ready, and select Cannot confirm receipt. Ask how the teams reconcile an unconfirmed receipt. Retry and confirm to close the handoff.

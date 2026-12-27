@@ -7,11 +7,12 @@ Keep entries specific, actionable, and current.
 ## Features
 
 - [ ] Redraw `docs/drawings/plate.svg` for the combined site. It was drawn for version 0.1.0, before the plan sheets, the adopter pages and the donor update sheet existed, and it still says 0.1.0.
-- [ ] Use the [facilitator guide](docs/product/dispatch-walkthrough.md) with an officer and shelter intake staff. Record missing fields, intake exceptions and which system owns each record before adding persistence.
+- [ ] Use the [facilitator guide](docs/product/dispatch-walkthrough.md) and the printable review notes at `/software/review/` with an officer and shelter intake staff. Record missing fields, intake exceptions and which system owns each record before adding persistence.
 - [ ] Ask a shelter educator or veterinarian to review the first-weeks checklist at `/adopters/` before any care instructions are added. Until then it stays a list of questions.
 - [ ] Ask a shelter adoption counselor to fill `/adopters/paperwork/` from the agreement they already use, and note which blank lines they leave empty.
 - [ ] Ask a shelter counselor or foster to fill `/adopters/training/` from what they already tell families, and note which blank lines they leave empty.
 - [ ] Ask someone who already talks with families about pet insurance to fill `/adopters/insurance/` from what they already say, and note which blank lines they leave empty. Do not add a company, a price, or a recommendation before that review.
+- [ ] Ask a field officer and an intake worker to fill `/software/review/` from the walkthrough and from the process they already use, and note which blank lines they leave empty. Do not add a required field, a custody rule, or persistence before that review.
 
 - [ ] Decide on `www.whiskerandwrench.com` and the extra domains as redirects to the apex.
 - [ ] Ask a shelter to test the fundraising estimator and the donor update sheet with a sample budget, an appeal, and numbers from their own records, then refine the prompts and the whole-dollar assumption.

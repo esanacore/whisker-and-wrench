@@ -21,6 +21,7 @@ Current version **0.2.0**.
 - **Auto-deploy**: pushes to `main` deploy to Cloudflare Pages once the checks pass.
 - **Shelter fundraising starter** (`/shelters/#fundraising-starter`): estimate a target in whole US dollars and draft a donor appeal for raised beds. The donor update sheet (`/shelters/donor-update/`) lists photos to take and leaves every stat line blank.
 - **Software preview** (`/software/`): walk through a fictional stray-dog call from field readiness to separate shelter receipt confirmation, with a delay and retry option. Case progress resets on refresh.
+- **Dispatch review notes** (`/software/review/`): print blank lines for a field officer and an intake worker to fill after the walkthrough. It is not a case record and not a dispatch procedure, and it saves nothing.
 - **Adopter preview** (`/adopters/`): step through questions for the first weeks with a fictional adopted dog. It is a conversation checklist, not veterinary or legal advice, and it saves nothing.
 - **Adoption paperwork sheet** (`/adopters/paperwork/`): print blank lines for the papers, fee, and signatures a shelter already uses. It is not a contract, and it saves nothing.
 - **Training notes** (`/adopters/training/`): print blank lines for what a shelter already told a family about how this animal lives. It is not a training program, and it saves nothing.
@@ -84,7 +85,7 @@ Same command on every platform (use Git Bash on Windows):
 bash scripts/test-site.sh
 ```
 
-It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the four plan sheets (Plans 002 to 005), the dispatch to intake walkthrough, the first-weeks checklist, and the printable sheets, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
+It builds `dist/`, validates every page with html-validate, checks every internal link and anchor, runs the link checker's own tests, then opens the site in headless Chromium (Playwright) to click through the Plan 001 steps, the four plan sheets (Plans 002 to 005), the dispatch to intake walkthrough, the dispatch review notes, the first-weeks checklist, and the printable sheets, check every page fits a 375px phone screen, and run axe accessibility checks. CI also checks external links with lychee. See `docs/TEST_PLAN.md`.
 
 ## Deploy
 

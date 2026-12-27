@@ -13,6 +13,10 @@
 - Pet registration / licensing help
 - Pet insurance info (referrals; actually selling insurance needs a license)
 
+## Dispatch review notes
+
+`/software/review/` is a printable sheet a field officer and an intake worker fill after the fictional walkthrough. The lines cover who sat down, the first run, the delay and retry, the process the team already uses, where the preview breaks down, and where the paper stays. It is not a case record and not a dispatch procedure. It sets no required field, no custody rule, and no receiving location, and it stores nothing. An officer still has to try it before any line becomes a stored field.
+
 ## First adopter preview
 
 `/adopters/` is a five-topic checklist for a fictional adopted dog named Pebble. Each topic is a question for the shelter or a veterinarian: food, grooming, parasite prevention, vaccine papers, and town registration. It does not name products or doses, does not sell insurance, and does not store answers. A shelter educator or veterinarian should review it before any step becomes a care instruction.
