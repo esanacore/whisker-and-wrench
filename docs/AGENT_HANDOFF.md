@@ -20,7 +20,7 @@ format.
 ## Latest Handoff
 
 - **Session**: 2026-12-28, build-day sheet.
-- **Changes**: Branch `cursor/project-feature-completeness-analysis-a668` adds a printable build-day sheet at `/plans/001-shelter-cot/build-day/` as FR-033. A volunteer crew prints the sheet and writes who is coming, the shopping trip, the dry-fit, and the cure check. The page is not a cut list. It sets no store price and no weight rating. It stores nothing.
+- **Changes**: Branch `cursor/project-feature-completeness-analysis-a668`, pull request 61, adds a printable build-day sheet at `/plans/001-shelter-cot/build-day/` as FR-033. A volunteer crew prints the sheet and writes who is coming, the shopping trip, the dry-fit, and the cure check. The page is not a cut list. It sets no store price and no weight rating. It stores nothing.
 - **Requirement ids**: FR-033 is new. FR-020 stays with pull request 47. FR-025 through FR-032 stay with pull requests 50, 52, 53, 54, 55, 59, and 60.
 - **Verification**: `bash scripts/test-site.sh` passes: 18 pages checked, 77 browser tests, every smoke check. A browser walkthrough covered the home-page link, the six checks, keyboard use, print, the related page links, and the 375px heading. After the nav fix, Start over stayed on one line at 375px. The constitution checks that CI runs pass locally.
 - **Release**: `VERSION` stays 0.2.0. The sheet is listed under Unreleased. No tag or release was made. Cutting a release is the maintainer's decision, and several earlier Unreleased features are still waiting on review of open pull requests.
