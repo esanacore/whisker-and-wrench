@@ -172,7 +172,13 @@ FR-012 through FR-018 are reserved by open pull requests and are not defined on 
 - `FR-030-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
 - `FR-030-AC-3`: Print keeps the title, the not-a-grooming-guide notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
 
-FR-020 is not assigned here. The medium cot size check uses it in pull request 47. FR-025, FR-026, FR-027, FR-028 and FR-029 stay with pull requests 50, 52, 53, 54 and 55.
+**FR-033** `MUST` A volunteer crew can print a build-day sheet for the medium Plan 001 cot.
+
+- `FR-033-AC-1`: The home page, `/plans/`, the Plan 001 guide, and `/shelters/` link to `/plans/001-shelter-cot/build-day/`. The page says it is not a cut list. It sets no store price and no weight rating. It says Plan 001 has not been build-tested.
+- `FR-033-AC-2`: Next walks through every check in order. Each one shows its name and a drawing. Back returns to the previous check. The last check's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-033-AC-3`: Print keeps the title, the not-a-cut-list notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
+
+FR-020 is not assigned here. The medium cot size check uses it in pull request 47. FR-025, FR-026, FR-027, FR-028 and FR-029 stay with pull requests 50, 52, 53, 54 and 55. FR-031 stays with pull request 59. FR-032 stays with pull request 60.
 
 ## Non-Functional Requirements
 

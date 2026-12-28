@@ -52,7 +52,7 @@ for guide in plans/*/guide.html; do
     smoke_fail=1
   fi
 done
-for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/adopters/index.html dist/adopters/paperwork/index.html dist/adopters/training/index.html dist/adopters/insurance/index.html dist/adopters/grooming/index.html dist/404.html dist/plans/*/index.html; do
+for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/adopters/index.html dist/adopters/paperwork/index.html dist/adopters/training/index.html dist/adopters/insurance/index.html dist/adopters/grooming/index.html dist/plans/001-shelter-cot/build-day/index.html dist/404.html dist/plans/*/index.html; do
   must_contain "$page" 'href="/"' FR-004
 done
 must_contain dist/index.html 'href="/adopters/"' FR-024
@@ -101,6 +101,20 @@ if grep -qE "localStorage|sessionStorage" site/adopters/grooming/sheet.js; then
   smoke_fail=1
 else
   echo "PASS  FR-030: the grooming notes do not use browser storage"
+fi
+must_contain dist/index.html 'href="/plans/001-shelter-cot/build-day/"' FR-033
+must_contain dist/plans/index.html 'href="/plans/001-shelter-cot/build-day/"' FR-033
+must_contain dist/plans/001-shelter-cot/index.html 'href="/plans/001-shelter-cot/build-day/"' FR-033
+must_contain dist/shelters/index.html 'href="/plans/001-shelter-cot/build-day/"' FR-033
+must_contain dist/plans/001-shelter-cot/build-day/index.html "not a cut list" FR-033
+must_contain dist/plans/001-shelter-cot/build-day/index.html "sets no store price" FR-033
+must_contain dist/plans/001-shelter-cot/build-day/index.html "no weight rating" FR-033
+must_contain dist/plans/001-shelter-cot/build-day/sheet.js "Nothing is saved" FR-033
+if grep -qE "localStorage|sessionStorage" site/plans/001-shelter-cot/build-day/sheet.js; then
+  echo "FAIL  FR-033: the build-day sheet stores data in the browser"
+  smoke_fail=1
+else
+  echo "PASS  FR-033: the build-day sheet does not use browser storage"
 fi
 must_contain dist/demo.html "simplified drawings" FR-007
 # Pages serves demo.html at the clean URL /demo too; both need the relaxed CSP.

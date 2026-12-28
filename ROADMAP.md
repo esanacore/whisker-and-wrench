@@ -16,7 +16,7 @@
 
 | # | Plan | Notes | Status |
 |---|------|-------|--------|
-| 001 | PVC Shelter Cot, medium | Raised dog bed, 1" Sch 40, standard tees/elbows | Draft, needs a test build |
+| 001 | PVC Shelter Cot, medium | Raised dog bed, 1" Sch 40, standard tees/elbows. Build-day sheet for a volunteer crew, not a cut list | Draft, needs a test build |
 | 002 | Kitty Cot | Small raised bed that fits a cat kennel. Measuring sheet only, no cut list | Measure first |
 | 003 | Modular Cat Tower | Fit sheet for one room. No pipe lengths, shelf sizes, or weight rating until a room is measured and a test tower is built | Fit sheet |
 | 004 | Play Yard Platform | Run sheet for one outdoor run. No pipe lengths, platform height, or weight rating until a run is measured and a test platform is built | Run sheet |

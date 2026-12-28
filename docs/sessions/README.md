@@ -32,6 +32,7 @@ Newest first.
 
 | Date | Session | Topics |
 | --- | --- | --- |
+| 2026-12-28 | [Build-day sheet](2026-12-28-build-day-sheet.md) | build-day sheet, Plan 001, FR-033, site/plans/001-shelter-cot/build-day, volunteer crew, cut list |
 | 2026-12-25 | [Grooming notes](2026-12-25-grooming-notes.md) | grooming notes, adopters, FR-030, site/adopters/grooming, grooming guide, veterinary advice |
 | 2026-12-13 | [Combine the open feature pull requests](2026-12-13-combine-open-pull-requests.md) | integration, merge conflicts, pull requests 23 29 32 33 34 37 38 42 43 44, FR-012, FR-024, FR-020, shared files, page list |
 | 2026-12-13 | [Insurance notes](2026-12-13-insurance-notes.md) | insurance notes, adopters, FR-023, site/adopters/insurance, pet insurance, referral |

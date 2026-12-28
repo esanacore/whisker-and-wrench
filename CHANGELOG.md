@@ -8,6 +8,7 @@ This project follows semantic versioning.
 
 ### Added
 
+- Build-day sheet at `/plans/001-shelter-cot/build-day/`. A volunteer crew prints it and writes who is coming, the shopping trip, the dry-fit, and the cure check. The sheet is not a cut list. It sets no store price and no weight rating, and it saves nothing.
 - First weeks home checklist at `/adopters/`. A new pet parent can step through food, grooming, prevention, vaccine papers and town registration for a fictional adopted dog, then review the questions to confirm. The page gives no product names or doses and saves nothing.
 - Plan 002 Kitty Cot measuring sheet at `/plans/002-kitty-cot/`. It walks through where to measure a cat kennel and prints a blank log. It is not a build guide and has no pipe lengths.
 - Plan 003 fit sheet at `/plans/003-cat-tower/`. A volunteer can record the floor, the overhead clearance, the path in, how the room is cleaned, and which cats will use a modular cat tower. It is not a build guide, and it has no cut list, shelf size, or weight rating.
