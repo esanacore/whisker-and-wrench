@@ -12,6 +12,7 @@ The donor update sheet at `site/shelters/donor-update/` is a printable checklist
 The adopter preview in `site/adopters/` steps through questions for a fictional adopted dog and keeps that progress in memory too.
 Plans 002 to 005 (`plans/002-kitty-cot/`, `plans/003-cat-tower/`, `plans/004-play-yard/`, `plans/005-feeding-stand/`) are sheets to fill in, not guides. Each keeps the current line in memory and stores nothing in the browser.
 `site/adopters/paperwork/`, `site/adopters/training/`, `site/adopters/insurance/` and `site/adopters/grooming/` are printable sheets for what a shelter already uses or says. Each steps through blank lines and stores nothing. They are not a contract, a training program, a policy, quote, or referral, or a grooming guide.
+`site/software/field-visit/` is a printable sheet for what an officer already does on a visit. It steps through blank lines and stores nothing. It is not a case record and not a dispatch procedure.
 See `docs/product/app-vision.md` for the broader product research.
 
 ## Component Diagram

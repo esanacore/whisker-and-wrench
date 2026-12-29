@@ -13,6 +13,7 @@ Keep entries specific, actionable, and current.
 - [ ] Ask a shelter counselor or foster to fill `/adopters/training/` from what they already tell families, and note which blank lines they leave empty.
 - [ ] Ask someone who already talks with families about pet insurance to fill `/adopters/insurance/` from what they already say, and note which blank lines they leave empty. Do not add a company, a price, or a recommendation before that review.
 - [ ] Ask a shelter counselor, foster, or groomer to fill `/adopters/grooming/` from what they already tell families, and note which blank lines they leave empty. Do not add a product name or a schedule before that review.
+- [ ] Ask a field officer to fill `/software/field-visit/` from what they already do on a visit, and note which blank lines they leave empty. Do not add a required field, a custody rule, or a receiving location before that review. Do not add persistence before an officer reviews the dispatch walkthrough.
 
 - [ ] Decide on `www.whiskerandwrench.com` and the extra domains as redirects to the apex.
 - [ ] Ask a shelter to test the fundraising estimator and the donor update sheet with a sample budget, an appeal, and numbers from their own records, then refine the prompts and the whole-dollar assumption.

@@ -172,7 +172,13 @@ FR-012 through FR-018 are reserved by open pull requests and are not defined on 
 - `FR-030-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
 - `FR-030-AC-3`: Print keeps the title, the not-a-grooming-guide notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
 
-FR-020 is not assigned here. The medium cot size check uses it in pull request 47. FR-025, FR-026, FR-027, FR-028 and FR-029 stay with pull requests 50, 52, 53, 54 and 55.
+**FR-034** `MUST` An officer can print field visit notes and fill them from what they already do.
+
+- `FR-034-AC-1`: The home page, `/software/` and `/shelters/` link to `/software/field-visit/`. The page says it is not a case record and not a dispatch procedure. It sets no required field, no custody rule, and no receiving location.
+- `FR-034-AC-2`: Next walks through every note in order. Each one shows its name and a drawing. Back returns to the previous note. The last note's button reads "Start over" and returns to the first. The first action works from the keyboard.
+- `FR-034-AC-3`: Print keeps the title, the not-a-case-record notice, and every blank line, and hides the walkthrough controls. Refresh starts over. The sheet uses no browser storage.
+
+FR-020 is not assigned here. The medium cot size check uses it in pull request 47. FR-025, FR-026, FR-027, FR-028 and FR-029 stay with pull requests 50, 52, 53, 54 and 55. FR-031, FR-032 and FR-033 stay with pull requests 59, 60 and 61.
 
 ## Non-Functional Requirements
 

@@ -52,7 +52,7 @@ for guide in plans/*/guide.html; do
     smoke_fail=1
   fi
 done
-for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/adopters/index.html dist/adopters/paperwork/index.html dist/adopters/training/index.html dist/adopters/insurance/index.html dist/adopters/grooming/index.html dist/404.html dist/plans/*/index.html; do
+for page in dist/index.html dist/plans/index.html dist/shelters/index.html dist/shelters/donor-update/index.html dist/software/index.html dist/software/field-visit/index.html dist/adopters/index.html dist/adopters/paperwork/index.html dist/adopters/training/index.html dist/adopters/insurance/index.html dist/adopters/grooming/index.html dist/404.html dist/plans/*/index.html; do
   must_contain "$page" 'href="/"' FR-004
 done
 must_contain dist/index.html 'href="/adopters/"' FR-024
@@ -101,6 +101,18 @@ if grep -qE "localStorage|sessionStorage" site/adopters/grooming/sheet.js; then
   smoke_fail=1
 else
   echo "PASS  FR-030: the grooming notes do not use browser storage"
+fi
+must_contain dist/index.html 'href="/software/field-visit/"' FR-034
+must_contain dist/software/index.html 'href="/software/field-visit/"' FR-034
+must_contain dist/shelters/index.html 'href="/software/field-visit/"' FR-034
+must_contain dist/software/field-visit/index.html "not a case record" FR-034
+must_contain dist/software/field-visit/index.html "sets no required field" FR-034
+must_contain dist/software/field-visit/sheet.js "Nothing is saved" FR-034
+if grep -qE "localStorage|sessionStorage" site/software/field-visit/sheet.js; then
+  echo "FAIL  FR-034: the field visit notes store data in the browser"
+  smoke_fail=1
+else
+  echo "PASS  FR-034: the field visit notes do not use browser storage"
 fi
 must_contain dist/demo.html "simplified drawings" FR-007
 # Pages serves demo.html at the clean URL /demo too; both need the relaxed CSP.

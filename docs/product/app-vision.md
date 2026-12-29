@@ -32,6 +32,11 @@
 ## Grooming notes
 
 `/adopters/grooming/` is a printable sheet a family fills from what the shelter already said. It is not a grooming guide and not veterinary advice. The page names no product and sets no schedule. It does not tell anyone to bathe, brush, or trim. It stores nothing. A shelter counselor, foster, or groomer should try it before any line becomes a grooming instruction.
+
+## Field visit notes
+
+`/software/field-visit/` is a printable sheet an officer fills from what they already do on a visit. It is not a case record and not a dispatch procedure. The page sets no required field, no custody rule, and no receiving location. It stores nothing. A field officer should try it before any line becomes a software field.
+
 - Adoption paperwork and shelter contact
 
 ## Open questions

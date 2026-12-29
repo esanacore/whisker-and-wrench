@@ -8,6 +8,7 @@ export const PAGES = [
   "/shelters/",
   "/shelters/donor-update/",
   "/software/",
+  "/software/field-visit/",
   "/adopters/",
   "/adopters/paperwork/",
   "/adopters/training/",
