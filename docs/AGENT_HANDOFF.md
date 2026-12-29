@@ -20,7 +20,7 @@ format.
 ## Latest Handoff
 
 - **Session**: 2026-12-29, field visit notes.
-- **Changes**: Branch `cursor/feature-evaluation-and-prioritization-569e` adds printable field visit notes at `/software/field-visit/` as FR-034. An officer prints the sheet and writes what they already do on a visit. The page is not a case record and not a dispatch procedure. It sets no required field, no custody rule, and no receiving location. It stores nothing.
+- **Changes**: Pull request 62 on `cursor/feature-evaluation-and-prioritization-569e` adds printable field visit notes at `/software/field-visit/` as FR-034. An officer prints the sheet and writes what they already do on a visit. The page is not a case record and not a dispatch procedure. It sets no required field, no custody rule, and no receiving location. It stores nothing.
 - **Requirement ids**: FR-034 is new. FR-020 stays with pull request 47. FR-025 through FR-029 stay with pull requests 50, 52, 53, 54, and 55. FR-031, FR-032, and FR-033 stay with pull requests 59, 60, and 61.
 - **Verification**: `bash scripts/test-site.sh` passes: 18 pages checked, 77 browser tests, every smoke check. A browser walkthrough covered the home-page link, the six notes, keyboard use, print, reload, the related page links, the dispatch walkthrough, and the 375px heading. The constitution checks that CI runs pass locally.
 - **Release**: `VERSION` stays 0.2.0. The notes are listed under Unreleased. No tag or release was made. Cutting a release is the maintainer's decision, and several earlier Unreleased features are still waiting on review of open pull requests.

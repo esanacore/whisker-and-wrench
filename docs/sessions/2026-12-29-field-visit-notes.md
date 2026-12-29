@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-29
 - **Agent:** Grok 4.7 (Cursor Automation)
-- **Branch / PR:** `cursor/feature-evaluation-and-prioritization-569e`
+- **Branch / PR:** `cursor/feature-evaluation-and-prioritization-569e`, pull request 62
 - **Topics:** field visit notes, software, FR-034, site/software/field-visit, case record, dispatch procedure, animal control
 - **Related:** docs/product/app-vision.md, FR-008, FR-030, pull requests 47, 48, 50, 52, 53, 54, 55, 59, 60, 61
 
