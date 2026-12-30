@@ -18,6 +18,7 @@ This project follows semantic versioning.
 - Training notes at `/adopters/training/`. A family or counselor prints the sheet and writes what the shelter already said about how this animal lives. It is not a training program and it stores nothing.
 - Insurance notes at `/adopters/insurance/`. A family prints the sheet and writes what the shelter already said. It is not a policy, a quote, or a referral, and it stores nothing.
 - Grooming notes at `/adopters/grooming/`. A family prints the sheet and writes what the shelter already said about grooming. It is not a grooming guide and not veterinary advice. It names no product and sets no schedule, and it stores nothing.
+- Field visit notes at `/software/field-visit/`. An officer prints the sheet and writes what they already do on a visit. It is not a case record and not a dispatch procedure. It sets no required field, no custody rule, and no receiving location, and it stores nothing.
 - Plate in `docs/drawings/`: a one-page, patent-style drawing of the main parts with a numbered key. The cot is drawn dashed because it is not build-tested yet (Engineering Constitution 1.57.0, ADR-0008).
 
 ## 0.2.0 - 2026-11-09
