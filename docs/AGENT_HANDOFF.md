@@ -19,40 +19,32 @@ format.
 
 ## Latest Handoff
 
-- **Session**: 2026-12-29, field visit notes.
-- **Changes**: Pull request 62 on `cursor/feature-evaluation-and-prioritization-569e` adds printable field visit notes at `/software/field-visit/` as FR-034. An officer prints the sheet and writes what they already do on a visit. The page is not a case record and not a dispatch procedure. It sets no required field, no custody rule, and no receiving location. It stores nothing.
-- **Requirement ids**: FR-034 is new. FR-020 stays with pull request 47. FR-025 through FR-029 stay with pull requests 50, 52, 53, 54, and 55. FR-031, FR-032, and FR-033 stay with pull requests 59, 60, and 61.
-- **Verification**: `bash scripts/test-site.sh` passes: 18 pages checked, 77 browser tests, every smoke check. A browser walkthrough covered the home-page link, the six notes, keyboard use, print, reload, the related page links, the dispatch walkthrough, and the 375px heading. The constitution checks that CI runs pass locally.
-- **Release**: `VERSION` stays 0.2.0. The notes are listed under Unreleased. No tag or release was made. Cutting a release is the maintainer's decision, and several earlier Unreleased features are still waiting on review of open pull requests.
-- **Open follow-ups**: Pull requests 47, 48, 50, 52, 53, 54, 55, 59, 60, and 61 are still open. Pull request 60 currently conflicts with main. The shelter and officer reviews for each sheet are in `TODO.md`.
+- **Session**: 2027-01-01, food notes.
+- **Changes**: This branch adds printable food notes at `/adopters/food/` as FR-029. A family prints the sheet and writes what the shelter already said about food. The page is not a feeding plan and not veterinary advice. It names no food, sets no amount, and sets no schedule. It stores nothing.
+- **Requirement ids**: FR-029 is defined on this branch. FR-020, FR-025 through FR-028, and FR-031 through FR-033 stay reserved for closed pull requests that used them.
+- **Verification**: `bash scripts/test-site.sh` passes: 19 pages checked, 81 browser tests, every smoke check. A browser walkthrough covered the home-page link, the six notes, keyboard use, print, reload, the related page links, the first-weeks checklist, and the 375px heading. The constitution checks that CI runs pass locally.
+- **Release**: `VERSION` stays 0.2.0. The notes are listed under Unreleased. No tag or release was made. Cutting a release is the maintainer's decision, and several earlier Unreleased features are still waiting on review.
+- **Open follow-ups**: No pull requests were open at the start of this session. Prevention, vaccine papers, and town registration are still first-weeks questions with no printable sheet. The shelter and officer reviews for each sheet are in `TODO.md`.
 
 ## Next Steps
 
-**Human action required:** steps 1, 3, and 4.
+**Human action required:** steps 1 and 3.
 
-1. [ ] **HUMAN** — Review and merge the pull request for `cursor/feature-evaluation-and-prioritization-569e`.
+1. [ ] **HUMAN** — Review and merge the pull request for `cursor/project-feature-completeness-assessment-2596`.
    - **Why a human:** merging is the maintainer's decision.
    - **Done when:** the pull request is merged and the site workflow on main is green.
 2. [ ] **AUTOMATED** — GitHub Actions validates the site and deploys it to Cloudflare Pages. _(blocked by step 1)_
-   - **Done when:** https://whiskerandwrench.com/software/field-visit/ shows the field visit notes and still says the page is not a case record.
-3. [ ] **HUMAN** — If pull request 48 is still open when this one merges, keep numerals 28, 30, and 32 on the plate and mention the field visit notes with the other sheets left off the plate.
-   - **Why a human:** choosing which drawing text survives a conflict is the maintainer's decision.
-   - **You need:** this pull request and pull request 48.
+   - **Done when:** https://whiskerandwrench.com/adopters/food/ shows the food notes and still says the page is not a feeding plan.
+3. [ ] **HUMAN** — Ask a shelter counselor or veterinarian to fill `/adopters/food/` from what they already tell families.
+   - **Why a human:** the page cannot hear what a shelter already says about food.
+   - **You need:** the published sheet, a printer, and one counselor or veterinarian.
    - **Procedure:**
-     1. Open both diffs of `docs/drawings/README.md`.
-     2. Keep numerals 28, 30, and 32 and the version 0.2.0 caption from pull request 48.
-     3. Keep the sentence that `/software/field-visit/` is left off the plate with the other printable sheets.
-   - **Done when:** the key mentions the field visit notes, and the plate caption does not say 0.1.0 if pull request 48 has merged.
-4. [ ] **HUMAN** — Ask a field officer to fill `/software/field-visit/` from what they already do on a visit.
-   - **Why a human:** the page cannot watch a real visit or hear what an officer already does.
-   - **You need:** the published sheet, a printer, and one field officer.
-   - **Procedure:**
-     1. Print `/software/field-visit/`.
-     2. Copy only what that officer already does. Leave a line empty when they do not have it.
-     3. Do not write a real address, a phone number, a name from a live call, or a case file on a copy that might be posted.
-     4. Note which lines stayed empty. Do not post names, addresses, or case records on a public issue.
+     1. Print `/adopters/food/`.
+     2. Copy only what that person already says. Leave a line empty when they do not have it.
+     3. Do not write a home address, a phone number, or a family name on a copy that might be posted.
+     4. Note which lines stayed empty. Do not post names or numbers on a public issue.
    - **Done when:** the filled sheet exists, and `TODO.md` says which lines stayed empty.
-5. [ ] **AGENT** — Change the sheet only from that review. Do not add a required field, a custody rule, a receiving location, or persistence before it. _(blocked by step 4)_
+4. [ ] **AGENT** — Change the sheet only from that review. Do not add a food name, an amount, or a schedule before it. _(blocked by step 3)_
    - **Done when:** each change cites the review it came from.
-6. [ ] **AGENT** _(suggestion)_ — After this pull request is reviewed, do not add another blank animal-control sheet unless an officer review asks for one.
-   - **Done when:** the next session either records why it chose a different gap, or cites that review.
+5. [ ] **AGENT** _(suggestion)_ — After this pull request is reviewed, prevention, vaccine papers, and town registration are the remaining first-weeks questions with no printable sheet.
+   - **Done when:** the next session either records why it chose a different gap, or adds one of those sheets against current main.
