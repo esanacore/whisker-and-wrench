@@ -46,6 +46,7 @@ A requirement with no verifying test is a coverage gap. Record it in `docs/TEST_
 | FR-022 | MUST | Printable training notes, not a training program | FR-022-AC-1, FR-022-AC-2, FR-022-AC-3 | `scripts/test-site.sh` smoke checks (FR-022); `tests/browser/training.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/training/`) | Verified |
 | FR-023 | MUST | Printable insurance notes, not a policy or a referral | FR-023-AC-1, FR-023-AC-2, FR-023-AC-3 | `scripts/test-site.sh` smoke checks (FR-023); `tests/browser/insurance.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/insurance/`) | Verified |
 | FR-024 | MUST | Fictional first-weeks checklist for adopters | FR-024-AC-1, FR-024-AC-2, FR-024-AC-3 | `tests/browser/adopter-preview.spec.mjs`; `scripts/test-site.sh` smoke checks (FR-024) | Verified |
+| FR-029 | MUST | Printable food notes, not a feeding plan | FR-029-AC-1, FR-029-AC-2, FR-029-AC-3 | `scripts/test-site.sh` smoke checks (FR-029); `tests/browser/food.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/food/`) | Verified |
 | FR-030 | MUST | Printable grooming notes, not a grooming guide | FR-030-AC-1, FR-030-AC-2, FR-030-AC-3 | `scripts/test-site.sh` smoke checks (FR-030); `tests/browser/grooming.spec.mjs`; `tests/browser` (axe + 375px for `/adopters/grooming/`) | Verified |
 | FR-034 | MUST | Printable field visit notes, not a case record | FR-034-AC-1, FR-034-AC-2, FR-034-AC-3 | `scripts/test-site.sh` smoke checks (FR-034); `tests/browser/field-visit.spec.mjs`; `tests/browser` (axe + 375px for `/software/field-visit/`) | Verified |
 
